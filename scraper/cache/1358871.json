@@ -1,0 +1,82 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx",
+    "eatx",
+    "ssi eeb"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "1 x 2,5\"",
+    "1 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "380 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "180 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "12"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 360 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "5"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt"
+  ],
+  "material": [
+    "drewno",
+    "stal",
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "montaz zasilacza na dole obudowy",
+    "filtry antykurzowe"
+  ],
+  "wysokosc": [
+    "503 mm"
+  ],
+  "szerokosc": [
+    "238 mm"
+  ],
+  "glebokosc": [
+    "482 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "geli-972 // lan217w"
+  ],
+  "kod x-kom": [
+    "1358871"
+  ]
+}

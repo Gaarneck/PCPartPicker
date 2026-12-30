@@ -1,0 +1,53 @@
+{
+  "seria": [
+    "renegade"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "6400 mhz (pc5-51200)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 32"
+  ],
+  "timingi": [
+    "cl32-39-39"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarno - srebrny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "kf564c32rs-16"
+  ],
+  "kod x-kom": [
+    "1063538"
+  ]
+}

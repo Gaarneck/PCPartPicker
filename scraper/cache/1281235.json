@@ -1,0 +1,75 @@
+{
+  "rodzina procesorow": [
+    "intel core ultra 5"
+  ],
+  "seria procesora": [
+    "ultra 5 245k"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket 1851"
+  ],
+  "obslugiwany chipset": [
+    "z890",
+    "b860",
+    "h810"
+  ],
+  "rekomendowany chipset": [
+    "z890"
+  ],
+  "architektura": [
+    "arrow lake"
+  ],
+  "taktowanie rdzenia": [
+    "3.6 ghz (5.2 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "14 rdzeni"
+  ],
+  "typy rdzeni": [
+    "6 rdzeni performance",
+    "8 rdzeni efficient"
+  ],
+  "liczba watkow": [
+    "14 watkow"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "26 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "tak"
+  ],
+  "model ukladu graficznego": [
+    "intel graphics"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-6400"
+  ],
+  "proces litograficzny": [
+    "3 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "125 w"
+  ],
+  "maksymalna moc turbo (mtp)": [
+    "159 w"
+  ],
+  "zastosowane technologie": [
+    "intel deep learning boost",
+    "intel turbo boost max 3.0"
+  ],
+  "dodatkowe informacje": [
+    "wersja box"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bx80768245k"
+  ],
+  "kod x-kom": [
+    "1281235"
+  ]
+}

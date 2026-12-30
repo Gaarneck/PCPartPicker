@@ -1,0 +1,53 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "240 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "500 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "350 mb/s"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "kolor": [
+    "szary"
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "69,9 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "waga": [
+    "41 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "sa400s37/240g"
+  ],
+  "kod x-kom": [
+    "356332"
+  ]
+}

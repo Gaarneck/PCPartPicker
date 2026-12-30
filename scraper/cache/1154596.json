@@ -1,0 +1,62 @@
+{
+  "przeznaczenie produktu": [
+    "gaming",
+    "pc",
+    "playstation 5"
+  ],
+  "pojemnosc": [
+    "4000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "7400 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "6500 mb/s"
+  ],
+  "odczyt losowy": [
+    "900,000 iops"
+  ],
+  "zapis losowy": [
+    "900,000 iops"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "wspolczynnik tbw": [
+    "3000 tb"
+  ],
+  "dodatkowe informacje": [
+    "zwiekszona odpornosc na drgania",
+    "kompatybilnosc z playstation 5"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "2,45 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "waga": [
+    "6 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "lnm790x004t-rnnng"
+  ],
+  "kod x-kom": [
+    "1154596"
+  ]
+}

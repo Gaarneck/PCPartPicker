@@ -1,0 +1,63 @@
+{
+  "moc maksymalna": [
+    "550 w"
+  ],
+  "standard": [
+    "atx 3.0"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 20+4 (24) pin - 1 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "pci-e 2.0 6+2 (8) pin - 3 szt.",
+    "sata - 2 szt.",
+    "12vhpwr - 1 szt."
+  ],
+  "sprawnosc": [
+    "85% przy 230v oraz obciazeniu 50%"
+  ],
+  "certyfikat": [
+    "80 plus bronze"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)",
+    "przed wlaczeniem zasilacza bez obciazenia (nlo)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "niemodularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "140 mm"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "r-pl550d-fc0b-eu-v2"
+  ],
+  "kod x-kom": [
+    "1235793"
+  ]
+}

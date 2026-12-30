@@ -1,0 +1,49 @@
+{
+  "moc maksymalna": [
+    "850 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 2 szt.",
+    "pci-e 5.1 12v-2x6 (16) pin - 1 szt.",
+    "molex 4-pin - 2 szt.",
+    "sata - 4 szt."
+  ],
+  "certyfikat": [
+    "80 plus gold"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "niemodularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "160 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "gc-ps007-se"
+  ],
+  "kod x-kom": [
+    "1351329"
+  ]
+}

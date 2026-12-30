@@ -1,0 +1,62 @@
+{
+  "moc maksymalna": [
+    "850 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 2 szt.",
+    "sata - 6 szt.",
+    "12vhpwr - 1 szt.",
+    "fdd - 1 szt.",
+    "ide - 3 szt."
+  ],
+  "certyfikat": [
+    "cybenetics platinum"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "140 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "cicha praca wentylatora"
+  ],
+  "dolaczone akcesoria": [
+    "kabel zasilajacy"
+  ],
+  "wysokosc": [
+    "85 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "160 mm"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "zas-mc-hex-0850-plat"
+  ],
+  "kod x-kom": [
+    "1480651"
+  ]
+}

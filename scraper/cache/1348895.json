@@ -1,0 +1,44 @@
+{
+  "rodzaj pamieci": [
+    "ddr5 sodimm"
+  ],
+  "pojemnosc calkowita": [
+    "48 gb (1x48 gb)"
+  ],
+  "pojemnosc kosci": [
+    "48 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "5600 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 46"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarno - zielony"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "kvr56s46bd8-48"
+  ],
+  "kod x-kom": [
+    "1348895"
+  ]
+}

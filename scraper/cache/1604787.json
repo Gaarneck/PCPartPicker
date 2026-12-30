@@ -1,0 +1,51 @@
+{
+  "pojemnosc": [
+    "6000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "256 mb"
+  ],
+  "predkosc obrotowa": [
+    "5400 obr./min"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "technologia zapisu cmr",
+    "technologia imageperfect",
+    "dostep do danych: 24x7",
+    "maksymalny ciagly transfer danych: 180 mb/s",
+    "obsluga do 64 kamer",
+    "obsluga systemow do 16 dyskow",
+    "czujniki drgan obrotowych rv",
+    "limit obciazenia: 180 tb/rok"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,6 mm"
+  ],
+  "glebokosc": [
+    "146,99 mm"
+  ],
+  "waga": [
+    "630 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "st6000vx009"
+  ],
+  "kod x-kom": [
+    "1604787"
+  ]
+}

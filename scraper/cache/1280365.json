@@ -1,0 +1,61 @@
+{
+  "moc maksymalna": [
+    "850 w"
+  ],
+  "standard": [
+    "atx"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 20+4 (24) pin - 1 szt.",
+    "eps12v / atx (10) pin - 1 szt",
+    "cpu / pci-e (8) pin - 5 szt.",
+    "pci-e 5.0 12+4 (16) pin - 1 szt",
+    "sata - 3 szt."
+  ],
+  "certyfikat": [
+    "80 plus gold"
+  ],
+  "zabezpieczenia": [
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "mtbf> 100 000 godzin"
+  ],
+  "dolaczone akcesoria": [
+    "elementy montazowe"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "140 mm"
+  ],
+  "gwarancja": [
+    "96 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ph-p850gh_wt01"
+  ],
+  "kod x-kom": [
+    "1280365"
+  ]
+}

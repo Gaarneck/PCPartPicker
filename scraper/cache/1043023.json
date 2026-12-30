@@ -1,0 +1,53 @@
+{
+  "seria": [
+    "beast rgb"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (2x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "5200 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 40"
+  ],
+  "timingi": [
+    "cl40-40-40"
+  ],
+  "napiecie": [
+    "1,25 v"
+  ],
+  "obslugiwane profile oc": [
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "tak"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "kf552c40bbak2-32"
+  ],
+  "kod x-kom": [
+    "1043023"
+  ]
+}

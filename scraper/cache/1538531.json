@@ -1,0 +1,50 @@
+{
+  "seria": [
+    "viper venom"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (2x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "6000 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 30"
+  ],
+  "napiecie": [
+    "1,2 v"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozytownia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "vv532g60c30ak"
+  ],
+  "kod x-kom": [
+    "1538531"
+  ]
+}

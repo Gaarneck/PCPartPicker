@@ -1,0 +1,149 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon, tier_badge %}
+{% block title %}Build a PC{% endblock %}
+{% block content %}
+{# "#results" makes the browser go straight to the builds after the search. #}
+<form class="build-form" action="{{ url_for('build') }}#results">
+  <section class="hero">
+    <div>
+      <h1>Build a PC</h1>
+      <p class="muted">Set a budget. Everything else is optional.</p>
+
+      <div class="fields">
+        <label class="budget">Budget
+          <span class="with-unit"><input name="budget" type="number" min="0" max="1000000" required placeholder="8000" value="{{ request.args.get('budget', '') }}"><span>PLN</span></span>
+        </label>
+        <label>May go over by
+          <span class="with-unit"><input name="over" type="number" min="0" max="50" value="{{ request.args.get('over', 5) }}"><span>%</span></span>
+        </label>
+      </div>
+
+      <fieldset class="choices">
+        <legend>The computer is for</legend>
+        {% for name, title in [("both", "Both"), ("gaming", "Gaming"), ("work", "Multi-core work")] %}
+        <label><input type="radio" name="use" value="{{ name }}" {% if name == use %}checked{% endif %}><span>{{ title }}</span></label>
+        {% endfor %}
+      </fieldset>
+
+      <div class="fields">
+        <label>Memory, at least
+          <span class="with-unit"><input name="min_ram" type="number" min="0" value="{{ request.args.get('min_ram', 16) }}"><span>GB</span></span>
+        </label>
+        <label>Storage, at least
+          <span class="with-unit"><input name="min_storage" type="number" min="0" value="{{ request.args.get('min_storage', 500) }}"><span>GB</span></span>
+        </label>
+        <label>Graphics chip
+          <select name="gpu_chip">
+            <option value="">Any</option>
+            {% for name in gpu_chips %}
+            <option {% if name == request.args.get('gpu_chip') %}selected{% endif %}>{{ name }}</option>
+            {% endfor %}
+          </select>
+        </label>
+      </div>
+    </div>
+    {% include "_computer.html" %}
+  </section>
+
+  <h2>Parts</h2>
+  <table class="card part-settings">
+    <thead>
+      <tr>
+        <th>Part</th><th>Maximize</th><th>Class</th><th>Highest price</th><th>Buy only from</th>
+        <th>I already have</th>
+      </tr>
+    </thead>
+    <tbody>
+    {% for step, parts in choices.items() %}
+    <tr data-step="{{ step }}">
+      <th><span class="with-icon">{{ icon(step) }}{{ step }}</span></th>
+      <td data-label="Maximize performance">{% if step in can_maximize %}<input class="switch" type="checkbox" name="maximize_{{ step }}" value="1" aria-label="Maximize {{ step }} performance" {% if request.args.get('maximize_' ~ step) %}checked{% endif %}>{% endif %}</td>
+      <td data-label="Class">
+        <select name="tier_{{ step }}" aria-label="{{ step }} class">
+          <option value="">Any</option>
+          {% for name in tiers %}
+          <option {% if name == request.args.get('tier_' ~ step) %}selected{% endif %}>{{ name }}</option>
+          {% endfor %}
+        </select>
+      </td>
+      <td data-label="Highest price">
+        <span class="with-unit"><input name="max_{{ step }}" type="number" min="0" max="1000000" step="any" value="{{ request.args.get('max_' ~ step, '') }}" aria-label="{{ step }} highest price"><span>PLN</span></span>
+      </td>
+      <td data-label="Buy only from">
+        <select name="brand_{{ step }}" aria-label="{{ step }} manufacturer">
+          <option value="">Any</option>
+          {% for name in brands[step] %}
+          <option {% if name == request.args.get('brand_' ~ step) %}selected{% endif %}>{{ name }}</option>
+          {% endfor %}
+        </select>
+      </td>
+      <td data-label="I already have">
+        <input name="own_{{ step }}" list="list_{{ step }}" value="{{ owned[step] }}" placeholder="Type to search" aria-label="{{ step }} that I have">
+        <datalist id="list_{{ step }}">
+          {% for part in parts %}<option value="{{ part.name }} [{{ part.id }}]"></option>
+          {% endfor %}
+        </datalist>
+      </td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <p class="muted">Highest price and manufacturer are strict. The class is kept if the budget allows it.
+    If not, the parts that matter least for performance are lowered first. Spare money goes first to
+    the parts you maximize.</p>
+  <p class="actions">
+    <button data-busy="Searching…">Find the best builds</button>
+    <a class="button secondary" href="{{ url_for('build') }}">Clear</a>
+  </p>
+</form>
+
+<div id="results">
+{% if error %}<p class="notice" role="alert">{{ error }}</p>{% endif %}
+
+{% for build in builds %}
+<section class="card build {% if loop.first %}best{% endif %}">
+  <header>
+    <h2>{{ build.title }}</h2>
+    <p class="price">{{ "%.2f"|format(build.price) }} PLN</p>
+  </header>
+  {% if build.over_budget %}<p class="muted">{{ "%.2f"|format(build.over_budget) }} PLN over budget</p>{% endif %}
+  {% if build.differences %}
+  <p class="muted">Compared to the best match:</p>
+  <ul class="differences">
+    {% for difference in build.differences %}<li>{{ difference }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+
+  {# Where the money goes: every part is as wide as its share of the price. #}
+  <div class="shares" aria-hidden="true">
+    {% for part in build.parts if part.price %}<span data-step="{{ part.step }}" style="flex-grow: {{ part.price }}"></span>{% endfor %}
+  </div>
+
+  <table class="build-parts">
+    {% for part in build.parts %}
+    <tr data-step="{{ part.step }}">
+      <th><span class="with-icon">{{ icon(part.label) }}{{ part.step }}</span></th>
+      <td class="name">{% if part.id %}<a href="{{ url_for('component', component_id=part.id) }}">{{ part.name }}</a>{% else %}{{ part.name }}{% endif %}
+        {% if part.scores.gaming_score or part.scores.blender_score %}
+        <small class="muted">{% if part.scores.gaming_score %}gaming {{ "%g"|format(part.scores.gaming_score) }}{% endif %}{% if part.scores.gaming_score and part.scores.blender_score %}, {% endif %}{% if part.scores.blender_score %}work {{ part.scores.blender_score }}{% endif %}</small>
+        {% endif %}
+      </td>
+      <td>{{ tier_badge(part.tier) }}</td>
+      <td class="number">{% if part.owned %}you have it{% elif part.price %}{{ "%.2f"|format(part.price) }} PLN{% else %}free{% endif %}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% for warning in build.warnings %}<p class="notice">{{ warning }}</p>{% endfor %}
+  {% if build.other_class %}<p class="muted">Not the class you chose, because of the budget or your other limits: {{ build.other_class|join(", ") }}.</p>{% endif %}
+  {% if build.repeated %}<p class="muted">Also in a build above, because your limits or the budget leave no better choice: {{ build.repeated|join(", ") }}.</p>{% endif %}
+</section>
+{% endfor %}
+
+{% if builds %}
+<p class="muted">Gaming scores (0-100) are from <a href="https://bottleneckpc.com/data">BottleneckPC</a>,
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and a few are our estimates.
+  They show the order, not how many times faster a part is. Work scores are from
+  <a href="https://opendata.blender.org">Blender Open Data</a>.</p>
+{% endif %}
+</div>
+{% endblock %}

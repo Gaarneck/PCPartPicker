@@ -1,0 +1,53 @@
+{
+  "seria": [
+    "beast"
+  ],
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "8 gb (1x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "3200 mhz (pc4-25600)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 16"
+  ],
+  "timingi": [
+    "cl16-18-18"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "kf432c16bb/8"
+  ],
+  "kod x-kom": [
+    "667087"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "seria": [
+    "thor"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (2x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "szybkosc transferu": [
+    "6000 mt/s"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 38"
+  ],
+  "timingi": [
+    "cl38-48-48-96"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo",
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "wysokosc z chlodzeniem": [
+    "39 mm"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozytownia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ld5u08g60c380v-rgd"
+  ],
+  "kod x-kom": [
+    "1537141"
+  ]
+}

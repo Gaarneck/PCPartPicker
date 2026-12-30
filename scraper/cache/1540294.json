@@ -1,0 +1,41 @@
+{
+  "seria": [
+    "rival radiant"
+  ],
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (1x32 gb)"
+  ],
+  "pojemnosc kosci": [
+    "32 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "3200 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 16"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarno - czerwony"
+  ],
+  "kod producenta": [
+    "ggrrd4-32l16a/32g"
+  ],
+  "kod x-kom": [
+    "1540294"
+  ]
+}

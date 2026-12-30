@@ -1,0 +1,78 @@
+{
+  "typ obudowy": [
+    "mini tower"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "m-atx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "1 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na zewnetrzne dyski/napedy": [
+    "1 x 3,5''",
+    "2 x 5,25''"
+  ],
+  "miejsca na karty rozszerzen": [
+    "4"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "340 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "140 mm"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 80/90 mm (przod)",
+    "1x 80/90 mm (tyl)"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 2 szt.",
+    "usb 3.2 gen. 1 - 2 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt.",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "material": [
+    "stal"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "365 mm"
+  ],
+  "szerokosc": [
+    "173 mm"
+  ],
+  "glebokosc": [
+    "368 mm"
+  ],
+  "waga": [
+    "4,8 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ho-12b-op"
+  ],
+  "kod x-kom": [
+    "1161264"
+  ]
+}

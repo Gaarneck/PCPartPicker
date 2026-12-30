@@ -1,0 +1,55 @@
+{
+  "moc maksymalna": [
+    "1200 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 18+10 (28) pin - 1 szt.",
+    "cpu / pci-e (8) pin - 6 szt.",
+    "pci-e 5.0 12+4 (16) pin - 1 szt",
+    "sata / molex (6) pin - 4 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 5.0 12+4 (16) pin - 1 szt",
+    "pci-e 2.0 6+2 (8) pin - 3 szt.",
+    "molex 4-pin - 4 szt.",
+    "sata - 8 szt."
+  ],
+  "certyfikat": [
+    "80 plus gold"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "140 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "gc-ms05"
+  ],
+  "kod x-kom": [
+    "1351322"
+  ]
+}

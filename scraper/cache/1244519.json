@@ -1,0 +1,66 @@
+{
+  "moc maksymalna": [
+    "1000 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 18+10 (28) pin - 1 szt.",
+    "cpu / pci-e (8) pin - 4 szt.",
+    "pci-e 5.1 12v-2x6 (16) pin - 1 szt",
+    "sata / molex (5) pin - 3 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 2 szt.",
+    "pci-e 5.1 12v-2x6 (16) pin - 1 szt.",
+    "molex 4-pin - 3 szt.",
+    "sata - 8 szt."
+  ],
+  "sprawnosc": [
+    "90% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "certyfikat": [
+    "80 plus gold"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "150 mm"
+  ],
+  "szerokosc": [
+    "140 mm"
+  ],
+  "glebokosc": [
+    "86 mm"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ppa10a4002"
+  ],
+  "kod x-kom": [
+    "1244519"
+  ]
+}

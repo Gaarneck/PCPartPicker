@@ -1,0 +1,84 @@
+{
+  "budowa sekcji zasilania": [
+    "10+1+1+1"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "intel core ultra"
+  ],
+  "gniazdo procesora": [
+    "socket 1851"
+  ],
+  "chipset": [
+    "intel z890"
+  ],
+  "typ obslugiwanej pamieci": [
+    "ddr5-4800 mhz"
+  ],
+  "typ obslugiwanej pamieci oc": [
+    "ddr5-8600 mhz",
+    "ddr5-6400 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "2 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "128 gb"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 2 szt.",
+    "m.2 pcie nvme 5.0 x4 - 1 szt.",
+    "m.2 pcie nvme 4.0 x4 - 4 szt.",
+    "pcie 5.0 x16 - 1 szt.",
+    "usb 3.2 gen. 2x2 typu-c - 1 szt.",
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 2.0 - 2 szt.",
+    "zlacze argb 3 pin - 1 szt.",
+    "front panel audio",
+    "zlacze modulu tpm - 1 szt.",
+    "czujnik temperatury - 1 szt.",
+    "thunderbolt 4 - 2 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "hdmi - 1 szt.",
+    "rj45 (lan) 5 gbps - 1 szt.",
+    "usb type-c - 1 szt.",
+    "usb 3.2 gen. 2 - 7 szt.",
+    "thunderbolt 4 - 1 szt.",
+    "audio jack - 3 szt.",
+    "s/pdif - 1 szt.",
+    "zlacze anteny wi-fi - 2 szt.",
+    "przycisk clear cmos - 1 szt.",
+    "flash bios button - 1 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 5",
+    "raid 10"
+  ],
+  "uklad audio": [
+    "realtek alc4080"
+  ],
+  "lacznosc bezprzewodowa": [
+    "wi-fi 7 (802.11 be)",
+    "bluetooth 5.4"
+  ],
+  "format": [
+    "mitx"
+  ],
+  "szerokosc": [
+    "170 mm"
+  ],
+  "wysokosc": [
+    "170 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "mpg z890i edge ti wifi"
+  ],
+  "kod x-kom": [
+    "1363695"
+  ]
+}

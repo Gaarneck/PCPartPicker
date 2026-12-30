@@ -1,0 +1,63 @@
+{
+  "przeznaczenie produktu": [
+    "pc",
+    "playstation 5"
+  ],
+  "pojemnosc": [
+    "8000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "7200 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "6600 mb/s"
+  ],
+  "odczyt losowy": [
+    "1,200,000 iops"
+  ],
+  "zapis losowy": [
+    "1,200,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "wspolczynnik tbw": [
+    "4800 tb"
+  ],
+  "radiator": [
+    "tak"
+  ],
+  "dodatkowe informacje": [
+    "obsluga directstorage"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "10,4 mm"
+  ],
+  "szerokosc": [
+    "80 mm"
+  ],
+  "glebokosc": [
+    "24,4 mm"
+  ],
+  "waga": [
+    "30,4 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "wds800t2xhe"
+  ],
+  "kod x-kom": [
+    "1273452"
+  ]
+}

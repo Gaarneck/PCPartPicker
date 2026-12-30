@@ -1,0 +1,50 @@
+{
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "8 gb (1x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "szybkosc transferu": [
+    "3200 mt/s"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 22"
+  ],
+  "timingi": [
+    "cl22-22-22-52"
+  ],
+  "napiecie": [
+    "1,2 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "wysokosc z chlodzeniem": [
+    "31.25 mm"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "30122"
+  ],
+  "kod x-kom": [
+    "1596347"
+  ]
+}

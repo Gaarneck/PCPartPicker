@@ -1,0 +1,39 @@
+{
+  "typ obudowy": [
+    "raspberry pi 4b"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "1"
+  ],
+  "material": [
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "przezroczysty"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja montazu",
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "27 mm"
+  ],
+  "szerokosc": [
+    "60 mm"
+  ],
+  "glebokosc": [
+    "90 mm"
+  ],
+  "gwarancja": [
+    "12 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "dng-16802 5903351242622"
+  ],
+  "kod x-kom": [
+    "635258"
+  ]
+}

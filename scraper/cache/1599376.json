@@ -1,0 +1,63 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "rodzaj lozyska": [
+    "ceramic bearing"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.2 a"
+  ],
+  "podswietlenie": [
+    "rgb"
+  ],
+  "zywotnosc mtbf": [
+    "40000 h"
+  ],
+  "wysokosc": [
+    "55 mm"
+  ],
+  "szerokosc": [
+    "120 mm"
+  ],
+  "glebokosc": [
+    "394 mm"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja instalacji",
+    "srubki montazowe",
+    "zestaw montazowy intel"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "fd-w-ra1-3603"
+  ],
+  "kod x-kom": [
+    "1599376"
+  ]
+}

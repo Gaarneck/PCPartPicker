@@ -1,0 +1,41 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "400 x 122 x 24 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "zlacze": [
+    "4-pin pwm",
+    "9-pin usb 2.0 (lcd)"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "dodatkowe informacje": [
+    "zamkniety uklad chlodzenia wodnego",
+    "kolorowy ekran lcd"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ghs2lcd36w"
+  ],
+  "kod x-kom": [
+    "1486792"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "typ obudowy": [
+    "mini itx"
+  ],
+  "panel boczny": [
+    "siatka metalowa"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "sfx",
+    "sfx-l"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "+2 pionowo"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "330 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "70 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "2"
+  ],
+  "opcje montazu wentylatorow": [
+    "2x 120/140 mm (przod)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 240 mm (przod) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 3.2 gen. 1 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "filtry antykurzowe"
+  ],
+  "dolaczone akcesoria": [
+    "riser pci-e 4.0"
+  ],
+  "wysokosc": [
+    "382 mm"
+  ],
+  "szerokosc": [
+    "204 mm"
+  ],
+  "glebokosc": [
+    "255 mm"
+  ],
+  "waga": [
+    "5,3 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "gejb-083"
+  ],
+  "kod x-kom": [
+    "1209217"
+  ]
+}

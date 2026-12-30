@@ -1,0 +1,50 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "394 x 119,6 x 27,2 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "predkosc obrotowa": [
+    "0 - 2050 obr./min"
+  ],
+  "maksymalny poziom halasu": [
+    "28.7 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "64,9 cfm"
+  ],
+  "zlacze": [
+    "4 pin pwm + 3 pin argb"
+  ],
+  "napiecie zasilajace": [
+    "5 v"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "zywotnosc mtbf": [
+    "40000 h"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "306-7zw9a11-l80"
+  ],
+  "kod x-kom": [
+    "1352364"
+  ]
+}

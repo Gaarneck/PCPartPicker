@@ -1,0 +1,91 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 50"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 4",
+    "nvidia dlss 5"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 5070 ti"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "16 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr7"
+  ],
+  "szyna pamieci": [
+    "256 bit"
+  ],
+  "przepustowosc pamieci": [
+    "896 gb/s"
+  ],
+  "taktowanie rdzenia": [
+    "2295 mhz"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "2452 mhz"
+  ],
+  "rdzenie cuda": [
+    "8960"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "3"
+  ],
+  "podswietlenie": [
+    "tak"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1b - 1 szt.",
+    "displayport 2.1b - 3 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "opengl 4.6"
+  ],
+  "zlacze zasilania": [
+    "16 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "750 w"
+  ],
+  "pobor mocy": [
+    "300 w"
+  ],
+  "dlugosc": [
+    "332 mm"
+  ],
+  "szerokosc": [
+    "127 mm"
+  ],
+  "wysokosc": [
+    "50 mm"
+  ],
+  "liczba zajmowanych slotow": [
+    "2.5 slot"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "ne7507t019t2-gb2031u"
+  ],
+  "kod x-kom": [
+    "1335477"
+  ]
+}

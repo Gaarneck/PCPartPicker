@@ -1,0 +1,60 @@
+{
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "64 mb"
+  ],
+  "predkosc obrotowa": [
+    "5400 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "110 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "minimalna glosnosc pracy": [
+    "21 db"
+  ],
+  "dodatkowe informacje": [
+    "przystosowany do pracy 24/7",
+    "technologia zapisu cmr",
+    "technologia allframe",
+    "zaawansowane formatowanie (af)",
+    "obsluga do 64 kamer",
+    "limit obciazenia: 180 tb/rok",
+    "obsluga systemow z maksymalnie 8 kieszeniami na dyski",
+    "temperatura pracy: od 0 do 65degc"
+  ],
+  "kolor": [
+    "szaro-fioletowy"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,6 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "450 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "wd11purz"
+  ],
+  "kod x-kom": [
+    "1604791"
+  ]
+}

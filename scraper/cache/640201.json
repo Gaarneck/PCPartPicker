@@ -1,0 +1,59 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "256 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "msata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "550 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "500 mb/s"
+  ],
+  "odczyt losowy": [
+    "90,000 iops"
+  ],
+  "zapis losowy": [
+    "80,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "256-bitowe szyfrowanie danych aes"
+  ],
+  "wysokosc": [
+    "4,85 mm"
+  ],
+  "szerokosc": [
+    "29,85 mm"
+  ],
+  "glebokosc": [
+    "50,8 mm"
+  ],
+  "waga": [
+    "6,6 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "skc600ms/256g"
+  ],
+  "kod x-kom": [
+    "640201"
+  ]
+}

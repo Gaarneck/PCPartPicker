@@ -1,0 +1,55 @@
+{
+  "rodzaj pamieci": [
+    "ddr5 cudimm"
+  ],
+  "pojemnosc calkowita": [
+    "64 gb (1x64 gb)"
+  ],
+  "pojemnosc kosci": [
+    "64 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "6400 mhz"
+  ],
+  "szybkosc transferu": [
+    "6400 mt/s"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 52"
+  ],
+  "timingi": [
+    "cl52-52-52"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "pozlacane styki",
+    "technologia on-die ecc",
+    "zgodnosc ze standardem jedec"
+  ],
+  "kolor": [
+    "zielono - czarny"
+  ],
+  "gwarancja": [
+    "dozytownia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "kvr64a52bd8-64"
+  ],
+  "kod x-kom": [
+    "1327764"
+  ]
+}

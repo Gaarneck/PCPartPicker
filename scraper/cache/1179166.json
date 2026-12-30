@@ -1,0 +1,87 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "2011",
+    "2011-3",
+    "2066",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "310 x 140 x 28 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 140 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "250 - 1800 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "fluid dynamic bearing"
+  ],
+  "rozmiar wentylatora": [
+    "140 x 140 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0,30 a"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "zywotnosc mtbf": [
+    "100000 h"
+  ],
+  "maksymalna wysokosc pamieci ram": [
+    "bez ograniczen"
+  ],
+  "dodatkowe informacje": [
+    "zamkniety uklad chlodzenia wodnego",
+    "podswietlany wentylator",
+    "miedziana podstawa"
+  ],
+  "wysokosc": [
+    "54 mm"
+  ],
+  "szerokosc": [
+    "310 mm"
+  ],
+  "glebokosc": [
+    "140 mm"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd",
+    "instrukcja instalacji",
+    "kontroler nano-reset argb"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ey3b005"
+  ],
+  "kod x-kom": [
+    "1179166"
+  ]
+}

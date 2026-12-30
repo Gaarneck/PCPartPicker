@@ -1,0 +1,89 @@
+{
+  "typ obudowy": [
+    "mini itx"
+  ],
+  "panel boczny": [
+    "metal"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "sfx",
+    "sfx-l"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "4 x 2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "3"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "335 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "70 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "5"
+  ],
+  "opcje montazu wentylatorow": [
+    "2x 120/140 mm (lewy bok)",
+    "3x 80 mm (gora)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (lewy bok) - chlodnica",
+    "1 x 280 mm (lewy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "2"
+  ],
+  "zainstalowane wentylatory": [
+    "2x 140 mm (lewy bok)"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 1 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt"
+  ],
+  "material": [
+    "stal"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja montazu",
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "375 mm"
+  ],
+  "szerokosc": [
+    "115 mm"
+  ],
+  "glebokosc": [
+    "360 mm"
+  ],
+  "waga": [
+    "4,3 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "fd-c-rid1n-11"
+  ],
+  "kod x-kom": [
+    "1148238"
+  ]
+}

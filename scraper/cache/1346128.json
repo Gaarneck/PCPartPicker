@@ -1,0 +1,48 @@
+{
+  "seria": [
+    "irdm black v silver"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (2x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "6000 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 36"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo",
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozytownia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ir-6000d564l36s/32gdc"
+  ],
+  "kod x-kom": [
+    "1346128"
+  ]
+}

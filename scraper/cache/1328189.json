@@ -1,0 +1,97 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "6 x 2,5\"",
+    "1 x 3,5\"/2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "350 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "179 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "7"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 140 mm (przod)",
+    "1x 140 mm (tyl)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (przod) - chlodnica",
+    "1 x 240 mm (przod) - chlodnica",
+    "1 x 280 mm (przod) - chlodnica",
+    "1 x 360 mm (przod) - chlodnica",
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 140 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "2"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 140 mm (przod)",
+    "1x 140 mm (tyl)"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt.",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "montaz zasilacza na dole obudowy",
+    "filtry antykurzowe"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja montazu",
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "486 mm"
+  ],
+  "szerokosc": [
+    "228 mm"
+  ],
+  "glebokosc": [
+    "429 mm"
+  ],
+  "waga": [
+    "7,1 kg"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ey2a016"
+  ],
+  "kod x-kom": [
+    "1328189"
+  ]
+}

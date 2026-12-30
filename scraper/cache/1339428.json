@@ -1,0 +1,41 @@
+{
+  "pojemnosc": [
+    "4000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "256 mb"
+  ],
+  "predkosc obrotowa": [
+    "5400 obr./min"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "technologia smr",
+    "dostep do danych: 24x7",
+    "czujnik wstrzasow",
+    "zwiekszona odpornosc na drgania"
+  ],
+  "kolor": [
+    "czarno - srebrny"
+  ],
+  "waga": [
+    "650 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "hdwt840uzsva"
+  ],
+  "kod x-kom": [
+    "1339428"
+  ]
+}

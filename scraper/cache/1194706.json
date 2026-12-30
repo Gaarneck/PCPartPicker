@@ -1,0 +1,51 @@
+{
+  "seria": [
+    "viper venom"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (2x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "5600 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 36"
+  ],
+  "timingi": [
+    "cl36-44-44-110"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo",
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "pvv532g560c36k"
+  ],
+  "kod x-kom": [
+    "1194706"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "500 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "sata iii (6 gb/s)"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "560 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "510 mb/s"
+  ],
+  "wspolczynnik tbw": [
+    "300 tb"
+  ],
+  "dodatkowe informacje": [
+    "temperatura pracy 0degc - 70degc",
+    "3d nand",
+    "oprogramowanie zarzadzajace sandisk dashboard",
+    "odpornosc na wstrzasy"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "7,11 mm"
+  ],
+  "szerokosc": [
+    "69,85 mm"
+  ],
+  "glebokosc": [
+    "100,3 mm"
+  ],
+  "waga": [
+    "34,5 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "sdss51500gab-000g0"
+  ],
+  "kod x-kom": [
+    "1575578"
+  ]
+}

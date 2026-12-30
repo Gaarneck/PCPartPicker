@@ -1,0 +1,53 @@
+{
+  "seria": [
+    "renegade rgb"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "96 gb (2x48 gb)"
+  ],
+  "pojemnosc kosci": [
+    "48 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "6000 mhz (pc5-48000)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 32"
+  ],
+  "timingi": [
+    "cl32-38-38"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "tak"
+  ],
+  "kolor": [
+    "czarno - srebrny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "kf560c32rsak2-96"
+  ],
+  "kod x-kom": [
+    "1202213"
+  ]
+}

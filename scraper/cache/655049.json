@@ -1,0 +1,53 @@
+{
+  "seria": [
+    "ripjaws v"
+  ],
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (2x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "3600 mhz (pc4-28800)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 18"
+  ],
+  "timingi": [
+    "cl18-22-22-42"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "f4-3600c18d-32gvk"
+  ],
+  "kod x-kom": [
+    "655049"
+  ]
+}

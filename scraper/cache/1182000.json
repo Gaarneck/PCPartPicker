@@ -1,0 +1,42 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "am4",
+    "am5"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "rodzaj lozyska": [
+    "sealed precision fdb"
+  ],
+  "maksymalny poziom halasu": [
+    "30 db"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4 pin pwm + 3 pin argb"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ga2t36w"
+  ],
+  "kod x-kom": [
+    "1182000"
+  ]
+}

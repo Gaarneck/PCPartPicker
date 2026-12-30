@@ -1,0 +1,95 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 30"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 3060"
+  ],
+  "rodzaj zlacza": [
+    "pcie 4.0 x16"
+  ],
+  "pamiec": [
+    "12 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr6"
+  ],
+  "szyna pamieci": [
+    "192 bit"
+  ],
+  "przepustowosc pamieci": [
+    "360 gb/s"
+  ],
+  "efektywne taktowanie pamieci": [
+    "15000 mhz"
+  ],
+  "taktowanie rdzenia": [
+    "1320 mhz"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "1792 mhz"
+  ],
+  "rdzenie cuda": [
+    "3584"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "2"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1 - 1 szt.",
+    "displayport 1.4a - 3 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12 ultimate",
+    "opengl 4.6",
+    "vulkan rt apis"
+  ],
+  "zlacze zasilania": [
+    "8 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "550 w"
+  ],
+  "pobor mocy": [
+    "170 w"
+  ],
+  "dlugosc": [
+    "247 mm"
+  ],
+  "szerokosc": [
+    "112 mm"
+  ],
+  "wysokosc": [
+    "41 mm"
+  ],
+  "format pcb": [
+    "atx"
+  ],
+  "liczba zajmowanych slotow": [
+    "2 slot"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "ne63060u19k9-pg190v"
+  ],
+  "kod x-kom": [
+    "1568486"
+  ]
+}

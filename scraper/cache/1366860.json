@@ -1,0 +1,114 @@
+{
+  "budowa sekcji zasilania": [
+    "18+2+2"
+  ],
+  "chlodzenie sekcji zasilania radiatorem": [
+    "tak (w pelni chlodzona sekcja zasilania aluminiowym radiatorem)"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "gniazdo procesora": [
+    "socket am5"
+  ],
+  "typ obslugiwanej pamieci": [
+    "ddr5-5200 mhz",
+    "ddr5-4800 mhz"
+  ],
+  "typ obslugiwanej pamieci oc": [
+    "ddr5-9000 mhz",
+    "ddr5-8800 mhz",
+    "ddr5-8600 mhz",
+    "ddr5-8400 mhz",
+    "ddr5-8200 mhz",
+    "ddr5-8000 mhz",
+    "ddr5-7800 mhz",
+    "ddr5-7600 mhz",
+    "ddr5-7200 mhz",
+    "ddr5-7000 mhz",
+    "ddr5-6800 mhz",
+    "ddr5-6600 mhz",
+    "ddr5-6400 mhz",
+    "ddr5-6200 mhz",
+    "ddr5-6000 mhz",
+    "ddr5-5600 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "4 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "256 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 pcie nvme 5.0 x4 - 2 szt.",
+    "m.2 pcie nvme 4.0 x4 - 2 szt.",
+    "pcie 5.0 x16 - 1 szt.",
+    "pcie 4.0 x16 (tryb x4) - 1 szt.",
+    "pcie 3.0 x16 (tryb x2) - 1 szt.",
+    "usb 3.2 gen. 2x2 typu-c - 1 szt.",
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 2.0 - 2 szt.",
+    "zlacze argb 3 pin - 3 szt.",
+    "zlacze rgb 4 pin - 1 szt.",
+    "front panel audio",
+    "zlacze wentylatora cpu 4 pin - 1 szt.",
+    "zlacze wentylatora sys/cha - 4 szt.",
+    "zlacze pompy aio - 3 szt.",
+    "zlacze zasilania 8 pin - 2 szt.",
+    "zlacze zasilania 24 pin - 1 szt.",
+    "zlacze modulu tpm - 1 szt.",
+    "czujnik temperatury - 2 szt.",
+    "hdmi - 1 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "hdmi - 1 szt.",
+    "rj45 (lan) 5 gbps - 1 szt.",
+    "usb 3.2 gen. 2 type-c - 2 szt.",
+    "usb 3.2 gen. 1 - 3 szt.",
+    "usb 3.2 gen. 2 - 5 szt.",
+    "audio jack - 2 szt.",
+    "s/pdif - 1 szt.",
+    "zlacze anteny wi-fi - 2 szt.",
+    "przycisk clear cmos - 1 szt.",
+    "przycisk power/reset - 1 szt.",
+    "przycisk q-flash plus - 1 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 5",
+    "raid 10"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "tak"
+  ],
+  "uklad audio": [
+    "realtek alc1220"
+  ],
+  "lacznosc bezprzewodowa": [
+    "wi-fi 7 (802.11 be)",
+    "bluetooth 5.4"
+  ],
+  "format": [
+    "atx"
+  ],
+  "szerokosc": [
+    "244 mm"
+  ],
+  "wysokosc": [
+    "305 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "x870e a pro x ice"
+  ],
+  "kod x-kom": [
+    "1366860"
+  ]
+}

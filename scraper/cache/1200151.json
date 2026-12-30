@@ -1,0 +1,68 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "metal"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "m-atx",
+    "itx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "4 x 2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "345 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "155 mm"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 2 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "hd audio (ctia - spk/mic)"
+  ],
+  "material": [
+    "stal spcc"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja montazu",
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "440 mm"
+  ],
+  "szerokosc": [
+    "200 mm"
+  ],
+  "glebokosc": [
+    "395 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "b351"
+  ],
+  "kod x-kom": [
+    "1200151"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "pojemnosc": [
+    "2000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 3.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "2200 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "1600 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "2 000 000 godz."
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "wysokosc": [
+    "3,5 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "waga": [
+    "8 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "sp002tbp34a60m28"
+  ],
+  "kod x-kom": [
+    "523981"
+  ]
+}

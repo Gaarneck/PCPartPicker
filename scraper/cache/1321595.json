@@ -1,0 +1,81 @@
+{
+  "seria karty graficznej": [
+    "radeon(tm) rx 9000"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "amd fsr 4"
+  ],
+  "uklad graficzny": [
+    "radeon(tm) rx 9070 xt"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "16 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr6"
+  ],
+  "szyna pamieci": [
+    "256 bit"
+  ],
+  "procesory strumieniowe": [
+    "4096"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "3"
+  ],
+  "podswietlenie": [
+    "tak"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1b - 1 szt.",
+    "displayport 2.1a - 3 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "opengl 4.6"
+  ],
+  "zlacze zasilania": [
+    "8 pin - 3 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "850 w"
+  ],
+  "dlugosc": [
+    "330 mm"
+  ],
+  "szerokosc": [
+    "140 mm"
+  ],
+  "wysokosc": [
+    "62,5 mm"
+  ],
+  "liczba zajmowanych slotow": [
+    "3.12 slot"
+  ],
+  "dolaczone akcesoria": [
+    "wspornik"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "tuf-rx9070xt-o16g-gaming"
+  ],
+  "kod x-kom": [
+    "1321595"
+  ]
+}

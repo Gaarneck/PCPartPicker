@@ -1,0 +1,64 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "512 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "560 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "530 mb/s"
+  ],
+  "odczyt losowy": [
+    "50,000 iops"
+  ],
+  "zapis losowy": [
+    "70,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia ncq",
+    "technologia s.m.a.r.t.",
+    "technologia trim"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "69,85 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "waga": [
+    "63 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "sp512gbss3a55s25"
+  ],
+  "kod x-kom": [
+    "446346"
+  ]
+}

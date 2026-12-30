@@ -1,0 +1,74 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "279 x 120 x 30 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "0 - 1800 obr./min"
+  ],
+  "maksymalny poziom halasu": [
+    "22.5 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "63,15 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.5 a"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "wysokosc": [
+    "59 mm"
+  ],
+  "szerokosc": [
+    "120 mm"
+  ],
+  "glebokosc": [
+    "59 mm"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "dwa wentylatory",
+    "srubki montazowe",
+    "system mocowania secufirm2+(tm)",
+    "zestaw montazowy",
+    "kabel rozgaleznika pwm 1 do 2",
+    "srubokret"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "nl-lc1-24"
+  ],
+  "kod x-kom": [
+    "1593099"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "256 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "520 mb/s"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "kolor": [
+    "szary"
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "69,85 mm"
+  ],
+  "glebokosc": [
+    "100,2 mm"
+  ],
+  "waga": [
+    "34 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "lns100-256rb"
+  ],
+  "kod x-kom": [
+    "590730"
+  ]
+}

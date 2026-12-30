@@ -1,0 +1,85 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "402 x 120 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "500 - 2250 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "hydraulic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "28.2 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "60,85 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4 pin pwm + 3 pin argb"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.25 a"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "tdp": [
+    "300 w"
+  ],
+  "dodatkowe informacje": [
+    "zamkniety uklad chlodzenia wodnego"
+  ],
+  "wysokosc": [
+    "120 mm"
+  ],
+  "szerokosc": [
+    "402 mm"
+  ],
+  "glebokosc": [
+    "27 mm"
+  ],
+  "waga": [
+    "1659 g"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd",
+    "srubki montazowe"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "r-ls720-whammm-g-1"
+  ],
+  "kod x-kom": [
+    "1339373"
+  ]
+}

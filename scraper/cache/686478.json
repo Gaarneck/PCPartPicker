@@ -1,0 +1,64 @@
+{
+  "typ obudowy": [
+    "mini itx"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "mini-itx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\""
+  ],
+  "maksymalna liczba wentylatorow": [
+    "0"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 2 szt.",
+    "usb 3.2 gen. 1 - 2 szt."
+  ],
+  "material": [
+    "aluminium"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "kensington lock"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "instrukcja montazu",
+    "komplet srubek i elementow montazowych",
+    "cieplowody - 4 szt.",
+    "backplate - intel, amd"
+  ],
+  "wysokosc": [
+    "110 mm"
+  ],
+  "szerokosc": [
+    "280 mm"
+  ],
+  "glebokosc": [
+    "209 mm"
+  ],
+  "waga": [
+    "3,0 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "geak-126 / a-itx48-m1b"
+  ],
+  "kod x-kom": [
+    "686478"
+  ]
+}

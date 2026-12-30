@@ -1,0 +1,82 @@
+{
+  "seria karty graficznej": [
+    "radeon(tm) rx 9000"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "amd fsr 4"
+  ],
+  "uklad graficzny": [
+    "radeon(tm) rx 9070 xt"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "16 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr6"
+  ],
+  "szyna pamieci": [
+    "256 bit"
+  ],
+  "przepustowosc pamieci": [
+    "640 gb/s"
+  ],
+  "procesory strumieniowe": [
+    "4096"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "3"
+  ],
+  "podswietlenie": [
+    "tak"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1b - 2 szt.",
+    "displayport 2.1a - 2 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12 ultimate",
+    "opengl 4.6"
+  ],
+  "zlacze zasilania": [
+    "8 pin - 3 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "850 w"
+  ],
+  "dlugosc": [
+    "288 mm"
+  ],
+  "szerokosc": [
+    "132 mm"
+  ],
+  "wysokosc": [
+    "56 mm"
+  ],
+  "format pcb": [
+    "atx"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "gv-r9070xtgaming oc-16gd"
+  ],
+  "kod x-kom": [
+    "1321564"
+  ]
+}

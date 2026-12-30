@@ -1,0 +1,50 @@
+{
+  "seria": [
+    "viper steel"
+  ],
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "64 gb (2x32 gb)"
+  ],
+  "pojemnosc kosci": [
+    "32 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "3200 mhz (pc4-25600)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 16"
+  ],
+  "timingi": [
+    "cl16-20-20-40"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "szary"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "pvs464g320c6k"
+  ],
+  "kod x-kom": [
+    "647736"
+  ]
+}

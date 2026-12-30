@@ -1,0 +1,59 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "256 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "520 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "500 mb/s"
+  ],
+  "odczyt losowy": [
+    "80,000 iops"
+  ],
+  "zapis losowy": [
+    "85,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "2 000 000 godz."
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia trim"
+  ],
+  "kolor": [
+    "szary"
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "69,85 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "gp-gstfs31256gtnd"
+  ],
+  "kod x-kom": [
+    "447721"
+  ]
+}

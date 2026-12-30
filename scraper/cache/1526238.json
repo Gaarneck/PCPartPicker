@@ -1,0 +1,100 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "itx",
+    "eatx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "3 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "420 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "155 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "10"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm (tyl)",
+    "3x 120 mm lub 2x 140 mm (gora)",
+    "3x 120 mm lub 2x 140 mm (dol)",
+    "3x 120 mm (prawy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 360 mm (prawy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 2 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt"
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "otwor wspomagajacy montaz chlodzenia na procesor",
+    "filtry antykurzowe",
+    "panel przedni ze szkla hartowanego",
+    "obsluga plyt z odwroconymi zlaczami",
+    "mozliwosc pionowego montazu karty graficznej"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "426 mm"
+  ],
+  "szerokosc": [
+    "277 mm"
+  ],
+  "glebokosc": [
+    "443 mm"
+  ],
+  "waga": [
+    "8,8 kg"
+  ],
+  "gwarancja": [
+    "12 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "c280 wht nof"
+  ],
+  "kod x-kom": [
+    "1526238"
+  ]
+}

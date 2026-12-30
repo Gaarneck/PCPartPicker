@@ -1,0 +1,103 @@
+{
+  "obslugiwane rodziny procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "gniazdo procesora": [
+    "socket am4"
+  ],
+  "chipset": [
+    "amd a520"
+  ],
+  "architektura procesora": [
+    "zen 3 (4 generacja)",
+    "zen 2 (3 generacja)"
+  ],
+  "typ obslugiwanej pamieci": [
+    "ddr4-3200 mhz",
+    "ddr4-3066 mhz",
+    "ddr4-3000 mhz",
+    "ddr4-2933 mhz",
+    "ddr4-2800 mhz",
+    "ddr4-2666 mhz",
+    "ddr4-2400 mhz",
+    "ddr4-2133 mhz"
+  ],
+  "typ obslugiwanej pamieci oc": [
+    "ddr4-4600 mhz",
+    "ddr4-4400 mhz",
+    "ddr4-4266 mhz",
+    "ddr4-4000 mhz",
+    "ddr4-3866 mhz",
+    "ddr4-3733 mhz",
+    "ddr4-3600 mhz",
+    "ddr4-3466 mhz",
+    "ddr4-3200 mhz",
+    "ddr4-3066 mhz",
+    "ddr4-3000 mhz",
+    "ddr4-2933 mhz",
+    "ddr4-2800 mhz",
+    "ddr4-2666 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "2 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "64 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 - 1 szt.",
+    "pcie 3.0 x16 - 1 szt.",
+    "pcie 3.0 x1 - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 2.0 - 2 szt.",
+    "front panel audio"
+  ],
+  "zewnetrzne zlacza": [
+    "dvi-d - 1 szt.",
+    "hdmi - 1 szt.",
+    "rj45 (lan) - 1 szt.",
+    "usb 3.2 gen. 1 - 4 szt.",
+    "usb 2.0 - 2 szt.",
+    "ps/2 - 2 szt.",
+    "audio jack - 3 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 10"
+  ],
+  "obsluga wielu kart graficznych": [
+    "nie"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "tak"
+  ],
+  "uklad audio": [
+    "realtek alc892"
+  ],
+  "lacznosc bezprzewodowa": [
+    "nie"
+  ],
+  "format": [
+    "matx"
+  ],
+  "szerokosc": [
+    "200 mm"
+  ],
+  "wysokosc": [
+    "236 mm"
+  ],
+  "kolor": [
+    "brazowy"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod x-kom": [
+    "587710"
+  ]
+}

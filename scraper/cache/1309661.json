@@ -1,0 +1,59 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "2011",
+    "2011-3",
+    "2066",
+    "am2+",
+    "am3+",
+    "fm1",
+    "fm2+",
+    "am4",
+    "am5"
+  ],
+  "liczba wentylatorow": [
+    "1x 140 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "250 - 1800 obr./min"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "zywotnosc mtbf": [
+    "100000 h"
+  ],
+  "tdp": [
+    "220 w"
+  ],
+  "wysokosc": [
+    "159 mm"
+  ],
+  "szerokosc": [
+    "144 mm"
+  ],
+  "glebokosc": [
+    "107 mm"
+  ],
+  "gwarancja": [
+    "72 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ey3a014"
+  ],
+  "kod x-kom": [
+    "1309661"
+  ]
+}

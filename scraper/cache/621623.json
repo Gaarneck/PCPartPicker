@@ -1,0 +1,66 @@
+{
+  "przeznaczenie produktu": [
+    "gaming",
+    "pc"
+  ],
+  "pojemnosc": [
+    "512 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 3.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "3300 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "2400 mb/s"
+  ],
+  "odczyt losowy": [
+    "200,000 iops"
+  ],
+  "zapis losowy": [
+    "256,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "wspolczynnik tbw": [
+    "250 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia ldpc"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "22 mm"
+  ],
+  "szerokosc": [
+    "80 mm"
+  ],
+  "glebokosc": [
+    "2,25 mm"
+  ],
+  "waga": [
+    "9 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "lnm620x512g-rnnng"
+  ],
+  "kod x-kom": [
+    "621623"
+  ]
+}

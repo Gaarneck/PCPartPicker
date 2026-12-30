@@ -1,0 +1,91 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 30"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 3.5"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 3060"
+  ],
+  "rodzaj zlacza": [
+    "pcie 4.0 x16"
+  ],
+  "pamiec": [
+    "12 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr6"
+  ],
+  "szyna pamieci": [
+    "192 bit"
+  ],
+  "przepustowosc pamieci": [
+    "360 gb/s"
+  ],
+  "efektywne taktowanie pamieci": [
+    "15000 mhz"
+  ],
+  "taktowanie rdzenia": [
+    "1792 mhz"
+  ],
+  "rdzenie cuda": [
+    "3584"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "2"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1 - 2 szt.",
+    "displayport 1.4a - 2 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12 ultimate",
+    "opengl 4.6"
+  ],
+  "zlacze zasilania": [
+    "8 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "550 w"
+  ],
+  "dlugosc": [
+    "198 mm"
+  ],
+  "szerokosc": [
+    "121 mm"
+  ],
+  "wysokosc": [
+    "39 mm"
+  ],
+  "format pcb": [
+    "atx"
+  ],
+  "liczba zajmowanych slotow": [
+    "dual slot"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja obslugi"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "gv-n3060wf2oc-12gd 2.0"
+  ],
+  "kod x-kom": [
+    "1072799"
+  ]
+}

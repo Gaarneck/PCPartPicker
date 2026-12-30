@@ -1,0 +1,51 @@
+{
+  "seria": [
+    "irdm black v silver"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (2x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "7200 mhz (pc5-57600)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 34"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo",
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozytownia (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "ir-7200d564l34s/32gdc"
+  ],
+  "kod x-kom": [
+    "1474332"
+  ]
+}

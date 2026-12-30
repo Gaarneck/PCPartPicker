@@ -1,0 +1,89 @@
+{
+  "typ obudowy": [
+    "full tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "itx",
+    "eatx (do 277 mm szerokosci)"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "2 x 3,5\"/2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "8"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "420 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "180 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "9"
+  ],
+  "opcje montazu wentylatorow": [
+    "3x 120/140 mm (przod)",
+    "1x 120 mm (tyl)",
+    "3x 120/140 mm (gora)",
+    "2x 120 mm (dol)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 360 mm (przod) - chlodnica",
+    "1 x 420 mm (przod) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "kontroler led",
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2x2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "517 mm"
+  ],
+  "szerokosc": [
+    "235 mm"
+  ],
+  "glebokosc": [
+    "497 mm"
+  ],
+  "waga": [
+    "11 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ycf-epmir-x1"
+  ],
+  "kod x-kom": [
+    "1329994"
+  ]
+}

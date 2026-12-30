@@ -1,0 +1,97 @@
+{
+  "seria karty graficznej": [
+    "radeon(tm) rx 9000"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "amd fsr 3"
+  ],
+  "uklad graficzny": [
+    "radeon(tm) rx 9070 gre"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "12 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr6"
+  ],
+  "szyna pamieci": [
+    "192 bit"
+  ],
+  "przepustowosc pamieci": [
+    "432 gb/s"
+  ],
+  "efektywne taktowanie pamieci": [
+    "19000 mhz"
+  ],
+  "taktowanie rdzenia": [
+    "2340 mhz"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "2920 mhz"
+  ],
+  "procesory strumieniowe": [
+    "3072"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "3"
+  ],
+  "podswietlenie": [
+    "tak"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1b - 2 szt.",
+    "displayport 2.1a - 2 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12",
+    "opengl 4.6"
+  ],
+  "zlacze zasilania": [
+    "8 pin - 2 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "750 w"
+  ],
+  "pobor mocy": [
+    "300 w"
+  ],
+  "dlugosc": [
+    "288 mm"
+  ],
+  "szerokosc": [
+    "132 mm"
+  ],
+  "wysokosc": [
+    "50 mm"
+  ],
+  "format pcb": [
+    "atx"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja obslugi"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "gv-r907gregaming oc-12gd"
+  ],
+  "kod x-kom": [
+    "1533740"
+  ]
+}

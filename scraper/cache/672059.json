@@ -1,0 +1,87 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "2011",
+    "2011-3",
+    "2066",
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium + miedz"
+  ],
+  "liczba wentylatorow": [
+    "1x 135 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "700 - 1500 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "ebr bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "27 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "75,16 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "135 x 135 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.2 a"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "zywotnosc mtbf": [
+    "50000 h"
+  ],
+  "tdp": [
+    "180 w"
+  ],
+  "wysokosc": [
+    "155 mm"
+  ],
+  "szerokosc": [
+    "135 mm"
+  ],
+  "glebokosc": [
+    "95 mm"
+  ],
+  "waga": [
+    "860 g"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd",
+    "instrukcja instalacji",
+    "wentylator",
+    "srubki montazowe"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "cnps10x performa st"
+  ],
+  "kod x-kom": [
+    "672059"
+  ]
+}

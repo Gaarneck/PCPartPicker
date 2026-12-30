@@ -1,0 +1,57 @@
+{
+  "seria": [
+    "beast"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "64 gb (2x32 gb)"
+  ],
+  "pojemnosc kosci": [
+    "32 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "6000 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 30"
+  ],
+  "timingi": [
+    "cl30-36-36"
+  ],
+  "napiecie": [
+    "1,4 v"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo",
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "wysokosc z chlodzeniem": [
+    "34.9 mm"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "kf560c30bbek2-64"
+  ],
+  "kod x-kom": [
+    "1353065"
+  ]
+}

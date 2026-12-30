@@ -1,0 +1,66 @@
+{
+  "przeznaczenie produktu": [
+    "gaming",
+    "pc"
+  ],
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "7000 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "6000 mb/s"
+  ],
+  "odczyt losowy": [
+    "800,000 iops"
+  ],
+  "zapis losowy": [
+    "600,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "qlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "wspolczynnik tbw": [
+    "600 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "zwiekszona odpornosc na drgania"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "2,45 mm"
+  ],
+  "szerokosc": [
+    "80 mm"
+  ],
+  "glebokosc": [
+    "22 mm"
+  ],
+  "waga": [
+    "6 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "lnq790x001t-rnnng"
+  ],
+  "kod x-kom": [
+    "1273616"
+  ]
+}

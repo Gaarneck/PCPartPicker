@@ -1,0 +1,47 @@
+{
+  "seria": [
+    "value"
+  ],
+  "rodzaj pamieci": [
+    "ddr5 cudimm"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "6400 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 52"
+  ],
+  "timingi": [
+    "cl52-52-52"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "wysokosc z chlodzeniem": [
+    "31.25 mm"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarno - zielony"
+  ],
+  "kod producenta": [
+    "kvr64a52bs8-16"
+  ],
+  "kod x-kom": [
+    "1539646"
+  ]
+}

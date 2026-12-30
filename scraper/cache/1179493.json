@@ -1,0 +1,50 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "2048 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "550 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "500 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "2 000 000 godz."
+  ],
+  "wspolczynnik tbw": [
+    "720 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "69,85 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ssdpr-cx400-02t-g2"
+  ],
+  "kod x-kom": [
+    "1179493"
+  ]
+}

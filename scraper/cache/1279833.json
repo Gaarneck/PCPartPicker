@@ -1,0 +1,52 @@
+{
+  "pojemnosc": [
+    "8000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "256 mb"
+  ],
+  "predkosc obrotowa": [
+    "5640 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "215 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "3d active balance plus",
+    "technologia raid",
+    "technologia zapisu cmr"
+  ],
+  "kolor": [
+    "czerwony"
+  ],
+  "wysokosc": [
+    "26,11 mm"
+  ],
+  "szerokosc": [
+    "101,6 mm"
+  ],
+  "glebokosc": [
+    "146,99 mm"
+  ],
+  "waga": [
+    "715 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "wd80efpx"
+  ],
+  "kod x-kom": [
+    "1279833"
+  ]
+}

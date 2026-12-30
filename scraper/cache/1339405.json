@@ -1,0 +1,44 @@
+{
+  "pojemnosc": [
+    "10000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "512 mb"
+  ],
+  "predkosc obrotowa": [
+    "7200 obr./min"
+  ],
+  "rodzaj kosci pamieci": [
+    "cmr"
+  ],
+  "niezawodnosc mtbf": [
+    "2 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "dostep do danych: 24x7"
+  ],
+  "kolor": [
+    "czarno - srebrny"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "waga": [
+    "755 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "mg10ada10te"
+  ],
+  "kod x-kom": [
+    "1339405"
+  ]
+}

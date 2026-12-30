@@ -1,0 +1,85 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 50"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 4",
+    "nvidia dlss 5"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 5070"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "12 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr7"
+  ],
+  "szyna pamieci": [
+    "192 bit"
+  ],
+  "przepustowosc pamieci": [
+    "672 gb/s"
+  ],
+  "taktowanie rdzenia": [
+    "2160 mhz"
+  ],
+  "rdzenie cuda": [
+    "6144"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "3"
+  ],
+  "podswietlenie": [
+    "tak"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1b - 1 szt.",
+    "displayport 2.1b - 3 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "zlacze zasilania": [
+    "16 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "650 w"
+  ],
+  "pobor mocy": [
+    "250 w"
+  ],
+  "dlugosc": [
+    "300 mm"
+  ],
+  "szerokosc": [
+    "120 mm"
+  ],
+  "wysokosc": [
+    "48 mm"
+  ],
+  "liczba zajmowanych slotow": [
+    "2.4 slot"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "vcg507012tfxxpb1-o"
+  ],
+  "kod x-kom": [
+    "1320568"
+  ]
+}

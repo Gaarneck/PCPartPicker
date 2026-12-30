@@ -1,0 +1,51 @@
+{
+  "moc maksymalna": [
+    "1850 w"
+  ],
+  "standard": [
+    "atx"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "pci-e 6-pin - 10 szt."
+  ],
+  "certyfikat": [
+    "80 plus platinum"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "niemodularny"
+  ],
+  "srednica wentylatora": [
+    "60 mm"
+  ],
+  "kolor": [
+    "szary"
+  ],
+  "wysokosc": [
+    "115 mm"
+  ],
+  "szerokosc": [
+    "65 mm"
+  ],
+  "glebokosc": [
+    "270 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "50350"
+  ],
+  "kod x-kom": [
+    "728987"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "argb",
+    "podswietlane wentylatory"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "m-atx",
+    "itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "1 x 2,5\"",
+    "2 x 3,5\"/2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "390 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "160 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "11"
+  ],
+  "opcje montazu wentylatorow": [
+    "2x 140 mm (przod)",
+    "3x 120 mm (przod)",
+    "1x 120 mm (tyl)",
+    "2x 140 mm (gora)",
+    "3x 120 mm (gora)",
+    "2x 120 mm (dol)",
+    "2x 120 mm (prawy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (przod) - chlodnica",
+    "1 x 140 mm (przod) - chlodnica",
+    "1 x 240 mm (przod) - chlodnica",
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "4"
+  ],
+  "zainstalowane wentylatory": [
+    "3x 120 mm (przod) - podswietlenie argb",
+    "1x 120 mm (tyl) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "kontroler argb"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt.",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "montaz zasilacza na dole obudowy",
+    "filtry antykurzowe"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "498 mm"
+  ],
+  "szerokosc": [
+    "210 mm"
+  ],
+  "glebokosc": [
+    "473 mm"
+  ],
+  "waga": [
+    "7,05 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "306-7g23w21-hh9"
+  ],
+  "kod x-kom": [
+    "1274470"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "480 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "520 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "450 mb/s"
+  ],
+  "odczyt losowy": [
+    "40,000 iops"
+  ],
+  "zapis losowy": [
+    "65,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "qlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia ncq",
+    "technologia slc",
+    "technologia s.m.a.r.t.",
+    "technologia trim"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja obslugi",
+    "oprogramowanie do klonowania dysku twardego"
+  ],
+  "kolor": [
+    "czarno - zielony"
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "69,85 mm"
+  ],
+  "glebokosc": [
+    "100,45 mm"
+  ],
+  "waga": [
+    "47,5 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "asu630ss-480gq-r"
+  ],
+  "kod x-kom": [
+    "474478"
+  ]
+}

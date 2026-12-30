@@ -1,0 +1,70 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151"
+  ],
+  "material radiatora": [
+    "aluminium + miedz"
+  ],
+  "liczba wentylatorow": [
+    "1x 92 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "do 3500 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "dual ball dynamic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "39.8 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "47 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "92 x 92 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "tdp": [
+    "95 w"
+  ],
+  "wysokosc": [
+    "48 mm"
+  ],
+  "szerokosc": [
+    "101 mm"
+  ],
+  "glebokosc": [
+    "101 mm"
+  ],
+  "waga": [
+    "365 g"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "instrukcja instalacji",
+    "srubki montazowe"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "sst-nt08-115x-v2"
+  ],
+  "kod x-kom": [
+    "600065"
+  ]
+}

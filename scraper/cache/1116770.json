@@ -1,0 +1,72 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am2+",
+    "am3+",
+    "fm1",
+    "fm2+",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "146 x 125 x 65 mm"
+  ],
+  "liczba wentylatorow": [
+    "1x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "250 - 1500 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "fluid dynamic bearing"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.22 a"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "zywotnosc mtbf": [
+    "100000 h"
+  ],
+  "tdp": [
+    "160 w"
+  ],
+  "waga": [
+    "435 g"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja instalacji",
+    "zestaw montazowy"
+  ],
+  "gwarancja": [
+    "72 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ey3a001"
+  ],
+  "kod x-kom": [
+    "1116770"
+  ]
+}

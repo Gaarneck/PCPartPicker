@@ -1,0 +1,44 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "512 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "m.2 sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "520 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "480 mb/s"
+  ],
+  "kolor": [
+    "czarno - niebieski"
+  ],
+  "wysokosc": [
+    "2,3 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "waga": [
+    "9 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "49363"
+  ],
+  "kod x-kom": [
+    "1280367"
+  ]
+}

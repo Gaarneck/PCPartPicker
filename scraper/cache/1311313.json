@@ -1,0 +1,90 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 50"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 4",
+    "nvidia dlss 5"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 5090"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "32 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr7"
+  ],
+  "szyna pamieci": [
+    "512 bit"
+  ],
+  "przepustowosc pamieci": [
+    "1792 gb/s"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "2580 mhz",
+    "2610 mhz oc mode"
+  ],
+  "rdzenie cuda": [
+    "21760"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "4"
+  ],
+  "podswietlenie": [
+    "tak"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1b - 2 szt.",
+    "displayport 2.1a - 3 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "opengl 4.6"
+  ],
+  "zlacze zasilania": [
+    "16 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "1000 w"
+  ],
+  "dlugosc": [
+    "358 mm"
+  ],
+  "szerokosc": [
+    "149 mm"
+  ],
+  "wysokosc": [
+    "76 mm"
+  ],
+  "liczba zajmowanych slotow": [
+    "3.8 slot"
+  ],
+  "dolaczone akcesoria": [
+    "wspornik",
+    "adapter pcie 16pin do 4x 8pin"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "rog-astral-rtx5090-o32g-gaming"
+  ],
+  "kod x-kom": [
+    "1311313"
+  ]
+}

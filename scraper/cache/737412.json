@@ -1,0 +1,53 @@
+{
+  "seria": [
+    "impact"
+  ],
+  "rodzaj pamieci": [
+    "ddr5 sodimm"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "szybkosc transferu": [
+    "4800 mt/s"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 38"
+  ],
+  "timingi": [
+    "cl38-38-38"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "obslugiwane profile oc": [
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "kf548s38ib-16"
+  ],
+  "kod x-kom": [
+    "737412"
+  ]
+}

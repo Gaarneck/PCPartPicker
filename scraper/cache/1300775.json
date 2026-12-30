@@ -1,0 +1,59 @@
+{
+  "moc maksymalna": [
+    "750 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 20+4 (24) pin - 1 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "pci-e 2.0 6+2 (8) pin - 3 szt.",
+    "sata - 6 szt.",
+    "12vhpwr - 1 szt.",
+    "pata 4-pin - 1 szt."
+  ],
+  "sprawnosc": [
+    "92% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "certyfikat": [
+    "80 plus gold"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "elementy montazowe"
+  ],
+  "wysokosc": [
+    "150 mm"
+  ],
+  "szerokosc": [
+    "160 mm"
+  ],
+  "glebokosc": [
+    "86 mm"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bp003eu"
+  ],
+  "kod x-kom": [
+    "1300775"
+  ]
+}

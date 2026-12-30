@@ -1,0 +1,47 @@
+{
+  "seria": [
+    "viper venom"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (2x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "szybkosc transferu": [
+    "6400 mt/s"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 38"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "pvv532g640c38k"
+  ],
+  "kod x-kom": [
+    "1603139"
+  ]
+}

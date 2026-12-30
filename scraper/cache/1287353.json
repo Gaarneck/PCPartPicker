@@ -1,0 +1,112 @@
+{
+  "budowa sekcji zasilania": [
+    "16+1+1+1+1"
+  ],
+  "chlodzenie sekcji zasilania radiatorem": [
+    "tak (w pelni chlodzona sekcja zasilania aluminiowym radiatorem)"
+  ],
+  "kompatybilnosc z dyskami ssd m.2 z radiatorem": [
+    "nie"
+  ],
+  "rodzaj chlodzenia chipsetu plyty glownej": [
+    "pasywny"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "intel core ultra"
+  ],
+  "gniazdo procesora": [
+    "socket 1851"
+  ],
+  "chipset": [
+    "intel z890"
+  ],
+  "architektura procesora": [
+    "arrow lake (15 generacja)"
+  ],
+  "typ obslugiwanej pamieci oc": [
+    "ddr5-8666 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "4 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "256 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 - 4 szt.",
+    "pcie 5.0 x16 - 1 szt.",
+    "pcie 4.0 x16 - 2 szt.",
+    "pcie 4.0 x1 - 1 szt.",
+    "usb 3.2 gen. 2x2 typu-c - 1 szt.",
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 2.0 - 2 szt.",
+    "zlacze argb 3 pin - 3 szt.",
+    "zlacze rgb 4 pin - 1 szt.",
+    "front panel audio",
+    "zlacze wentylatora cpu 4 pin - 2 szt.",
+    "zlacze wentylatora sys/cha - 5 szt.",
+    "zlacze pompy aio - 1 szt.",
+    "zlacze zasilania 8 pin - 2 szt.",
+    "zlacze zasilania 24 pin - 1 szt.",
+    "zlacze modulu tpm - 1 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "hdmi - 1 szt.",
+    "displayport - 1 szt.",
+    "rj45 (lan) 2.5 gbps - 1 szt.",
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2 - 1 szt.",
+    "usb 2.0 - 4 szt.",
+    "thunderbolt 4 - 2 szt.",
+    "audio jack - 3 szt.",
+    "zlacze anteny wi-fi - 2 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 5",
+    "raid 10"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "tak"
+  ],
+  "uklad audio": [
+    "realtek alc897"
+  ],
+  "lacznosc bezprzewodowa": [
+    "wi-fi 6e (802.11 a/b/g/n/ac/ax)",
+    "bluetooth 5.4"
+  ],
+  "dodatkowe informacje": [
+    "podswietlenie led"
+  ],
+  "format": [
+    "atx"
+  ],
+  "szerokosc": [
+    "305 mm"
+  ],
+  "wysokosc": [
+    "244 mm"
+  ],
+  "dolaczone akcesoria": [
+    "elementy montazowe",
+    "kabel sata - 4 szt."
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "4710483947476"
+  ],
+  "kod x-kom": [
+    "1287353"
+  ]
+}

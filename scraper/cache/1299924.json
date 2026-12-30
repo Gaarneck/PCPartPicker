@@ -1,0 +1,105 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "m-atx",
+    "itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\" (konwertowalne z 1 zatoki 3,5\")",
+    "1 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "4",
+    "+6 pionowo"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "422 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "183 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "7"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm (tyl)",
+    "3x 120 mm (gora)",
+    "1x 120/140 mm (dol)",
+    "2x 120/140 mm (prawy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 120 mm (prawy bok) - chlodnica",
+    "1 x 140 mm (prawy bok) - chlodnica",
+    "1 x 240 mm (prawy bok) - chlodnica",
+    "1 x 280 mm (prawy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "2"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 120 mm (tyl)",
+    "1x 120 mm (dol)"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt"
+  ],
+  "material": [
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "otwor wspomagajacy montaz chlodzenia na procesor",
+    "montaz zasilacza na dole obudowy",
+    "filtry antykurzowe",
+    "panel przedni ze szkla hartowanego",
+    "zdejmowany gorny panel",
+    "zdejmowany przedni panel",
+    "mozliwosc montazu chlodzenia wodnego"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja montazu",
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "472 mm"
+  ],
+  "szerokosc": [
+    "240 mm"
+  ],
+  "glebokosc": [
+    "439 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "gehy-021 // cs-hyte-y40-ww"
+  ],
+  "kod x-kom": [
+    "1299924"
+  ]
+}

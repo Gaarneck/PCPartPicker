@@ -1,0 +1,56 @@
+{
+  "kompatybilnosc": [
+    "tr4",
+    "strx4",
+    "swrx8",
+    "str5",
+    "sp3",
+    "sp6",
+    "swrx9"
+  ],
+  "rozmiar radiatora": [
+    "394 x 120 x 28 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "600 - 2800 obr./min"
+  ],
+  "maksymalny poziom halasu": [
+    "46 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "87 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.38 a"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "sst-xe360-tr5"
+  ],
+  "kod x-kom": [
+    "1480587"
+  ]
+}

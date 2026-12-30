@@ -1,0 +1,56 @@
+{
+  "seria": [
+    "vengeance rgb"
+  ],
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (2x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "3200 mhz (pc4-25600)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 16"
+  ],
+  "timingi": [
+    "cl16-20-20-38"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "wysokosc z chlodzeniem": [
+    "45 mm"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "tak"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "cmg16gx4m2e3200c16"
+  ],
+  "kod x-kom": [
+    "747572"
+  ]
+}

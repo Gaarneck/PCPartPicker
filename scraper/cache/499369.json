@@ -1,0 +1,59 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "480 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "550 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "480 mb/s"
+  ],
+  "odczyt losowy": [
+    "75,000 iops"
+  ],
+  "zapis losowy": [
+    "70,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "2 000 000 godz."
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia trim"
+  ],
+  "kolor": [
+    "szary"
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "69,85 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "gp-gstfs31480gntd"
+  ],
+  "kod x-kom": [
+    "499369"
+  ]
+}

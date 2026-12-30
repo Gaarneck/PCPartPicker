@@ -1,0 +1,48 @@
+{
+  "pojemnosc": [
+    "2000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "256 mb"
+  ],
+  "predkosc obrotowa": [
+    "7200 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "215 mb/s"
+  ],
+  "minimalna glosnosc pracy": [
+    "27 db"
+  ],
+  "dodatkowe informacje": [
+    "technologia smr",
+    "zaawansowane formatowanie (af)"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,6 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "450 g"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "wd20ezbx"
+  ],
+  "kod x-kom": [
+    "1160833"
+  ]
+}

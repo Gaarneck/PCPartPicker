@@ -1,0 +1,62 @@
+{
+  "moc maksymalna": [
+    "750 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 5.0 12+4 (16) pin - 1 szt",
+    "pci-e 2.0 6+2 (8) pin - 3 szt.",
+    "molex 4-pin - 2 szt.",
+    "sata - 8 szt."
+  ],
+  "sprawnosc": [
+    "85% przy 230v oraz obciazeniu 50%"
+  ],
+  "certyfikat": [
+    "80 plus bronze"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)",
+    "przed wlaczeniem zasilacza bez obciazenia (nlo)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "niemodularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "140 mm"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "r-pl750d-fc0b-eu-v2"
+  ],
+  "kod x-kom": [
+    "1278763"
+  ]
+}

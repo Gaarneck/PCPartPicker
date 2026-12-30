@@ -1,0 +1,93 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "m-atx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "1 x 3,5\"/2,5\"",
+    "1 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "315 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "170 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "6"
+  ],
+  "opcje montazu wentylatorow": [
+    "3x 120 mm lub 2x 140 mm (przod)",
+    "1x 120 mm (tyl)",
+    "2x 120/140 mm (gora)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (przod) - chlodnica",
+    "1 x 140 mm (przod) - chlodnica",
+    "1 x 240 mm (przod) - chlodnica",
+    "1 x 280 mm (przod) - chlodnica",
+    "1 x 360 mm (przod) - chlodnica",
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "1"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 120 mm (tyl) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "kontroler rgb",
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 1 szt.",
+    "usb 3.2 gen. 1 - 2 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt.",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "material": [
+    "stal",
+    "szklo",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "czarno - szary"
+  ],
+  "wysokosc": [
+    "460 mm"
+  ],
+  "szerokosc": [
+    "210 mm"
+  ],
+  "glebokosc": [
+    "378 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "cgr-5cc6g-rgb"
+  ],
+  "kod x-kom": [
+    "1266753"
+  ]
+}

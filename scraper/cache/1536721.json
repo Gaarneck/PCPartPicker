@@ -1,0 +1,101 @@
+{
+  "typ obudowy": [
+    "middle tower hidden connector"
+  ],
+  "panel boczny": [
+    "szklo hartowane",
+    "metal",
+    "z oknem"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "microatx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "1 x 3,5\"/2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "5"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "410 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "162 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "13"
+  ],
+  "opcje montazu wentylatorow": [
+    "2x 120 mm (tyl)",
+    "3x 120 mm (gora)",
+    "3x 120 mm (dol)",
+    "3x 120 mm (prawy bok)",
+    "2x 120 mm (prawy bok), bez ssd/hdd"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 240 mm (prawy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "1"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 120 mm (prawy bok)"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "material": [
+    "aluminium",
+    "stal",
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "otwor wspomagajacy montaz chlodzenia na procesor",
+    "montaz zasilacza na dole obudowy",
+    "filtry antykurzowe",
+    "panel gorny ze szkla hartowanego",
+    "panel przedni ze szkla hartowanego",
+    "dwukomorowa konstrukcja",
+    "obsluga plyt z odwroconymi zlaczami"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "395 mm"
+  ],
+  "szerokosc": [
+    "275 mm"
+  ],
+  "glebokosc": [
+    "420 mm"
+  ],
+  "gwarancja": [
+    "12 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "o11vmx"
+  ],
+  "kod x-kom": [
+    "1536721"
+  ]
+}

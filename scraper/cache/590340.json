@@ -1,0 +1,47 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "1024 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "550 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "500 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "2 000 000 godz."
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "69,85 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "ssdpr-cx400-01t-g2"
+  ],
+  "kod x-kom": [
+    "590340"
+  ]
+}

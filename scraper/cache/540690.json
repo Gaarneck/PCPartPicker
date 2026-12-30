@@ -1,0 +1,53 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "2000 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "540 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "500 mb/s"
+  ],
+  "rodzaj kosci pamieci": [
+    "qlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia trim"
+  ],
+  "kolor": [
+    "czarno - niebieski"
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "70 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "ct2000bx500ssd1"
+  ],
+  "kod x-kom": [
+    "540690"
+  ]
+}

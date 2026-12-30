@@ -1,0 +1,66 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "1024 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 5.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "14000 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "7500 mb/s"
+  ],
+  "odczyt losowy": [
+    "1,600,000 iops"
+  ],
+  "zapis losowy": [
+    "1,000,000 iops"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "wspolczynnik tbw": [
+    "750 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia s.m.a.r.t.",
+    "technologia trim",
+    "technologia dynamic thermal guard",
+    "obsluga directstorage",
+    "odpornosc na wstrzasy"
+  ],
+  "kolor": [
+    "czarno - srebrny"
+  ],
+  "wysokosc": [
+    "2,45 mm"
+  ],
+  "szerokosc": [
+    "80 mm"
+  ],
+  "glebokosc": [
+    "22 mm"
+  ],
+  "waga": [
+    "6 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "lnm990x001t-rnnng"
+  ],
+  "kod x-kom": [
+    "1343703"
+  ]
+}

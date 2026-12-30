@@ -1,0 +1,64 @@
+{
+  "moc maksymalna": [
+    "750 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 5.0 12+4 (16) pin - 1 szt",
+    "molex 4-pin - 2 szt.",
+    "sata - 6 szt."
+  ],
+  "sprawnosc": [
+    "82-85% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "certyfikat": [
+    "80 plus bronze"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)",
+    "przed wlaczeniem zasilacza bez obciazenia (nlo)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "niemodularny"
+  ],
+  "srednica wentylatora": [
+    "135 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "mtbf> 100 000 godzin"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "150 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "pylon750iib-bkceu"
+  ],
+  "kod x-kom": [
+    "1368388"
+  ]
+}

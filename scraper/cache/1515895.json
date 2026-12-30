@@ -1,0 +1,99 @@
+{
+  "typ obudowy": [
+    "middle tower hidden connector"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx",
+    "eatx (do 280 mm szerokosci)"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "3 x 2,5\"",
+    "1 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "412 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "172 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "8"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm (tyl)",
+    "3x 120 mm lub 2x 140 mm (gora)",
+    "2x 120 mm (dol)",
+    "2x 120 mm (prawy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "4"
+  ],
+  "zainstalowane wentylatory": [
+    "2x 120 mm (dol) - podswietlenie argb",
+    "2x 120 mm (prawy bok) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "kontroler rgb",
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 3.2 gen. 1 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt"
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "filtry antykurzowe",
+    "panel przedni ze szkla hartowanego",
+    "dwukomorowa konstrukcja",
+    "obsluga plyt z odwroconymi zlaczami"
+  ],
+  "wysokosc": [
+    "441 mm"
+  ],
+  "szerokosc": [
+    "297 mm"
+  ],
+  "glebokosc": [
+    "434 mm"
+  ],
+  "waga": [
+    "9,7 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "fd-c-pov2a-02"
+  ],
+  "kod x-kom": [
+    "1515895"
+  ]
+}

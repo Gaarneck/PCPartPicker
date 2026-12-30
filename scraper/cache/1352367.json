@@ -1,0 +1,60 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "360 x 120 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "predkosc obrotowa": [
+    "500 - 2050 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "rifle bearing"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "64,9 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "3-pin",
+    "+ 3 pin argb"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "wysokosc": [
+    "27,2 mm"
+  ],
+  "szerokosc": [
+    "119,6 mm"
+  ],
+  "glebokosc": [
+    "394 mm"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "001352367"
+  ],
+  "kod x-kom": [
+    "1352367"
+  ]
+}

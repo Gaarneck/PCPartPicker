@@ -1,0 +1,51 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "128 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "550 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "480 mb/s"
+  ],
+  "odczyt losowy": [
+    "40,000 iops"
+  ],
+  "zapis losowy": [
+    "50,000 iops"
+  ],
+  "dodatkowe informacje": [
+    "technologia s.m.a.r.t.",
+    "technologia trim"
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "70 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "waga": [
+    "46 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "p220s128g25"
+  ],
+  "kod x-kom": [
+    "1111808"
+  ]
+}

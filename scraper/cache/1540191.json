@@ -1,0 +1,64 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "277 x 120 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "1x 240 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "do 2400 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "fluid dynamic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "31.9 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "75 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "240 x 120 x 26 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "5 v"
+  ],
+  "podswietlenie": [
+    "rgb"
+  ],
+  "zywotnosc mtbf": [
+    "60000 h"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "rl-kr24c-b1"
+  ],
+  "kod x-kom": [
+    "1540191"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "seria": [
+    "thor"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (2x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "6000 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 38"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo",
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "wysokosc z chlodzeniem": [
+    "45 mm"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "tak"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozytownia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ld5u16g60c38bv-rgd"
+  ],
+  "kod x-kom": [
+    "1547478"
+  ]
+}

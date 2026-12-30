@@ -1,0 +1,88 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "m-atx",
+    "itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "425 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "170 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "10"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm (tyl)",
+    "3x 120 mm lub 2x 140 mm (gora)",
+    "2x 120 mm (tunel zasilacza)",
+    "3x 120 mm (prawy bok)",
+    "1x 120 mm (plyta montazowa)"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "7"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 120 mm (tyl) - podswietlenie argb",
+    "3x 120 mm (dol) - podswietlenie argb",
+    "3x 120 mm (prawy bok) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "kontroler led",
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "hd audio (ctia - spk/mic)"
+  ],
+  "material": [
+    "szklo hartowane",
+    "stal spcc"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "454 mm"
+  ],
+  "szerokosc": [
+    "218 mm"
+  ],
+  "glebokosc": [
+    "434 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ds900 black + fans"
+  ],
+  "kod x-kom": [
+    "1283559"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "394 x 119,2 x 29,2 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "predkosc obrotowa": [
+    "900 - 2600 obr./min"
+  ],
+  "maksymalny poziom halasu": [
+    "36.4 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "85,2 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 30 mm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "waga": [
+    "2,5 kg"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy",
+    "kabel rozgaleznika pwm 1 do 3",
+    "splitter argb"
+  ],
+  "gwarancja": [
+    "72 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "la200n2wh36deu"
+  ],
+  "kod x-kom": [
+    "1352419"
+  ]
+}

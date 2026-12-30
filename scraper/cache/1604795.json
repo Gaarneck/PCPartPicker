@@ -1,0 +1,57 @@
+{
+  "pojemnosc": [
+    "12000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "512 mb"
+  ],
+  "predkosc obrotowa": [
+    "7200 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "260 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "260 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "technologia ncq",
+    "technologia zapisu cmr",
+    "technologia nasware",
+    "dostep do danych: 24x7",
+    "zgodnosc z systemami nas",
+    "limit obciazenia: 180 tb/rok",
+    "600 000 cykli start/stop",
+    "zgodnosc z systemami nas do 8 dyskow"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,6 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "750 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "wd120efgx"
+  ],
+  "kod x-kom": [
+    "1604795"
+  ]
+}

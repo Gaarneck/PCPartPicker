@@ -1,0 +1,111 @@
+{
+  "budowa sekcji zasilania": [
+    "12+2+1"
+  ],
+  "chlodzenie sekcji zasilania radiatorem": [
+    "tak (w pelni chlodzona sekcja zasilania aluminiowym radiatorem)"
+  ],
+  "kompatybilnosc z dyskami ssd m.2 z radiatorem": [
+    "tak - brak kolizji"
+  ],
+  "rodzaj chlodzenia chipsetu plyty glownej": [
+    "pasywny"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "gniazdo procesora": [
+    "socket am5"
+  ],
+  "chipset": [
+    "x870"
+  ],
+  "architektura procesora": [
+    "zen 5 (6 generacja)",
+    "zen 4 (5 generacja)"
+  ],
+  "typ obslugiwanej pamieci oc": [
+    "ddr5-8000 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "4 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "256 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 pcie nvme 5.0 x4 - 1 szt.",
+    "m.2 pcie nvme 4.0 x4 - 2 szt.",
+    "pcie 5.0 x16 - 1 szt.",
+    "pcie 4.0 x16 (tryb x1) - 2 szt.",
+    "pcie 3.0 x16 (tryb x1) - 1 szt.",
+    "usb 3.2 gen. 2x2 typu-c - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 2.0 - 2 szt.",
+    "zlacze argb 3 pin - 3 szt.",
+    "zlacze com - 1 szt.",
+    "front panel audio",
+    "zlacze wentylatora cpu 4 pin - 2 szt.",
+    "zlacze wentylatora sys/cha - 4 szt.",
+    "zlacze pompy aio - 1 szt.",
+    "zlacze zasilania 8 pin - 2 szt.",
+    "zlacze zasilania 24 pin - 1 szt.",
+    "zlacze modulu tpm - 1 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "hdmi - 1 szt.",
+    "rj45 (lan) 2.5 gbps - 1 szt.",
+    "usb4 - 2 szt.",
+    "usb 3.2 gen. 1 - 3 szt.",
+    "usb 3.2 gen. 2 - 1 szt.",
+    "usb 2.0 - 4 szt.",
+    "audio jack - 3 szt.",
+    "zlacze anteny wi-fi - 2 szt.",
+    "przycisk bios flashback - 1 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 5",
+    "raid 10"
+  ],
+  "obsluga wielu kart graficznych": [
+    "nie"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "tak"
+  ],
+  "uklad audio": [
+    "realtek hd audio"
+  ],
+  "lacznosc bezprzewodowa": [
+    "wi-fi 7 (802.11 be)",
+    "bluetooth 5.4"
+  ],
+  "format": [
+    "atx"
+  ],
+  "szerokosc": [
+    "305 mm"
+  ],
+  "wysokosc": [
+    "244 mm"
+  ],
+  "dolaczone akcesoria": [
+    "antena wi-fi 2.4/5 ghz  - 1 szt.",
+    "kabel sata - 2 szt."
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod x-kom": [
+    "1356722"
+  ]
+}

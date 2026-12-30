@@ -1,0 +1,54 @@
+{
+  "seria": [
+    "turbojet"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (2x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "szybkosc transferu": [
+    "6000 mt/s"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 30"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo",
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "wysokosc z chlodzeniem": [
+    "37 mm"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozytownia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "agi6awt16ud858-dr"
+  ],
+  "kod x-kom": [
+    "1531207"
+  ]
+}

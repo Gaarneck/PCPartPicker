@@ -1,0 +1,72 @@
+{
+  "moc maksymalna": [
+    "850 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 18+10 (28) pin - 1 szt.",
+    "cpu / pci-e (8) pin - 5 szt.",
+    "cpu / pci-e (8) pin - 2 szt.",
+    "pci-e 5.0 12+4 (16) pin - 1 szt"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "pci-e 2.0 6+2 (8) pin - 3 szt.",
+    "pci-e 5.1 12v-2x6 (16) pin - 1 szt.",
+    "molex 4-pin - 2 szt.",
+    "sata - 6 szt.",
+    "atx 24-pin - 1 szt."
+  ],
+  "sprawnosc": [
+    "89-92% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "certyfikat": [
+    "cybenetics titanium",
+    "80 plus platinum"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)",
+    "przed wlaczeniem zasilacza bez obciazenia (nlo)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarno - srebrny"
+  ],
+  "dodatkowe informacje": [
+    "wentylator z lozyskiem hydraulicznym"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "150 mm"
+  ],
+  "gwarancja": [
+    "84 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "pro a850pl pcie5"
+  ],
+  "kod x-kom": [
+    "1524481"
+  ]
+}

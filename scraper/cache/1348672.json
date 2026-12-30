@@ -1,0 +1,35 @@
+{
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "3200 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 22"
+  ],
+  "napiecie": [
+    "1,2 v"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "sp016gblfu320x02"
+  ],
+  "kod x-kom": [
+    "1348672"
+  ]
+}

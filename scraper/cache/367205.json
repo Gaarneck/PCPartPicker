@@ -1,0 +1,47 @@
+{
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "64 mb"
+  ],
+  "predkosc obrotowa": [
+    "5400 obr./min"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "minimalna glosnosc pracy": [
+    "22 db"
+  ],
+  "dodatkowe informacje": [
+    "dostep do danych: 24x7"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,6 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "450 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "wd10purz"
+  ],
+  "kod x-kom": [
+    "367205"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "seria": [
+    "viper venom"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (2x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "6000 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 36"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "vv516g60c36ak"
+  ],
+  "kod x-kom": [
+    "1568973"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "seria": [
+    "value"
+  ],
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (2x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "2666 mhz (pc4-21300)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 19"
+  ],
+  "timingi": [
+    "cl19-19-19-43"
+  ],
+  "napiecie": [
+    "1,2 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "f4-2666c19d-16gnt"
+  ],
+  "kod x-kom": [
+    "427832"
+  ]
+}

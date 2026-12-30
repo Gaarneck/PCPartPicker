@@ -1,0 +1,64 @@
+{
+  "moc maksymalna": [
+    "650 w"
+  ],
+  "standard": [
+    "atx"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 1 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 2 szt.",
+    "molex 4-pin - 4 szt.",
+    "sata - 6 szt.",
+    "fdd - 1 szt."
+  ],
+  "sprawnosc": [
+    "88% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "certyfikat": [
+    "80 plus bronze"
+  ],
+  "zabezpieczenia": [
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "niemodularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "cicha praca wentylatora",
+    "wentylator z lozyskiem hydraulicznym"
+  ],
+  "dolaczone akcesoria": [
+    "elementy montazowe"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "140 mm"
+  ],
+  "glebokosc": [
+    "150 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ps-spd-0650nnsabe-1"
+  ],
+  "kod x-kom": [
+    "669013"
+  ]
+}

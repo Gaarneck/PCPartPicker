@@ -1,0 +1,84 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "cieplowody": [
+    "6 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "400 - 2000 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "hydraulic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "30 db"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0,13 a"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "tdp": [
+    "260 w"
+  ],
+  "maksymalna wysokosc pamieci ram": [
+    "bez ograniczen"
+  ],
+  "wysokosc": [
+    "157 mm"
+  ],
+  "szerokosc": [
+    "120 mm"
+  ],
+  "glebokosc": [
+    "142 mm"
+  ],
+  "waga": [
+    "1190 g"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy intel & amd",
+    "instrukcja instalacji",
+    "zapinka do wentylatora - 4 szt."
+  ],
+  "gwarancja": [
+    "72 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "smxc068"
+  ],
+  "kod x-kom": [
+    "1307398"
+  ]
+}

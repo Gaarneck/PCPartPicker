@@ -1,0 +1,67 @@
+{
+  "moc maksymalna": [
+    "1200 w"
+  ],
+  "standard": [
+    "sfx-l",
+    "atx 3.1"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 20+4 (24) pin - 1 szt.",
+    "cpu / pci-e 4+4 (8) pin - 2 szt.",
+    "cpu / pci-e (8) pin - 4 szt.",
+    "pci-e 5.0 12+4 (16) pin - 2 szt.",
+    "sata - 6 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 5.0 12+4 (16) pin - 2 szt",
+    "pci-e 2.0 6+2 (8) pin - 4 szt.",
+    "molex 4-pin - 4 szt.",
+    "sata - 6 szt."
+  ],
+  "certyfikat": [
+    "80 plus titanium"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "kolor": [
+    "bialo - czarny"
+  ],
+  "dodatkowe informacje": [
+    "mtbf> 120 000 godzin"
+  ],
+  "dolaczone akcesoria": [
+    "adapter sfx na atx",
+    "kabel zasilajacy",
+    "elementy montazowe"
+  ],
+  "wysokosc": [
+    "63,5 mm"
+  ],
+  "szerokosc": [
+    "125 mm"
+  ],
+  "glebokosc": [
+    "125 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "90ye00n0-b0na00"
+  ],
+  "kod x-kom": [
+    "1470831"
+  ]
+}

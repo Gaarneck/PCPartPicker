@@ -1,0 +1,57 @@
+{
+  "moc maksymalna": [
+    "650 w"
+  ],
+  "standard": [
+    "atx"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 1 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 4 szt.",
+    "molex 4-pin - 4 szt.",
+    "sata - 9 szt.",
+    "fdd - 1 szt."
+  ],
+  "sprawnosc": [
+    "90% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "certyfikat": [
+    "80 plus gold"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "140 mm"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "160 mm"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ps-tpg-0650fpcgeu-r"
+  ],
+  "kod x-kom": [
+    "402139"
+  ]
+}

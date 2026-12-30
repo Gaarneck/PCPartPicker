@@ -1,0 +1,108 @@
+{
+  "budowa sekcji zasilania": [
+    "32+3+3+3"
+  ],
+  "chlodzenie sekcji zasilania radiatorem": [
+    "tak (w pelni chlodzona sekcja zasilania aluminiowym radiatorem)"
+  ],
+  "kompatybilnosc z dyskami ssd m.2 z radiatorem": [
+    "nie"
+  ],
+  "rodzaj chlodzenia chipsetu plyty glownej": [
+    "aktywne"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "amd ryzen(tm) threadripper pro"
+  ],
+  "gniazdo procesora": [
+    "socket str5"
+  ],
+  "chipset": [
+    "amd wrx90"
+  ],
+  "architektura procesora": [
+    "zen 5 (6 generacja)",
+    "zen 4 (5 generacja)"
+  ],
+  "liczba bankow pamieci": [
+    "8 x dimm"
+  ],
+  "architektura pamieci": [
+    "octal-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 pcie nvme 5.0 x4 - 4 szt.",
+    "m.2 (wi-fi) - 1 szt.",
+    "pcie 5.0 x16 (tryb x8) - 1 szt.",
+    "pcie 5.0 x16 - 6 szt.",
+    "usb 3.2 gen. 2x2 typu-c - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 2.0 - 2 szt.",
+    "zlacze com - 1 szt.",
+    "front panel audio",
+    "zlacze wentylatora cpu 4 pin - 2 szt.",
+    "zlacze wentylatora sys/cha - 5 szt.",
+    "zlacze zasilania 24 pin - 1 szt.",
+    "zlacze modulu tpm - 1 szt.",
+    "czujnik temperatury - 1 szt.",
+    "zlacze zasilania 8 pin - 6 szt.",
+    "slimsas - 2 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "vga (d-sub) - 1 szt.",
+    "mini displayport - 2 szt.",
+    "rj45 (lan) 10 gbps - 2 szt.",
+    "management lan - 1 szt.",
+    "usb 4 type-c - 2 szt.",
+    "usb 3.2 gen. 2 - 6 szt.",
+    "usb 2.0 - 1 szt.",
+    "audio jack - 2 szt.",
+    "przycisk clear cmos - 1 szt.",
+    "flash bios button - 1 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 5",
+    "raid 10"
+  ],
+  "obsluga wielu kart graficznych": [
+    "nie"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "nie"
+  ],
+  "uklad audio": [
+    "realtek alc1220p"
+  ],
+  "lacznosc bezprzewodowa": [
+    "nie"
+  ],
+  "format": [
+    "eeb"
+  ],
+  "szerokosc": [
+    "330 mm"
+  ],
+  "wysokosc": [
+    "305 mm"
+  ],
+  "dolaczone akcesoria": [
+    "elementy montazowe",
+    "kabel sata - 4 szt.",
+    "kabel displayport -> mini displayport - 2 szt."
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "90mb1fw0-m0eay0"
+  ],
+  "kod x-kom": [
+    "1513751"
+  ]
+}

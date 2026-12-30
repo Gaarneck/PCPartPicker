@@ -1,0 +1,44 @@
+{
+  "seria": [
+    "viper venom"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "6000 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 36"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "kolor": [
+    "bialo - szary"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "vv516g60c36a"
+  ],
+  "kod x-kom": [
+    "1614455"
+  ]
+}

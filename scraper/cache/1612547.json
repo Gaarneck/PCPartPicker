@@ -1,0 +1,65 @@
+{
+  "przeznaczenie produktu": [
+    "pc",
+    "playstation 5"
+  ],
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "7100 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "6200 mb/s"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "wspolczynnik tbw": [
+    "640 tb"
+  ],
+  "radiator": [
+    "tak"
+  ],
+  "dodatkowe informacje": [
+    "technologia ldpc",
+    "technologia s.m.a.r.t.",
+    "technologia trim",
+    "kompatybilnosc z playstation 5",
+    "temperatura pracy 0degc - 70degc",
+    "3d nand"
+  ],
+  "kolor": [
+    "niebieski"
+  ],
+  "wysokosc": [
+    "5,8 mm"
+  ],
+  "szerokosc": [
+    "24,6 mm"
+  ],
+  "glebokosc": [
+    "82 mm"
+  ],
+  "waga": [
+    "7,4 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "m280cs2341ps5-1tb-rb"
+  ],
+  "kod x-kom": [
+    "1612547"
+  ]
+}

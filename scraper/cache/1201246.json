@@ -1,0 +1,64 @@
+{
+  "moc maksymalna": [
+    "350 w"
+  ],
+  "standard": [
+    "atx"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 1 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 2 szt.",
+    "molex 4-pin - 2 szt.",
+    "sata - 6 szt."
+  ],
+  "sprawnosc": [
+    "85% przy 230v oraz obciazeniu 50%"
+  ],
+  "certyfikat": [
+    "80 plus"
+  ],
+  "zabezpieczenia": [
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "niemodularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "wentylator z lozyskiem hydraulicznym",
+    "spelnia wymogi dyrektywy erp 2010"
+  ],
+  "dolaczone akcesoria": [
+    "elementy montazowe"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "140 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "r-pf350d-ha0b-eu"
+  ],
+  "kod x-kom": [
+    "1201246"
+  ]
+}

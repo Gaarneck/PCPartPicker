@@ -1,0 +1,51 @@
+{
+  "moc maksymalna": [
+    "1800 w"
+  ],
+  "standard": [
+    "atx"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "pci-e 6-pin - 10 szt."
+  ],
+  "certyfikat": [
+    "80 plus platinum"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "niemodularny"
+  ],
+  "srednica wentylatora": [
+    "60 mm"
+  ],
+  "kolor": [
+    "szary"
+  ],
+  "wysokosc": [
+    "109 mm"
+  ],
+  "szerokosc": [
+    "240 mm"
+  ],
+  "glebokosc": [
+    "63 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "50349"
+  ],
+  "kod x-kom": [
+    "728982"
+  ]
+}

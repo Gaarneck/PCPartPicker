@@ -1,0 +1,53 @@
+{
+  "seria": [
+    "renegade"
+  ],
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (2x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "3600 mhz (pc4-28800)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 16"
+  ],
+  "timingi": [
+    "cl16-20-20"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "kf436c16rb2k2/16"
+  ],
+  "kod x-kom": [
+    "1206272"
+  ]
+}

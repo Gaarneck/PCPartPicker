@@ -1,0 +1,41 @@
+{
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "4 gb (1x4 gb)"
+  ],
+  "pojemnosc kosci": [
+    "4 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "3200 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 22"
+  ],
+  "napiecie": [
+    "1,2 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "afld44pk1p"
+  ],
+  "kod x-kom": [
+    "1540302"
+  ]
+}

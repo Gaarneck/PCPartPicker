@@ -1,0 +1,44 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "256 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "m.2 sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "520 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "470 mb/s"
+  ],
+  "kolor": [
+    "czarno - niebieski"
+  ],
+  "wysokosc": [
+    "2,3 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "waga": [
+    "9 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "49362"
+  ],
+  "kod x-kom": [
+    "1280366"
+  ]
+}

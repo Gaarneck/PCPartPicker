@@ -1,0 +1,41 @@
+{
+  "pojemnosc": [
+    "4000 gb"
+  ],
+  "format": [
+    "2.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "128 mb"
+  ],
+  "predkosc obrotowa": [
+    "5400 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "140 mb/s"
+  ],
+  "wysokosc": [
+    "15 mm"
+  ],
+  "szerokosc": [
+    "69,85 mm"
+  ],
+  "glebokosc": [
+    "100,35 mm"
+  ],
+  "waga": [
+    "190 g"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "st4000lm024"
+  ],
+  "kod x-kom": [
+    "1189893"
+  ]
+}

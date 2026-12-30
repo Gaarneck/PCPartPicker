@@ -1,0 +1,63 @@
+{
+  "rodzina procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "seria procesora": [
+    "ryzen(tm) 5 8500g"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket am5"
+  ],
+  "architektura": [
+    "zen 4"
+  ],
+  "taktowanie rdzenia": [
+    "3.5 ghz (5.0 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "6 rdzeni"
+  ],
+  "liczba watkow": [
+    "12 watkow"
+  ],
+  "odblokowany mnoznik": [
+    "nie"
+  ],
+  "pamiec podreczna": [
+    "22 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "tak"
+  ],
+  "model ukladu graficznego": [
+    "radeon(tm) 740m"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-5200",
+    "ddr5-3600"
+  ],
+  "proces litograficzny": [
+    "4 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "65 w"
+  ],
+  "zastosowane technologie": [
+    "amd expo(tm)"
+  ],
+  "dodatkowe informacje": [
+    "wersja oem"
+  ],
+  "chlodzenie w zestawie": [
+    "nie"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "100-000000931"
+  ],
+  "kod x-kom": [
+    "1520462"
+  ]
+}

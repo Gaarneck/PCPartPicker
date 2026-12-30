@@ -1,0 +1,87 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "standard plyty glownej": [
+    "m-atx",
+    "itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "1 x 2,5\"",
+    "1 x 3,5\"/2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "5"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "390 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "175 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "10"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm lub 1x 140 mm (tyl)",
+    "3x 120 mm (gora)",
+    "3x 120 mm (dol)",
+    "3x 120 mm (prawy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 140 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "4"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 120 mm (tyl) - podswietlenie argb",
+    "3x 120 mm (prawy bok) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "kontroler led",
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 3.2 gen. 2x2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "wysokosc": [
+    "453 mm"
+  ],
+  "szerokosc": [
+    "235 mm"
+  ],
+  "glebokosc": [
+    "488 mm"
+  ],
+  "waga": [
+    "8,8 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "306-7g24w21-809"
+  ],
+  "kod x-kom": [
+    "1240029"
+  ]
+}

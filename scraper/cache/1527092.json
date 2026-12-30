@@ -1,0 +1,70 @@
+{
+  "panel boczny": [
+    "metal"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "itx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "1 x 3,5\"",
+    "1 x 5,25\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "230 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "167 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "4"
+  ],
+  "opcje montazu wentylatorow": [
+    "3x 120 mm (przod)",
+    "1x 120 mm (tyl)"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "1"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 120 mm (tyl)"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "czytnik kart pamieci - 1 szt."
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "332 mm"
+  ],
+  "szerokosc": [
+    "180 mm"
+  ],
+  "glebokosc": [
+    "415 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "krxd024"
+  ],
+  "kod x-kom": [
+    "1527092"
+  ]
+}

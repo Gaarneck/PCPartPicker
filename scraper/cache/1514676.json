@@ -1,0 +1,107 @@
+{
+  "budowa sekcji zasilania": [
+    "8+2+1"
+  ],
+  "chlodzenie sekcji zasilania radiatorem": [
+    "tak (czesciowo chlodzona sekcja zasilania aluminiowym radiatorem)"
+  ],
+  "kompatybilnosc z dyskami ssd m.2 z radiatorem": [
+    "tak - brak kolizji"
+  ],
+  "rodzaj chlodzenia chipsetu plyty glownej": [
+    "pasywny"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "gniazdo procesora": [
+    "socket am5"
+  ],
+  "chipset": [
+    "amd b840"
+  ],
+  "architektura procesora": [
+    "zen 5 (6 generacja)",
+    "zen 4 (5 generacja)"
+  ],
+  "typ obslugiwanej pamieci oc": [
+    "ddr5-8000 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "2 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "128 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 pcie nvme 4.0 x4 - 2 szt.",
+    "pcie 4.0 x16 - 1 szt.",
+    "pcie 3.0 x16 (tryb x4) - 1 szt.",
+    "usb 3.2 gen. 1 typu-c - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 2.0 - 2 szt.",
+    "zlacze argb 3 pin - 3 szt.",
+    "zlacze com - 1 szt.",
+    "front panel audio",
+    "zlacze wyjscia s/pdif - 1 szt.",
+    "zlacze wentylatora cpu 4 pin - 1 szt.",
+    "zlacze wentylatora sys/cha - 3 szt.",
+    "zlacze zasilania 8 pin - 1 szt.",
+    "zlacze zasilania 24 pin - 1 szt.",
+    "zlacze modulu tpm - 1 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "hdmi - 1 szt.",
+    "rj45 (lan) 2.5 gbps - 1 szt.",
+    "usb 3.2 gen. 1 - 4 szt.",
+    "usb 2.0 - 2 szt.",
+    "audio jack - 3 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 5",
+    "raid 10"
+  ],
+  "obsluga wielu kart graficznych": [
+    "nie"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "tak"
+  ],
+  "uklad audio": [
+    "realtek hd audio"
+  ],
+  "lacznosc bezprzewodowa": [
+    "nie"
+  ],
+  "format": [
+    "matx"
+  ],
+  "szerokosc": [
+    "221 mm"
+  ],
+  "wysokosc": [
+    "244 mm"
+  ],
+  "dolaczone akcesoria": [
+    "kabel sata - 2 szt.",
+    "elementy montazowe m.2 - 1 szt."
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "90mb1pk0-m0eay0"
+  ],
+  "kod x-kom": [
+    "1514676"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 30"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 3.5"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 3050"
+  ],
+  "rodzaj zlacza": [
+    "pcie 4.0 x16 (tryb x8)"
+  ],
+  "pamiec": [
+    "6 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr6"
+  ],
+  "szyna pamieci": [
+    "96 bit"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "1492 mhz"
+  ],
+  "rdzenie cuda": [
+    "2304"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "2"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi - 2 szt.",
+    "displayport 1.4a - 1 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "3"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12 ultimate",
+    "opengl 4.6"
+  ],
+  "rekomendowana moc zasilacza": [
+    "300 w"
+  ],
+  "pobor mocy": [
+    "70 w"
+  ],
+  "dlugosc": [
+    "189 mm"
+  ],
+  "szerokosc": [
+    "109 mm"
+  ],
+  "wysokosc": [
+    "42 mm"
+  ],
+  "liczba zajmowanych slotow": [
+    "dual slot"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "kod producenta": [
+    "rtx 3050 ventus 2x e 6g oc"
+  ],
+  "kod x-kom": [
+    "1306358"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "pojemnosc": [
+    "2000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 3.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "2400 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "1800 mb/s"
+  ],
+  "odczyt losowy": [
+    "200,000 iops"
+  ],
+  "zapis losowy": [
+    "150,000 iops"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "radiator": [
+    "tak"
+  ],
+  "dodatkowe informacje": [
+    "technologia ldpc",
+    "technologia slc",
+    "256-bitowe szyfrowanie danych aes"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja obslugi"
+  ],
+  "kolor": [
+    "niebieski"
+  ],
+  "wysokosc": [
+    "3,1 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "waga": [
+    "9 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "aleg-710-2tcs"
+  ],
+  "kod x-kom": [
+    "1138149"
+  ]
+}

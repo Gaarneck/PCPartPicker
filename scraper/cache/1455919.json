@@ -1,0 +1,63 @@
+{
+  "moc maksymalna": [
+    "550 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "nie dotyczy"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 2 szt.",
+    "pci-e 5.1 12v-2x6 (16) pin - 1 szt.",
+    "molex 4-pin - 1 szt.",
+    "sata - 5 szt."
+  ],
+  "certyfikat": [
+    "cybenetics silver",
+    "80 plus bronze"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)"
+  ],
+  "typ okablowania": [
+    "niemodularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "kabel zasilajacy",
+    "elementy montazowe"
+  ],
+  "wysokosc": [
+    "87 mm"
+  ],
+  "szerokosc": [
+    "140 mm"
+  ],
+  "glebokosc": [
+    "150 mm"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ey7a016"
+  ],
+  "kod x-kom": [
+    "1455919"
+  ]
+}

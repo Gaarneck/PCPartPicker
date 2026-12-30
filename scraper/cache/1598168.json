@@ -1,0 +1,41 @@
+{
+  "rodzaj pamieci": [
+    "ddr5 sodimm"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "4800 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 40"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ld5du016g-b4800gsst"
+  ],
+  "kod x-kom": [
+    "1598168"
+  ]
+}

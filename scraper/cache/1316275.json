@@ -1,0 +1,68 @@
+{
+  "moc maksymalna": [
+    "1600 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "pci-e 5.1 12v-2x6 (16) pin - 2 szt",
+    "eps12v / atx 20+4 (24) pin - 1 szt.",
+    "eps12v / atx (10) pin - 1 szt",
+    "cpu / pci-e (8) pin - 9 szt.",
+    "sata - 4 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 5.0 12+4 (16) pin - 2 szt",
+    "pci-e 2.0 6+2 (8) pin - 9 szt.",
+    "molex 4-pin - 8 szt.",
+    "sata - 8 szt."
+  ],
+  "sprawnosc": [
+    "94% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "certyfikat": [
+    "80 plus titanium"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)",
+    "przed wlaczeniem zasilacza bez obciazenia (nlo)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "135 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "190 mm"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "306-7zpex11-ce0"
+  ],
+  "kod x-kom": [
+    "1316275"
+  ]
+}

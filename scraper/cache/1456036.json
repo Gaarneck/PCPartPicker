@@ -1,0 +1,89 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "podswietlane wentylatory"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx",
+    "eatx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "1 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "360 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "180 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "10"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm (tyl)",
+    "3x 120 mm (gora)",
+    "3x 120 mm (dol)",
+    "3x 120 mm (lewy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 240 mm (przod) - chlodnica",
+    "1 x 360 mm (przod) - chlodnica",
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 240 mm (dol) - chlodnica",
+    "1 x 360 mm (dol) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "3"
+  ],
+  "zainstalowane wentylatory": [
+    "3x 120 mm (dol) - podswietlenie argb"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 2x2 typu-c - 1 szt.",
+    "usb typu-c - 2 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "wysokosc": [
+    "467 mm"
+  ],
+  "szerokosc": [
+    "340 mm"
+  ],
+  "glebokosc": [
+    "470 mm"
+  ],
+  "waga": [
+    "16,9 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "cc-9011319-ww"
+  ],
+  "kod x-kom": [
+    "1456036"
+  ]
+}

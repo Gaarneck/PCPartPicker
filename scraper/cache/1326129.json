@@ -1,0 +1,93 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 50"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 4",
+    "nvidia dlss 5"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 5070"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "12 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr7"
+  ],
+  "szyna pamieci": [
+    "192 bit"
+  ],
+  "przepustowosc pamieci": [
+    "672 gb/s"
+  ],
+  "taktowanie rdzenia": [
+    "2325 mhz"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "2542 mhz"
+  ],
+  "rdzenie cuda": [
+    "6144"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "3"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1b - 1 szt.",
+    "displayport 2.1b - 3 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12 ultimate",
+    "opengl 4.6",
+    "vulkan 1.4"
+  ],
+  "rekomendowana moc zasilacza": [
+    "650 w"
+  ],
+  "pobor mocy": [
+    "250 w"
+  ],
+  "dlugosc": [
+    "292 mm"
+  ],
+  "szerokosc": [
+    "117 mm"
+  ],
+  "wysokosc": [
+    "41 mm"
+  ],
+  "liczba zajmowanych slotow": [
+    "dual slot"
+  ],
+  "dolaczone akcesoria": [
+    "kabel zasilajacy"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "ne75070s19k9-gb2050s"
+  ],
+  "kod x-kom": [
+    "1326129"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "rodzina procesorow": [
+    "intel core i5"
+  ],
+  "seria procesora": [
+    "i5-14600kf"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket 1700"
+  ],
+  "architektura": [
+    "raptor lake refresh (14 generacja)"
+  ],
+  "taktowanie rdzenia": [
+    "3.5 ghz (5.3 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "14 rdzeni"
+  ],
+  "typy rdzeni": [
+    "6 rdzeni performance",
+    "8 rdzeni efficient"
+  ],
+  "liczba watkow": [
+    "20 watkow"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "24 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "nie"
+  ],
+  "model ukladu graficznego": [
+    "brak"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-5600",
+    "ddr4-3200 (pc4-25600)"
+  ],
+  "proces litograficzny": [
+    "10 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "125 w"
+  ],
+  "maksymalna moc turbo (mtp)": [
+    "181 w"
+  ],
+  "zastosowane technologie": [
+    "intel turbo boost max 3.0"
+  ],
+  "dodatkowe informacje": [
+    "wersja box"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bx8071514600kf"
+  ],
+  "kod x-kom": [
+    "1179926"
+  ]
+}

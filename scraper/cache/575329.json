@@ -1,0 +1,53 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "128 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "450 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "430 mb/s"
+  ],
+  "odczyt losowy": [
+    "30,000 iops"
+  ],
+  "zapis losowy": [
+    "30,000 iops"
+  ],
+  "dodatkowe informacje": [
+    "technologia trim"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "70 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "waga": [
+    "46 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "p210s128g25"
+  ],
+  "kod x-kom": [
+    "575329"
+  ]
+}

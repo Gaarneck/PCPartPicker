@@ -1,0 +1,82 @@
+{
+  "rodzina procesorow": [
+    "intel core i7"
+  ],
+  "seria procesora": [
+    "i7-12700k"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket 1700"
+  ],
+  "obslugiwany chipset": [
+    "b660",
+    "h610",
+    "h670",
+    "z690"
+  ],
+  "rekomendowany chipset": [
+    "z690"
+  ],
+  "architektura": [
+    "alder lake (12 generacja)"
+  ],
+  "taktowanie rdzenia": [
+    "3.6 ghz (5.0 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "12 rdzeni"
+  ],
+  "typy rdzeni": [
+    "8 rdzeni performance",
+    "4 rdzenie efficient"
+  ],
+  "liczba watkow": [
+    "20 watkow"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "25 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "tak"
+  ],
+  "model ukladu graficznego": [
+    "intel uhd graphics 770"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-4800",
+    "ddr4-3200 (pc4-25600)"
+  ],
+  "proces litograficzny": [
+    "10 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "125 w"
+  ],
+  "maksymalna moc turbo (mtp)": [
+    "190 w"
+  ],
+  "zastosowane technologie": [
+    "intel hyper-threading",
+    "intel turbo boost 2.0",
+    "intel turbo boost max 3.0"
+  ],
+  "dodatkowe informacje": [
+    "obsluga pamieci intel(r) optane(tm)",
+    "wersja box"
+  ],
+  "chlodzenie w zestawie": [
+    "nie"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bx8071512700k"
+  ],
+  "kod x-kom": [
+    "689603"
+  ]
+}

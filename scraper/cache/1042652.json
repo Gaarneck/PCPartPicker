@@ -1,0 +1,38 @@
+{
+  "pojemnosc": [
+    "8000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "256 mb"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,85 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "716 g"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "st8000ve001"
+  ],
+  "kod x-kom": [
+    "1042652"
+  ]
+}

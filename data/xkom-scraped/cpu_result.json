@@ -1,0 +1,8388 @@
+[
+  {
+    "price": 279.0,
+    "url": "https://www.x-kom.pl/p/735711-procesor-amd-ryzen-3-amd-ryzen-3-4100.html",
+    "title": "AMD Ryzen 3 4100",
+    "rating": {
+      "score": 4.59,
+      "count": 46
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.8 GHz ",
+      "liczba rdzeni": "4 rdzenie",
+      "cache": "6 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 3 4100"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "obslugiwany chipset": [
+        "a320",
+        "a520",
+        "b350",
+        "b450",
+        "b550",
+        "x470",
+        "x570"
+      ],
+      "architektura": [
+        "zen 2"
+      ],
+      "taktowanie rdzenia": [
+        "3.8 ghz (4.0 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "4 rdzenie"
+      ],
+      "liczba watkow": [
+        "8 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "6 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000510box"
+      ],
+      "kod x-kom": [
+        "735711"
+      ]
+    }
+  },
+  {
+    "price": 399.0,
+    "url": "https://www.x-kom.pl/p/1369372-procesor-amd-ryzen-5-amd-ryzen-5-5500-tray.html",
+    "title": "AMD Ryzen 5 5500 Tray",
+    "rating": {
+      "score": 4.86,
+      "count": 835
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.6 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "19 MB",
+      "dodatkowe informacje": "Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 5500"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "obslugiwany chipset": [
+        "a520",
+        "b350",
+        "b450",
+        "b550",
+        "x470",
+        "x570",
+        "x370"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "3.6 ghz (4.2 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "19 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-000000457"
+      ],
+      "kod x-kom": [
+        "1369372"
+      ]
+    }
+  },
+  {
+    "price": 419.0,
+    "url": "https://www.x-kom.pl/p/1520434-procesor-amd-ryzen-5-amd-ryzen-5-8400f-tray.html",
+    "title": "AMD Ryzen 5 8400F Tray",
+    "rating": {
+      "score": 4.86,
+      "count": 84
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.2 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "22 MB",
+      "dodatkowe informacje": "Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 8400f"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "4.2 ghz (4.7 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "22 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-000001591"
+      ],
+      "kod x-kom": [
+        "1520434"
+      ]
+    }
+  },
+  {
+    "price": 429.0,
+    "url": "https://www.x-kom.pl/p/702246-procesor-intel-pentium-intel-pentium-g7400.html",
+    "title": "Intel Pentium G7400",
+    "rating": {
+      "score": 4.67,
+      "count": 3
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.7 GHz",
+      "liczba rdzeni": "2 rdzenie",
+      "cache": "6 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel pentium"
+      ],
+      "seria procesora": [
+        "g7400"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "obslugiwany chipset": [
+        "b660",
+        "h610",
+        "h670",
+        "z690"
+      ],
+      "rekomendowany chipset": [
+        "b660"
+      ],
+      "architektura": [
+        "alder lake (12 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.7 ghz"
+      ],
+      "liczba rdzeni fizycznych": [
+        "2 rdzenie"
+      ],
+      "typy rdzeni": [
+        "2 rdzenie performance"
+      ],
+      "liczba watkow": [
+        "4 watki"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "6 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel uhd graphics 710"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "46 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx80715g7400"
+      ],
+      "kod x-kom": [
+        "702246"
+      ]
+    }
+  },
+  {
+    "price": 449.0,
+    "url": "https://www.x-kom.pl/p/1591498-procesor-amd-ryzen-5-amd-ryzen-5-5500f.html",
+    "title": "AMD Ryzen 5 5500F",
+    "rating": {
+      "score": 5,
+      "count": 2
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.0 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "19 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 5500f"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "obslugiwany chipset": [
+        "a520",
+        "b350",
+        "b450",
+        "b550",
+        "x470",
+        "x570",
+        "x370"
+      ],
+      "rekomendowany chipset": [
+        "b550"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "3.0 ghz (4.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "19 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)",
+        "ddr4-2933 (pc4-23466)",
+        "ddr4-2667 (pc4-21333)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001905box"
+      ],
+      "kod x-kom": [
+        "1591498"
+      ]
+    }
+  },
+  {
+    "price": 449.0,
+    "url": "https://www.x-kom.pl/p/1208079-procesor-intel-core-i3-intel-core-i3-14100f.html",
+    "title": "Intel Core i3-14100F",
+    "rating": {
+      "score": 4.86,
+      "count": 44
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.5 GHz ",
+      "liczba rdzeni": "4 rdzenie",
+      "cache": "12 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i3"
+      ],
+      "seria procesora": [
+        "i3-14100f"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "architektura": [
+        "raptor lake refresh (14 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.5 ghz (4.7 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "4 rdzenie"
+      ],
+      "typy rdzeni": [
+        "4 rdzenie performance"
+      ],
+      "liczba watkow": [
+        "8 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "12 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "58 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "110 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071514100f"
+      ],
+      "kod x-kom": [
+        "1208079"
+      ]
+    }
+  },
+  {
+    "price": 449.0,
+    "url": "https://www.x-kom.pl/p/702244-procesor-intel-core-i3-intel-core-i3-12100f.html",
+    "title": "Intel Core i3-12100F",
+    "rating": {
+      "score": 4.9,
+      "count": 386
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.3 GHz ",
+      "liczba rdzeni": "4 rdzenie",
+      "cache": "12 MB",
+      "dodatkowe informacje": "Obsługa pamięci Intel® Optane™, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i3"
+      ],
+      "seria procesora": [
+        "i3-12100f"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "obslugiwany chipset": [
+        "b660",
+        "h610",
+        "h670",
+        "z690"
+      ],
+      "rekomendowany chipset": [
+        "b660"
+      ],
+      "architektura": [
+        "alder lake (12 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.3 ghz (4.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "4 rdzenie"
+      ],
+      "typy rdzeni": [
+        "4 rdzenie performance"
+      ],
+      "liczba watkow": [
+        "8 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "12 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "58 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "89 w"
+      ],
+      "zastosowane technologie": [
+        "intel hyper-threading",
+        "intel turbo boost 2.0"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci intel(r) optane(tm)",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071512100f"
+      ],
+      "kod x-kom": [
+        "702244"
+      ]
+    }
+  },
+  {
+    "price": 449.0,
+    "url": "https://www.x-kom.pl/p/500097-procesor-amd-ryzen-3-amd-ryzen-3-3200g.html",
+    "title": "AMD Ryzen 3 3200G",
+    "rating": {
+      "score": 4.73,
+      "count": 51
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.6 GHz ",
+      "liczba rdzeni": "4 rdzenie",
+      "cache": "6 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 3 3200g"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "architektura": [
+        "zen 2"
+      ],
+      "taktowanie rdzenia": [
+        "3.6 ghz (4.0 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "4 rdzenie"
+      ],
+      "liczba watkow": [
+        "4 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "6 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) rx vega 8"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-2933 (pc4-23466)"
+      ],
+      "proces litograficzny": [
+        "12 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "yd320gc5fhbox"
+      ],
+      "kod x-kom": [
+        "500097"
+      ]
+    }
+  },
+  {
+    "price": 579.0,
+    "url": "https://www.x-kom.pl/p/702241-procesor-intel-core-i3-intel-core-i3-12100.html",
+    "title": "Intel Core i3-12100",
+    "rating": {
+      "score": 4.9,
+      "count": 386
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.3 GHz ",
+      "liczba rdzeni": "4 rdzenie",
+      "cache": "12 MB",
+      "dodatkowe informacje": "Obsługa pamięci Intel® Optane™, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i3"
+      ],
+      "seria procesora": [
+        "i3-12100"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "obslugiwany chipset": [
+        "b660",
+        "h610",
+        "h670",
+        "z690"
+      ],
+      "rekomendowany chipset": [
+        "b660"
+      ],
+      "architektura": [
+        "alder lake (12 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.3 ghz (4.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "4 rdzenie"
+      ],
+      "typy rdzeni": [
+        "4 rdzenie performance"
+      ],
+      "liczba watkow": [
+        "8 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "12 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel uhd graphics 730"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "60 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "89 w"
+      ],
+      "zastosowane technologie": [
+        "intel hyper-threading",
+        "intel turbo boost 2.0"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci intel(r) optane(tm)",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071512100"
+      ],
+      "kod x-kom": [
+        "702241"
+      ]
+    }
+  },
+  {
+    "price": 539.0,
+    "url": "https://www.x-kom.pl/p/1520462-procesor-amd-ryzen-5-amd-ryzen-5-8500g-tray.html",
+    "title": "AMD Ryzen 5 8500G Tray",
+    "rating": {
+      "score": 4.93,
+      "count": 46
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "3.5 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "22 MB",
+      "dodatkowe informacje": "Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 8500g"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "3.5 ghz (5.0 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "22 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) 740m"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-000000931"
+      ],
+      "kod x-kom": [
+        "1520462"
+      ]
+    }
+  },
+  {
+    "price": 549.0,
+    "url": "https://www.x-kom.pl/p/1369369-procesor-amd-ryzen-5-amd-ryzen-5-5600-tray.html",
+    "title": "AMD Ryzen 5 5600 Tray",
+    "rating": {
+      "score": 4.93,
+      "count": 2498
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.5 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "35 MB",
+      "dodatkowe informacje": "Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 5600"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "obslugiwany chipset": [
+        "a520",
+        "b350",
+        "b450",
+        "b550",
+        "x470",
+        "x570",
+        "x370"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "3.5 ghz (4.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "35 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-000000927"
+      ],
+      "kod x-kom": [
+        "1369369"
+      ]
+    }
+  },
+  {
+    "price": 579.0,
+    "url": "https://www.x-kom.pl/p/1369367-procesor-amd-ryzen-5-amd-ryzen-5-5600x-tray.html",
+    "title": "AMD Ryzen 5 5600X Tray",
+    "rating": {
+      "score": 4.91,
+      "count": 1986
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.7 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "35 MB",
+      "dodatkowe informacje": "Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 5600x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "obslugiwany chipset": [
+        "a520",
+        "b450",
+        "b550",
+        "x470",
+        "x570"
+      ],
+      "rekomendowany chipset": [
+        "b550"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "3.7 ghz (4.6 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "35 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-000000065"
+      ],
+      "kod x-kom": [
+        "1369367"
+      ]
+    }
+  },
+  {
+    "price": 599.0,
+    "url": "https://www.x-kom.pl/p/1503859-procesor-intel-core-i3-intel-core-i3-12100-tray.html",
+    "title": "Intel Core i3-12100 Tray",
+    "rating": {
+      "score": 4.9,
+      "count": 386
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.3 GHz ",
+      "liczba rdzeni": "4 rdzenie",
+      "cache": "12 MB",
+      "dodatkowe informacje": "Obsługa pamięci Intel® Optane™, Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i3"
+      ],
+      "seria procesora": [
+        "i3-12100"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "obslugiwany chipset": [
+        "b660",
+        "h610",
+        "h670",
+        "z690"
+      ],
+      "rekomendowany chipset": [
+        "b660"
+      ],
+      "architektura": [
+        "alder lake (12 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.3 ghz (4.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "4 rdzenie"
+      ],
+      "typy rdzeni": [
+        "4 rdzenie performance"
+      ],
+      "liczba watkow": [
+        "8 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "12 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel uhd graphics 730"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "60 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "89 w"
+      ],
+      "zastosowane technologie": [
+        "intel hyper-threading",
+        "intel turbo boost 2.0"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci intel(r) optane(tm)",
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "cm8071504651012"
+      ],
+      "kod x-kom": [
+        "1503859"
+      ]
+    }
+  },
+  {
+    "price": 599.0,
+    "url": "https://www.x-kom.pl/p/1364665-procesor-amd-ryzen-5-amd-ryzen-5-7400.html",
+    "title": "AMD Ryzen 5 7400",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "3.7 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "38 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 7400"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e",
+        "b840",
+        "b850"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "3.7 ghz (4.7 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "38 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001900box"
+      ],
+      "kod x-kom": [
+        "1364665"
+      ]
+    }
+  },
+  {
+    "price": 599.0,
+    "url": "https://www.x-kom.pl/p/1247479-procesor-amd-ryzen-5-amd-ryzen-5-8400f.html",
+    "title": "AMD Ryzen 5 8400F",
+    "rating": {
+      "score": 4.86,
+      "count": 84
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.2 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "22 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 8400f"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "4.2 ghz (4.7 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "22 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001591box"
+      ],
+      "kod x-kom": [
+        "1247479"
+      ]
+    }
+  },
+  {
+    "price": 599.0,
+    "url": "https://www.x-kom.pl/p/1175398-procesor-amd-ryzen-5-amd-ryzen-5-7500f-tray.html",
+    "title": "AMD Ryzen 5 7500F Tray",
+    "rating": {
+      "score": 4.92,
+      "count": 315
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "3.7 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "38 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 7500f"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "3.7 ghz (5.0 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "38 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "100-000000597"
+      ],
+      "kod x-kom": [
+        "1175398"
+      ]
+    }
+  },
+  {
+    "price": 599.0,
+    "url": "https://www.x-kom.pl/p/735703-procesor-amd-ryzen-5-amd-ryzen-5-5600.html",
+    "title": "AMD Ryzen 5 5600",
+    "rating": {
+      "score": 4.93,
+      "count": 2498
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.5 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "35 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 5600"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "obslugiwany chipset": [
+        "a520",
+        "b350",
+        "b450",
+        "b550",
+        "x470",
+        "x570",
+        "x370"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "3.5 ghz (4.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "35 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000927box"
+      ],
+      "kod x-kom": [
+        "735703"
+      ]
+    }
+  },
+  {
+    "price": 639.0,
+    "url": "https://www.x-kom.pl/p/1208077-procesor-intel-core-i3-intel-core-i3-14100.html",
+    "title": "Intel Core i3-14100",
+    "rating": {
+      "score": 4.86,
+      "count": 44
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.5 GHz ",
+      "liczba rdzeni": "4 rdzenie",
+      "cache": "12 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i3"
+      ],
+      "seria procesora": [
+        "i3-14100"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "architektura": [
+        "raptor lake refresh (14 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.5 ghz (4.7 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "4 rdzenie"
+      ],
+      "typy rdzeni": [
+        "4 rdzenie performance"
+      ],
+      "liczba watkow": [
+        "8 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "12 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel uhd graphics 730"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "60 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "110 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071514100"
+      ],
+      "kod x-kom": [
+        "1208077"
+      ]
+    }
+  },
+  {
+    "price": 669.0,
+    "url": "https://www.x-kom.pl/p/1369360-procesor-amd-ryzen-7-amd-ryzen-7-5700x-tray.html",
+    "title": "AMD Ryzen 7 5700X Tray",
+    "rating": {
+      "score": 4.91,
+      "count": 1338
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.4 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "36 MB",
+      "dodatkowe informacje": "Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 5700x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "obslugiwany chipset": [
+        "a520",
+        "b350",
+        "b450",
+        "b550",
+        "x470",
+        "x570",
+        "x370"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "3.4 ghz (4.6 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "36 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-000000926"
+      ],
+      "kod x-kom": [
+        "1369360"
+      ]
+    }
+  },
+  {
+    "price": 669.0,
+    "url": "https://www.x-kom.pl/p/1208062-procesory-intel-core-i5-intel-core-i5-14400f.html",
+    "title": "Intel Core i5-14400F",
+    "rating": {
+      "score": 4.9,
+      "count": 313
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "2.5 GHz ",
+      "liczba rdzeni": "10 rdzeni",
+      "cache": "20 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i5"
+      ],
+      "seria procesora": [
+        "i5-14400f"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "architektura": [
+        "raptor lake refresh (14 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "2.5 ghz (4.7 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "10 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance",
+        "4 rdzenie efficient"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "20 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "148 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071514400f"
+      ],
+      "kod x-kom": [
+        "1208062"
+      ]
+    }
+  },
+  {
+    "price": 679.0,
+    "url": "https://www.x-kom.pl/p/1214172-procesor-amd-ryzen-5-amd-ryzen-5-8500g.html",
+    "title": "AMD Ryzen 5 8500G",
+    "rating": {
+      "score": 4.93,
+      "count": 46
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "3.5 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "22 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 8500g"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "3.5 ghz (5.0 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "22 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) 740m"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000931box"
+      ],
+      "kod x-kom": [
+        "1214172"
+      ]
+    }
+  },
+  {
+    "price": 689.0,
+    "url": "https://www.x-kom.pl/p/702238-procesory-intel-core-i5-intel-core-i5-12400f.html",
+    "title": "Intel Core i5-12400F",
+    "rating": {
+      "score": 4.91,
+      "count": 1499
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "2.5 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "18 MB",
+      "dodatkowe informacje": "Obsługa pamięci Intel® Optane™, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i5"
+      ],
+      "seria procesora": [
+        "i5-12400f"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "obslugiwany chipset": [
+        "b660",
+        "h610",
+        "h670",
+        "q690",
+        "z690"
+      ],
+      "rekomendowany chipset": [
+        "b660"
+      ],
+      "architektura": [
+        "alder lake (12 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "2.5 ghz (4.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "18 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "117 w"
+      ],
+      "zastosowane technologie": [
+        "intel hyper-threading",
+        "intel turbo boost 2.0"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci intel(r) optane(tm)",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071512400f"
+      ],
+      "kod x-kom": [
+        "702238"
+      ]
+    }
+  },
+  {
+    "price": 749.0,
+    "url": "https://www.x-kom.pl/p/1470994-procesory-intel-core-i5-intel-core-i5-12400-tray.html",
+    "title": "Intel Core i5-12400 Tray",
+    "rating": {
+      "score": 4.91,
+      "count": 1499
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "2.5 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "18 MB",
+      "dodatkowe informacje": "Obsługa pamięci Intel® Optane™, Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i5"
+      ],
+      "seria procesora": [
+        "i5-12400"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "obslugiwany chipset": [
+        "b660",
+        "h610",
+        "h670",
+        "z690"
+      ],
+      "rekomendowany chipset": [
+        "b660"
+      ],
+      "architektura": [
+        "alder lake (12 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "2.5 ghz (4.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "18 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel uhd graphics 730"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "117 w"
+      ],
+      "zastosowane technologie": [
+        "intel hyper-threading",
+        "intel turbo boost 2.0"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci intel(r) optane(tm)",
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "cm8071504650608"
+      ],
+      "kod x-kom": [
+        "1470994"
+      ]
+    }
+  },
+  {
+    "price": 749.0,
+    "url": "https://www.x-kom.pl/p/1309671-procesor-intel-core-ultra-5-intel-core-ultra-5-225f.html",
+    "title": "Intel Core Ultra 5 225F",
+    "rating": {
+      "score": 5,
+      "count": 14
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1851",
+      "taktowanie rdzenia": "2.7 GHz ",
+      "liczba rdzeni": "10 rdzeni",
+      "cache": "22 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core ultra 5"
+      ],
+      "seria procesora": [
+        "ultra 5 225f"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1851"
+      ],
+      "obslugiwany chipset": [
+        "z890",
+        "b860",
+        "h810"
+      ],
+      "rekomendowany chipset": [
+        "b860"
+      ],
+      "architektura": [
+        "arrow lake"
+      ],
+      "taktowanie rdzenia": [
+        "2.7 ghz (4.9 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "10 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance",
+        "4 rdzenie efficient"
+      ],
+      "liczba watkow": [
+        "10 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "22 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6400"
+      ],
+      "proces litograficzny": [
+        "3 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "121 w"
+      ],
+      "zastosowane technologie": [
+        "intel deep learning boost",
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx80768225f"
+      ],
+      "kod x-kom": [
+        "1309671"
+      ]
+    }
+  },
+  {
+    "price": 749.0,
+    "url": "https://www.x-kom.pl/p/1297774-procesor-amd-ryzen-5-amd-ryzen-5-5600xt.html",
+    "title": "AMD Ryzen 5 5600XT",
+    "rating": {
+      "score": 4.97,
+      "count": 30
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.7 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "35 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 5600xt"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "obslugiwany chipset": [
+        "a520",
+        "b350",
+        "b450",
+        "b550",
+        "x470",
+        "x570",
+        "x370"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "3.7 ghz (4.7 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "35 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001585box"
+      ],
+      "kod x-kom": [
+        "1297774"
+      ]
+    }
+  },
+  {
+    "price": 749.0,
+    "url": "https://www.x-kom.pl/p/702235-procesory-intel-core-i5-intel-core-i5-12400.html",
+    "title": "Intel Core i5-12400",
+    "rating": {
+      "score": 4.91,
+      "count": 1499
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "2.5 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "18 MB",
+      "dodatkowe informacje": "Obsługa pamięci Intel® Optane™, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i5"
+      ],
+      "seria procesora": [
+        "i5-12400"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "obslugiwany chipset": [
+        "b660",
+        "h610",
+        "h670",
+        "z690"
+      ],
+      "rekomendowany chipset": [
+        "b660"
+      ],
+      "architektura": [
+        "alder lake (12 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "2.5 ghz (4.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "18 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel uhd graphics 730"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "117 w"
+      ],
+      "zastosowane technologie": [
+        "intel hyper-threading",
+        "intel turbo boost 2.0"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci intel(r) optane(tm)",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071512400"
+      ],
+      "kod x-kom": [
+        "702235"
+      ]
+    }
+  },
+  {
+    "price": 749.0,
+    "url": "https://www.x-kom.pl/p/597427-procesor-amd-ryzen-5-amd-ryzen-5-5600x.html",
+    "title": "AMD Ryzen 5 5600X",
+    "rating": {
+      "score": 4.91,
+      "count": 1986
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.7 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "35 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 5600x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "obslugiwany chipset": [
+        "a520",
+        "b450",
+        "b550",
+        "x470",
+        "x570"
+      ],
+      "rekomendowany chipset": [
+        "b550"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "3.7 ghz (4.6 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "35 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000065box"
+      ],
+      "kod x-kom": [
+        "597427"
+      ]
+    }
+  },
+  {
+    "price": 759.0,
+    "url": "https://www.x-kom.pl/p/1520456-procesor-amd-ryzen-5-amd-ryzen-5-7600-tray.html",
+    "title": "AMD Ryzen 5 7600 Tray",
+    "rating": {
+      "score": 4.91,
+      "count": 846
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "3.8 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "38 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 7600"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "3.8 ghz (5.1 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "38 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-000001015"
+      ],
+      "kod x-kom": [
+        "1520456"
+      ]
+    }
+  },
+  {
+    "price": 759.0,
+    "url": "https://www.x-kom.pl/p/1072725-procesor-amd-ryzen-5-amd-ryzen-5-7600x.html",
+    "title": "AMD Ryzen 5 7600X",
+    "rating": {
+      "score": 4.9,
+      "count": 958
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.7 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "38 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 7600x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e",
+        "b840",
+        "b850"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "4.7 ghz (5.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "38 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "105 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000593wof"
+      ],
+      "kod x-kom": [
+        "1072725"
+      ]
+    }
+  },
+  {
+    "price": 779.0,
+    "url": "https://www.x-kom.pl/p/1268727-procesor-amd-ryzen-5-amd-ryzen-5-9600x.html",
+    "title": "AMD Ryzen 5 9600X",
+    "rating": {
+      "score": 4.95,
+      "count": 587
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "3.9 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "38 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 9600x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e",
+        "b840",
+        "b850"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "3.9 ghz (5.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "38 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001405wof"
+      ],
+      "kod x-kom": [
+        "1268727"
+      ]
+    }
+  },
+  {
+    "price": 789.0,
+    "url": "https://www.x-kom.pl/p/1309670-procesor-intel-core-ultra-5-intel-core-ultra-5-225.html",
+    "title": "Intel Core Ultra 5 225",
+    "rating": {
+      "score": 5,
+      "count": 14
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1851",
+      "taktowanie rdzenia": "2.7 GHz ",
+      "liczba rdzeni": "10 rdzeni",
+      "cache": "22 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core ultra 5"
+      ],
+      "seria procesora": [
+        "ultra 5 225"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1851"
+      ],
+      "obslugiwany chipset": [
+        "z890",
+        "b860",
+        "h810"
+      ],
+      "rekomendowany chipset": [
+        "b860"
+      ],
+      "architektura": [
+        "arrow lake"
+      ],
+      "taktowanie rdzenia": [
+        "2.7 ghz (4.9 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "10 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance",
+        "4 rdzenie efficient"
+      ],
+      "liczba watkow": [
+        "10 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "22 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6400"
+      ],
+      "proces litograficzny": [
+        "3 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "121 w"
+      ],
+      "zastosowane technologie": [
+        "intel deep learning boost",
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx80768225"
+      ],
+      "kod x-kom": [
+        "1309670"
+      ]
+    }
+  },
+  {
+    "price": 799.0,
+    "url": "https://www.x-kom.pl/p/1208058-procesory-intel-core-i5-intel-core-i5-14400.html",
+    "title": "Intel Core i5-14400",
+    "rating": {
+      "score": 4.9,
+      "count": 313
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "2.5 GHz ",
+      "liczba rdzeni": "10 rdzeni",
+      "cache": "20 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i5"
+      ],
+      "seria procesora": [
+        "i5-14400"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "architektura": [
+        "raptor lake refresh (14 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "2.5 ghz (4.7 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "10 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance",
+        "4 rdzenie efficient"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "20 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel uhd graphics 730"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "148 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071514400"
+      ],
+      "kod x-kom": [
+        "1208058"
+      ]
+    }
+  },
+  {
+    "price": 819.0,
+    "url": "https://www.x-kom.pl/p/1213365-procesor-amd-ryzen-5-amd-ryzen-5-8600g.html",
+    "title": "AMD Ryzen 5 8600G",
+    "rating": {
+      "score": 4.91,
+      "count": 46
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.3 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "22 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen 5 8600g"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "4.3 ghz (5.0 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "22 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) 760m"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd ryzen(tm) ai"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001237box"
+      ],
+      "kod x-kom": [
+        "1213365"
+      ]
+    }
+  },
+  {
+    "price": 849.0,
+    "url": "https://www.x-kom.pl/p/1369355-procesor-amd-ryzen-7-amd-ryzen-7-7700-tray.html",
+    "title": "AMD Ryzen 7 7700 Tray",
+    "rating": {
+      "score": 4.93,
+      "count": 40
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "3.8 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "40 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 7700"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "3.8 ghz (5.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "40 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-000000592"
+      ],
+      "kod x-kom": [
+        "1369355"
+      ]
+    }
+  },
+  {
+    "price": 849.0,
+    "url": "https://www.x-kom.pl/p/1349073-procesor-amd-ryzen-5-amd-ryzen-5-9600x-tray.html",
+    "title": "AMD Ryzen 5 9600X Tray",
+    "rating": {
+      "score": 4.95,
+      "count": 587
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "3.9 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "38 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 9600x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e",
+        "b840",
+        "b850"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "3.9 ghz (5.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "38 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-000001405"
+      ],
+      "kod x-kom": [
+        "1349073"
+      ]
+    }
+  },
+  {
+    "price": 849.0,
+    "url": "https://www.x-kom.pl/p/1105320-procesor-amd-ryzen-5-amd-ryzen-5-7600.html",
+    "title": "AMD Ryzen 5 7600",
+    "rating": {
+      "score": 4.91,
+      "count": 846
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "3.8 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "38 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 7600"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "3.8 ghz (5.1 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "38 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001015box"
+      ],
+      "kod x-kom": [
+        "1105320"
+      ]
+    }
+  },
+  {
+    "price": 879.0,
+    "url": "https://www.x-kom.pl/p/735718-procesor-amd-ryzen-7-amd-ryzen-7-5700x.html",
+    "title": "AMD Ryzen 7 5700X",
+    "rating": {
+      "score": 4.91,
+      "count": 1338
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.4 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "36 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 5700x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "obslugiwany chipset": [
+        "a520",
+        "b350",
+        "b450",
+        "b550",
+        "x470",
+        "x570",
+        "x370"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "3.4 ghz (4.6 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "36 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000926wof"
+      ],
+      "kod x-kom": [
+        "735718"
+      ]
+    }
+  },
+  {
+    "price": 879.0,
+    "url": "https://www.x-kom.pl/p/597430-procesor-amd-ryzen-7-amd-ryzen-7-5800x.html",
+    "title": "AMD Ryzen 7 5800X",
+    "rating": {
+      "score": 4.85,
+      "count": 1271
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.8 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "36 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 5800x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "obslugiwany chipset": [
+        "a520",
+        "b450",
+        "b550",
+        "x470",
+        "x570"
+      ],
+      "rekomendowany chipset": [
+        "b550"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "3.8 ghz (4.7 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "36 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "105 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000063wof"
+      ],
+      "kod x-kom": [
+        "597430"
+      ]
+    }
+  },
+  {
+    "price": 899.0,
+    "url": "https://www.x-kom.pl/p/689598-procesory-intel-core-i5-intel-core-i5-12600k.html",
+    "title": "Intel Core i5-12600K",
+    "rating": {
+      "score": 4.95,
+      "count": 899
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.7 GHz ",
+      "liczba rdzeni": "10 rdzeni",
+      "cache": "20 MB",
+      "dodatkowe informacje": "Obsługa pamięci Intel® Optane™, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i5"
+      ],
+      "seria procesora": [
+        "i5-12600k"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "obslugiwany chipset": [
+        "b660",
+        "h610",
+        "h670",
+        "z690"
+      ],
+      "rekomendowany chipset": [
+        "z690"
+      ],
+      "architektura": [
+        "alder lake (12 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.7 ghz (4.9 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "10 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance",
+        "4 rdzenie efficient"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "20 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel uhd graphics 770"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "150 w"
+      ],
+      "zastosowane technologie": [
+        "intel hyper-threading",
+        "intel turbo boost 2.0"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci intel(r) optane(tm)",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071512600k"
+      ],
+      "kod x-kom": [
+        "689598"
+      ]
+    }
+  },
+  {
+    "price": 949.0,
+    "url": "https://www.x-kom.pl/p/1505207-procesor-intel-core-ultra-5-intel-core-ultra-5-250kf-plus.html",
+    "title": "Intel Core Ultra 5 250KF Plus",
+    "rating": {
+      "score": 4.92,
+      "count": 12
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1851",
+      "taktowanie rdzenia": "4.2 GHz ",
+      "liczba rdzeni": "18 rdzeni",
+      "cache": "30 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core ultra 5"
+      ],
+      "seria procesora": [
+        "ultra 5 250kf plus"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1851"
+      ],
+      "obslugiwany chipset": [
+        "z890",
+        "b860",
+        "h810"
+      ],
+      "architektura": [
+        "arrow lake"
+      ],
+      "taktowanie rdzenia": [
+        "4.2 ghz (5.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "18 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance",
+        "12 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "18 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "30 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-7200"
+      ],
+      "proces litograficzny": [
+        "3 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "159 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx80768250kf"
+      ],
+      "kod x-kom": [
+        "1505207"
+      ]
+    }
+  },
+  {
+    "price": 999.0,
+    "url": "https://www.x-kom.pl/p/1281236-procesor-intel-core-ultra-5-intel-core-ultra-5-245kf.html",
+    "title": "Intel Core Ultra 5 245KF",
+    "rating": {
+      "score": 4.88,
+      "count": 32
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1851",
+      "taktowanie rdzenia": "3.6 GHz ",
+      "liczba rdzeni": "14 rdzeni",
+      "cache": "26 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core ultra 5"
+      ],
+      "seria procesora": [
+        "ultra 5 245kf"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1851"
+      ],
+      "obslugiwany chipset": [
+        "z890",
+        "b860",
+        "h810"
+      ],
+      "rekomendowany chipset": [
+        "b660"
+      ],
+      "architektura": [
+        "arrow lake"
+      ],
+      "taktowanie rdzenia": [
+        "3.6 ghz (5.2 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "14 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance",
+        "8 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "14 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "26 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6400"
+      ],
+      "proces litograficzny": [
+        "3 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "159 w"
+      ],
+      "zastosowane technologie": [
+        "intel deep learning boost",
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx80768245kf"
+      ],
+      "kod x-kom": [
+        "1281236"
+      ]
+    }
+  },
+  {
+    "price": 999.0,
+    "url": "https://www.x-kom.pl/p/689604-procesor-intel-core-i7-intel-core-i7-12700kf.html",
+    "title": "Intel Core i7-12700KF",
+    "rating": {
+      "score": 4.92,
+      "count": 489
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.6 GHz ",
+      "liczba rdzeni": "12 rdzeni",
+      "cache": "25 MB",
+      "dodatkowe informacje": "Obsługa pamięci Intel® Optane™, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i7"
+      ],
+      "seria procesora": [
+        "i7-12700kf"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "obslugiwany chipset": [
+        "b660",
+        "h610",
+        "h670",
+        "z690"
+      ],
+      "rekomendowany chipset": [
+        "z690"
+      ],
+      "architektura": [
+        "alder lake (12 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.6 ghz (5.0 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "12 rdzeni"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "4 rdzenie efficient"
+      ],
+      "liczba watkow": [
+        "20 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "25 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "190 w"
+      ],
+      "zastosowane technologie": [
+        "intel hyper-threading",
+        "intel turbo boost 2.0",
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci intel(r) optane(tm)",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071512700kf"
+      ],
+      "kod x-kom": [
+        "689604"
+      ]
+    }
+  },
+  {
+    "price": 1029.0,
+    "url": "https://www.x-kom.pl/p/1521821-procesor-intel-core-ultra-5-intel-core-ultra-5-250k-plus-tray.html",
+    "title": "Intel Core Ultra 5 250K Plus Tray",
+    "rating": {
+      "score": 4.92,
+      "count": 12
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1851",
+      "taktowanie rdzenia": "4.2 GHz ",
+      "liczba rdzeni": "18 rdzeni",
+      "cache": "30 MB",
+      "dodatkowe informacje": "Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core ultra 5"
+      ],
+      "seria procesora": [
+        "ultra 5 250k plus"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1851"
+      ],
+      "obslugiwany chipset": [
+        "z890",
+        "b860",
+        "h810"
+      ],
+      "architektura": [
+        "arrow lake"
+      ],
+      "taktowanie rdzenia": [
+        "4.2 ghz (5.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "18 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance",
+        "12 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "18 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "30 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-7200"
+      ],
+      "proces litograficzny": [
+        "3 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "159 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "at807683b9b4886"
+      ],
+      "kod x-kom": [
+        "1521821"
+      ]
+    }
+  },
+  {
+    "price": 1049.0,
+    "url": "https://www.x-kom.pl/p/1505206-procesor-intel-core-ultra-5-intel-core-ultra-5-250k-plus.html",
+    "title": "Intel Core Ultra 5 250K Plus",
+    "rating": {
+      "score": 4.92,
+      "count": 12
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1851",
+      "taktowanie rdzenia": "4.2 GHz ",
+      "liczba rdzeni": "18 rdzeni",
+      "cache": "30 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core ultra 5"
+      ],
+      "seria procesora": [
+        "ultra 5 250k plus"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1851"
+      ],
+      "obslugiwany chipset": [
+        "z890",
+        "b860",
+        "h810"
+      ],
+      "architektura": [
+        "arrow lake"
+      ],
+      "taktowanie rdzenia": [
+        "4.2 ghz (5.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "18 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance",
+        "12 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "18 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "30 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-7200"
+      ],
+      "proces litograficzny": [
+        "3 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "159 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx80768250k"
+      ],
+      "kod x-kom": [
+        "1505206"
+      ]
+    }
+  },
+  {
+    "price": 1049.0,
+    "url": "https://www.x-kom.pl/p/1179926-procesory-intel-core-i5-intel-core-i5-14600kf.html",
+    "title": "Intel Core i5-14600KF",
+    "rating": {
+      "score": 4.9,
+      "count": 840
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.5 GHz ",
+      "liczba rdzeni": "14 rdzeni",
+      "cache": "24 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i5"
+      ],
+      "seria procesora": [
+        "i5-14600kf"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "architektura": [
+        "raptor lake refresh (14 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.5 ghz (5.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "14 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance",
+        "8 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "20 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "24 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "181 w"
+      ],
+      "zastosowane technologie": [
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071514600kf"
+      ],
+      "kod x-kom": [
+        "1179926"
+      ]
+    }
+  },
+  {
+    "price": 1079.0,
+    "url": "https://www.x-kom.pl/p/1418053-procesor-amd-ryzen-5-amd-ryzen-5-7500x3d.html",
+    "title": "AMD Ryzen 5 7500X3D",
+    "rating": {
+      "score": 4.97,
+      "count": 37
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.0 GHz ",
+      "liczba rdzeni": "6 rdzeni",
+      "cache": "102 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 5 7500x3d"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e",
+        "b840",
+        "b850"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "4.0 ghz (4.5 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "6 rdzeni"
+      ],
+      "liczba watkow": [
+        "12 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "102 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd 3d v-cache(tm)",
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001904wof"
+      ],
+      "kod x-kom": [
+        "1418053"
+      ]
+    }
+  },
+  {
+    "price": 1099.0,
+    "url": "https://www.x-kom.pl/p/1247565-procesor-amd-ryzen-7-amd-ryzen-7-8700f.html",
+    "title": "AMD Ryzen 7 8700F",
+    "rating": {
+      "score": 4.82,
+      "count": 22
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.1 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "24 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 8700f"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "4.1 ghz (5.0 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "24 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001590box"
+      ],
+      "kod x-kom": [
+        "1247565"
+      ]
+    }
+  },
+  {
+    "price": 1139.0,
+    "url": "https://www.x-kom.pl/p/1349070-procesor-amd-ryzen-7-amd-ryzen-7-9700x-tray.html",
+    "title": "AMD Ryzen 7 9700X Tray",
+    "rating": {
+      "score": 4.94,
+      "count": 282
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "3.8 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "40 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 9700x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e",
+        "b840",
+        "b850"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "3.8 ghz (5.5 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "40 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-000001404"
+      ],
+      "kod x-kom": [
+        "1349070"
+      ]
+    }
+  },
+  {
+    "price": 1149.0,
+    "url": "https://www.x-kom.pl/p/1208052-procesory-intel-core-i5-intel-core-i5-14500.html",
+    "title": "Intel Core i5-14500",
+    "rating": {
+      "score": 4.92,
+      "count": 51
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "2.6 GHz ",
+      "liczba rdzeni": "14 rdzeni",
+      "cache": "24 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i5"
+      ],
+      "seria procesora": [
+        "i5-14500"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "architektura": [
+        "raptor lake refresh (14 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "2.6 ghz (5.0 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "14 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance",
+        "8 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "20 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "24 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel uhd graphics 770"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "154 w"
+      ],
+      "zastosowane technologie": [
+        "intel(r) vpro(tm)"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071514500"
+      ],
+      "kod x-kom": [
+        "1208052"
+      ]
+    }
+  },
+  {
+    "price": 1159.0,
+    "url": "https://www.x-kom.pl/p/1179923-procesory-intel-core-i5-intel-core-i5-14600k.html",
+    "title": "Intel Core i5-14600K",
+    "rating": {
+      "score": 4.9,
+      "count": 840
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.5 GHz ",
+      "liczba rdzeni": "14 rdzeni",
+      "cache": "24 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i5"
+      ],
+      "seria procesora": [
+        "i5-14600k"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "architektura": [
+        "raptor lake refresh (14 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.5 ghz (5.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "14 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance",
+        "8 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "20 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "24 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel uhd graphics 770"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "181 w"
+      ],
+      "zastosowane technologie": [
+        "intel(r) sipp3",
+        "intel turbo boost 2.0",
+        "intel(r) vpro(tm)"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071514600k"
+      ],
+      "kod x-kom": [
+        "1179923"
+      ]
+    }
+  },
+  {
+    "price": 1169.0,
+    "url": "https://www.x-kom.pl/p/689603-procesor-intel-core-i7-intel-core-i7-12700k.html",
+    "title": "Intel Core i7-12700K",
+    "rating": {
+      "score": 4.92,
+      "count": 489
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.6 GHz ",
+      "liczba rdzeni": "12 rdzeni",
+      "cache": "25 MB",
+      "dodatkowe informacje": "Obsługa pamięci Intel® Optane™, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i7"
+      ],
+      "seria procesora": [
+        "i7-12700k"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "obslugiwany chipset": [
+        "b660",
+        "h610",
+        "h670",
+        "z690"
+      ],
+      "rekomendowany chipset": [
+        "z690"
+      ],
+      "architektura": [
+        "alder lake (12 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.6 ghz (5.0 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "12 rdzeni"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "4 rdzenie efficient"
+      ],
+      "liczba watkow": [
+        "20 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "25 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel uhd graphics 770"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "190 w"
+      ],
+      "zastosowane technologie": [
+        "intel hyper-threading",
+        "intel turbo boost 2.0",
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci intel(r) optane(tm)",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071512700k"
+      ],
+      "kod x-kom": [
+        "689603"
+      ]
+    }
+  },
+  {
+    "price": 1219.0,
+    "url": "https://www.x-kom.pl/p/1268715-procesor-amd-ryzen-7-amd-ryzen-7-9700x.html",
+    "title": "AMD Ryzen 7 9700X",
+    "rating": {
+      "score": 4.94,
+      "count": 282
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "3.8 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "40 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 9700x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e",
+        "b840",
+        "b850"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "3.8 ghz (5.5 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "40 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001404wof"
+      ],
+      "kod x-kom": [
+        "1268715"
+      ]
+    }
+  },
+  {
+    "price": 1249.0,
+    "url": "https://www.x-kom.pl/p/702227-procesor-intel-core-i7-intel-core-i7-12700f.html",
+    "title": "Intel Core i7-12700F",
+    "rating": {
+      "score": 4.92,
+      "count": 53
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "2.1 GHz ",
+      "liczba rdzeni": "12 rdzeni",
+      "cache": "25 MB",
+      "dodatkowe informacje": "Obsługa pamięci Intel® Optane™, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i7"
+      ],
+      "seria procesora": [
+        "i7-12700f"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "obslugiwany chipset": [
+        "b660",
+        "h610",
+        "h670",
+        "z690"
+      ],
+      "rekomendowany chipset": [
+        "b660"
+      ],
+      "architektura": [
+        "alder lake (12 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "2.1 ghz (4.9 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "12 rdzeni"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "4 rdzenie efficient"
+      ],
+      "liczba watkow": [
+        "20 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "25 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-4800",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "180 w"
+      ],
+      "zastosowane technologie": [
+        "intel hyper-threading",
+        "intel turbo boost 2.0",
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci intel(r) optane(tm)",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071512700f"
+      ],
+      "kod x-kom": [
+        "702227"
+      ]
+    }
+  },
+  {
+    "price": 1269.0,
+    "url": "https://www.x-kom.pl/p/1367264-procesor-amd-ryzen-7-amd-ryzen-7-8700g.html",
+    "title": "AMD Ryzen 7 8700G",
+    "rating": {
+      "score": 5,
+      "count": 2
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.2 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "24 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 8700g"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "4.2 ghz (5.1 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "24 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) 780m"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd ryzen(tm) ai"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001236sbx"
+      ],
+      "kod x-kom": [
+        "1367264"
+      ]
+    }
+  },
+  {
+    "price": 1299.0,
+    "url": "https://www.x-kom.pl/p/1281235-procesor-intel-core-ultra-5-intel-core-ultra-5-245k.html",
+    "title": "Intel Core Ultra 5 245K",
+    "rating": {
+      "score": 4.88,
+      "count": 32
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1851",
+      "taktowanie rdzenia": "3.6 GHz ",
+      "liczba rdzeni": "14 rdzeni",
+      "cache": "26 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core ultra 5"
+      ],
+      "seria procesora": [
+        "ultra 5 245k"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1851"
+      ],
+      "obslugiwany chipset": [
+        "z890",
+        "b860",
+        "h810"
+      ],
+      "rekomendowany chipset": [
+        "z890"
+      ],
+      "architektura": [
+        "arrow lake"
+      ],
+      "taktowanie rdzenia": [
+        "3.6 ghz (5.2 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "14 rdzeni"
+      ],
+      "typy rdzeni": [
+        "6 rdzeni performance",
+        "8 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "14 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "26 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6400"
+      ],
+      "proces litograficzny": [
+        "3 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "159 w"
+      ],
+      "zastosowane technologie": [
+        "intel deep learning boost",
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx80768245k"
+      ],
+      "kod x-kom": [
+        "1281235"
+      ]
+    }
+  },
+  {
+    "price": 1329.0,
+    "url": "https://www.x-kom.pl/p/1367265-procesor-amd-ryzen-7-amd-ryzen-7-7700.html",
+    "title": "AMD Ryzen 7 7700",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "3.8 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "40 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 7700"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "3.8 ghz (5.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "40 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000592sbx"
+      ],
+      "kod x-kom": [
+        "1367265"
+      ]
+    }
+  },
+  {
+    "price": 1349.0,
+    "url": "https://www.x-kom.pl/p/1349071-procesor-amd-ryzen-7-amd-ryzen-7-7800x3d-tray.html",
+    "title": "AMD Ryzen 7 7800X3D Tray",
+    "rating": {
+      "score": 4.96,
+      "count": 1901
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.2 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "104 MB",
+      "dodatkowe informacje": "Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 7800x3d"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "4.2 ghz (5.0 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "pamiec podreczna": [
+        "104 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "120 w"
+      ],
+      "zastosowane technologie": [
+        "amd 3d v-cache(tm)",
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-000000910"
+      ],
+      "kod x-kom": [
+        "1349071"
+      ]
+    }
+  },
+  {
+    "price": 1349.0,
+    "url": "https://www.x-kom.pl/p/1072706-procesor-amd-ryzen-9-amd-ryzen-9-7900x.html",
+    "title": "AMD Ryzen 9 7900X",
+    "rating": {
+      "score": 4.92,
+      "count": 197
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.7 GHz ",
+      "liczba rdzeni": "12 rdzeni",
+      "cache": "76 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 9 7900x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "4.7 ghz (5.6 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "12 rdzeni"
+      ],
+      "liczba watkow": [
+        "24 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "76 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "170 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000589wof"
+      ],
+      "kod x-kom": [
+        "1072706"
+      ]
+    }
+  },
+  {
+    "price": 1599.0,
+    "url": "https://www.x-kom.pl/p/1208047-procesor-intel-core-i7-intel-core-i7-14700.html",
+    "title": "Intel Core i7-14700",
+    "rating": {
+      "score": 4.85,
+      "count": 92
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "2.1 GHz ",
+      "liczba rdzeni": "20 rdzeni",
+      "cache": "33 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i7"
+      ],
+      "seria procesora": [
+        "i7-14700"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "architektura": [
+        "raptor lake refresh (14 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "2.1 ghz (5.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "20 rdzeni"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "12 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "28 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "33 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel uhd graphics 770"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "219 w"
+      ],
+      "zastosowane technologie": [
+        "intel turbo boost max 3.0",
+        "intel(r) vpro(tm)"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071514700"
+      ],
+      "kod x-kom": [
+        "1208047"
+      ]
+    }
+  },
+  {
+    "price": 1399.0,
+    "url": "https://www.x-kom.pl/p/1208049-procesor-intel-core-i7-intel-core-i7-14700f.html",
+    "title": "Intel Core i7-14700F",
+    "rating": {
+      "score": 4.85,
+      "count": 92
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "2.1 GHz ",
+      "liczba rdzeni": "20 rdzeni",
+      "cache": "33 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i7"
+      ],
+      "seria procesora": [
+        "i7-14700f"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "architektura": [
+        "raptor lake refresh (14 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "2.1 ghz (5.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "20 rdzeni"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "12 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "28 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "33 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "219 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "tak"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071514700f"
+      ],
+      "kod x-kom": [
+        "1208049"
+      ]
+    }
+  },
+  {
+    "price": 1419.0,
+    "url": "https://www.x-kom.pl/p/1117011-procesor-amd-ryzen-7-amd-ryzen-7-7800x3d.html",
+    "title": "AMD Ryzen 7 7800X3D",
+    "rating": {
+      "score": 4.96,
+      "count": 1901
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.2 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "104 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 7800x3d"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "4.2 ghz (5.0 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "pamiec podreczna": [
+        "104 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "120 w"
+      ],
+      "zastosowane technologie": [
+        "amd 3d v-cache(tm)",
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000910wof"
+      ],
+      "kod x-kom": [
+        "1117011"
+      ]
+    }
+  },
+  {
+    "price": 1449.0,
+    "url": "https://www.x-kom.pl/p/1268713-procesor-amd-ryzen-9-amd-ryzen-9-5900xt.html",
+    "title": "AMD Ryzen 9 5900XT",
+    "rating": {
+      "score": 5,
+      "count": 25
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.3 GHz ",
+      "liczba rdzeni": "16 rdzeni",
+      "cache": "72 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 9 5900xt"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "obslugiwany chipset": [
+        "a520",
+        "b450",
+        "b550",
+        "x470",
+        "x570"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "3.3 ghz (4.8 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "16 rdzeni"
+      ],
+      "liczba watkow": [
+        "32 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "72 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)",
+        "ddr4-2933 (pc4-23466)",
+        "ddr4-2666 (pc4-21333)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "105 w"
+      ],
+      "zastosowane technologie": [
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001581wof"
+      ],
+      "kod x-kom": [
+        "1268713"
+      ]
+    }
+  },
+  {
+    "price": 1499.0,
+    "url": "https://www.x-kom.pl/p/1281234-procesor-intel-core-ultra-7-intel-core-ultra-7-265kf.html",
+    "title": "Intel Core Ultra 7 265KF",
+    "rating": {
+      "score": 4.97,
+      "count": 117
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1851",
+      "taktowanie rdzenia": "3.3 GHz ",
+      "liczba rdzeni": "20 rdzeni",
+      "cache": "36 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core ultra 7"
+      ],
+      "seria procesora": [
+        "ultra 7 265kf"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1851"
+      ],
+      "obslugiwany chipset": [
+        "z890",
+        "b860",
+        "h810"
+      ],
+      "rekomendowany chipset": [
+        "z890"
+      ],
+      "architektura": [
+        "arrow lake"
+      ],
+      "taktowanie rdzenia": [
+        "3.3 ghz (5.5 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "20 rdzeni"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "12 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "20 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "36 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6400"
+      ],
+      "proces litograficzny": [
+        "3 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "250 w"
+      ],
+      "zastosowane technologie": [
+        "intel deep learning boost",
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx80768265kf"
+      ],
+      "kod x-kom": [
+        "1281234"
+      ]
+    }
+  },
+  {
+    "price": 1529.0,
+    "url": "https://www.x-kom.pl/p/597434-procesor-amd-ryzen-9-amd-ryzen-9-5950x.html",
+    "title": "AMD Ryzen 9 5950X",
+    "rating": {
+      "score": 4.94,
+      "count": 290
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.4 GHz ",
+      "liczba rdzeni": "16 rdzeni",
+      "cache": "72 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 9 5950x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "3.4 ghz (4.9 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "16 rdzeni"
+      ],
+      "liczba watkow": [
+        "32 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "72 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "105 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000059wof"
+      ],
+      "kod x-kom": [
+        "597434"
+      ]
+    }
+  },
+  {
+    "price": 1549.0,
+    "url": "https://www.x-kom.pl/p/1505205-procesor-intel-core-ultra-7-intel-core-ultra-7-270k-plus.html",
+    "title": "Intel Core Ultra 7 270K Plus",
+    "rating": {
+      "score": 4.97,
+      "count": 37
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1851",
+      "taktowanie rdzenia": "3.7 GHz ",
+      "liczba rdzeni": "24 rdzenie",
+      "cache": "36 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core ultra 7"
+      ],
+      "seria procesora": [
+        "ultra 7 270k plus"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1851"
+      ],
+      "obslugiwany chipset": [
+        "z890",
+        "b860",
+        "h810"
+      ],
+      "architektura": [
+        "arrow lake"
+      ],
+      "taktowanie rdzenia": [
+        "3.7 ghz (5.5 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "24 rdzenie"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "16 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "24 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "36 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-7200"
+      ],
+      "proces litograficzny": [
+        "3 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "250 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx80768270k"
+      ],
+      "kod x-kom": [
+        "1505205"
+      ]
+    }
+  },
+  {
+    "price": 1599.0,
+    "url": "https://www.x-kom.pl/p/1309666-procesor-intel-core-ultra-7-intel-core-ultra-7-265f.html",
+    "title": "Intel Core Ultra 7 265F",
+    "rating": {
+      "score": 4.97,
+      "count": 117
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1851",
+      "taktowanie rdzenia": "1.8 GHz ",
+      "liczba rdzeni": "20 rdzeni",
+      "cache": "36 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core ultra 7"
+      ],
+      "seria procesora": [
+        "ultra 7 265f"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1851"
+      ],
+      "obslugiwany chipset": [
+        "z890",
+        "b860",
+        "h810"
+      ],
+      "rekomendowany chipset": [
+        "b860"
+      ],
+      "architektura": [
+        "arrow lake"
+      ],
+      "taktowanie rdzenia": [
+        "1.8 ghz (5.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "20 rdzeni"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "12 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "20 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "36 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6400"
+      ],
+      "proces litograficzny": [
+        "3 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "182 w"
+      ],
+      "zastosowane technologie": [
+        "intel deep learning boost",
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx80768265f"
+      ],
+      "kod x-kom": [
+        "1309666"
+      ]
+    }
+  },
+  {
+    "price": 1599.0,
+    "url": "https://www.x-kom.pl/p/1268710-procesor-amd-ryzen-9-amd-ryzen-9-9900x.html",
+    "title": "AMD Ryzen 9 9900X",
+    "rating": {
+      "score": 4.93,
+      "count": 88
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.4 GHz ",
+      "liczba rdzeni": "12 rdzeni",
+      "cache": "76 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 9 9900x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "4.4 ghz (5.6 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "12 rdzeni"
+      ],
+      "liczba watkow": [
+        "24 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "76 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "120 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000662wof"
+      ],
+      "kod x-kom": [
+        "1268710"
+      ]
+    }
+  },
+  {
+    "price": 1629.0,
+    "url": "https://www.x-kom.pl/p/1540608-procesor-amd-ryzen-7-amd-ryzen-7-5800x3d.html",
+    "title": "AMD Ryzen 7 5800X3D",
+    "rating": {
+      "score": 4.9,
+      "count": 155
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM4",
+      "taktowanie rdzenia": "3.4 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "100 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX, Termopad Carbice Ice Pad w zestawie"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 5800x3d"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am4"
+      ],
+      "obslugiwany chipset": [
+        "a520",
+        "b450",
+        "b550",
+        "x470",
+        "x570"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "3.4 ghz (4.5 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "100 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)",
+        "ddr4-2933 (pc4-23466)",
+        "ddr4-2667 (pc4-21333)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "105 w"
+      ],
+      "zastosowane technologie": [
+        "amd 3d v-cache(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box",
+        "termopad carbice ice pad w zestawie"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000651pof"
+      ],
+      "kod x-kom": [
+        "1540608"
+      ]
+    }
+  },
+  {
+    "price": 1699.0,
+    "url": "https://www.x-kom.pl/p/1520416-procesor-intel-core-i7-intel-core-i7-14700kf-tray.html",
+    "title": "Intel Core i7-14700KF Tray",
+    "rating": {
+      "score": 4.87,
+      "count": 604
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.4 GHz ",
+      "liczba rdzeni": "20 rdzeni",
+      "cache": "33 MB",
+      "dodatkowe informacje": "Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i7"
+      ],
+      "seria procesora": [
+        "i7-14700kf"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "architektura": [
+        "raptor lake refresh (14 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.4 ghz (5.6 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "20 rdzeni"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "12 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "28 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "33 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "253 w"
+      ],
+      "zastosowane technologie": [
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "cm8071504820722"
+      ],
+      "kod x-kom": [
+        "1520416"
+      ]
+    }
+  },
+  {
+    "price": 1699.0,
+    "url": "https://www.x-kom.pl/p/1179922-procesor-intel-core-i7-intel-core-i7-14700kf.html",
+    "title": "Intel Core i7-14700KF",
+    "rating": {
+      "score": 4.87,
+      "count": 604
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.4 GHz ",
+      "liczba rdzeni": "20 rdzeni",
+      "cache": "33 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i7"
+      ],
+      "seria procesora": [
+        "i7-14700kf"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "architektura": [
+        "raptor lake refresh (14 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.4 ghz (5.6 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "20 rdzeni"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "12 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "28 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "33 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "253 w"
+      ],
+      "zastosowane technologie": [
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071514700kf"
+      ],
+      "kod x-kom": [
+        "1179922"
+      ]
+    }
+  },
+  {
+    "price": 1799.0,
+    "url": "https://www.x-kom.pl/p/1349069-procesor-amd-ryzen-7-amd-ryzen-7-9800x3d-tray.html",
+    "title": "AMD Ryzen 7 9800X3D Tray",
+    "rating": {
+      "score": 4.98,
+      "count": 1470
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.7 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "104 MB",
+      "dodatkowe informacje": "Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 9800x3d"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e"
+      ],
+      "rekomendowany chipset": [
+        "x870e",
+        "x870"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "4.7 ghz (5.2 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "104 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6000"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "120 w"
+      ],
+      "zastosowane technologie": [
+        "amd 3d v-cache(tm)",
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-000001084"
+      ],
+      "kod x-kom": [
+        "1349069"
+      ]
+    }
+  },
+  {
+    "price": 1799.0,
+    "url": "https://www.x-kom.pl/p/1309665-procesor-intel-core-ultra-7-intel-core-ultra-7-265.html",
+    "title": "Intel Core Ultra 7 265",
+    "rating": {
+      "score": 4.97,
+      "count": 117
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1851",
+      "taktowanie rdzenia": "1.8 GHz ",
+      "liczba rdzeni": "20 rdzeni",
+      "cache": "36 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core ultra 7"
+      ],
+      "seria procesora": [
+        "ultra 7 265"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1851"
+      ],
+      "obslugiwany chipset": [
+        "z890",
+        "b860",
+        "h810"
+      ],
+      "rekomendowany chipset": [
+        "b860"
+      ],
+      "architektura": [
+        "arrow lake"
+      ],
+      "taktowanie rdzenia": [
+        "1.8 ghz (5.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "20 rdzeni"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "12 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "20 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "36 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6400"
+      ],
+      "proces litograficzny": [
+        "3 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "182 w"
+      ],
+      "zastosowane technologie": [
+        "intel deep learning boost",
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "bx80768265"
+      ],
+      "kod x-kom": [
+        "1309665"
+      ]
+    }
+  },
+  {
+    "price": 1849.0,
+    "url": "https://www.x-kom.pl/p/1292320-procesor-amd-ryzen-7-amd-ryzen-7-9800x3d.html",
+    "title": "AMD Ryzen 7 9800X3D",
+    "rating": {
+      "score": 4.98,
+      "count": 1470
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.7 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "104 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 9800x3d"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e",
+        "b840",
+        "b850"
+      ],
+      "rekomendowany chipset": [
+        "x870e",
+        "x870"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "4.7 ghz (5.2 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "104 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6000"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "120 w"
+      ],
+      "zastosowane technologie": [
+        "amd 3d v-cache(tm)",
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001084wof"
+      ],
+      "kod x-kom": [
+        "1292320"
+      ]
+    }
+  },
+  {
+    "price": 2199.0,
+    "url": "https://www.x-kom.pl/p/1179896-procesor-intel-core-i9-intel-core-i9-14900k.html",
+    "title": "Intel Core i9-14900K",
+    "rating": {
+      "score": 4.6,
+      "count": 194
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.2 GHz ",
+      "liczba rdzeni": "24 rdzenie",
+      "cache": "36 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i9"
+      ],
+      "seria procesora": [
+        "i9-14900k"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "architektura": [
+        "raptor lake refresh (14 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.2 ghz (6.0 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "24 rdzenie"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "16 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "32 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "36 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel uhd graphics 770"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "253 w"
+      ],
+      "zastosowane technologie": [
+        "intel(r) sipp3",
+        "intel turbo boost max 3.0",
+        "intel(r) vpro(tm)"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071514900k"
+      ],
+      "kod x-kom": [
+        "1179896"
+      ]
+    }
+  },
+  {
+    "price": 1899.0,
+    "url": "https://www.x-kom.pl/p/1179921-procesor-intel-core-i7-intel-core-i7-14700k.html",
+    "title": "Intel Core i7-14700K",
+    "rating": {
+      "score": 4.87,
+      "count": 604
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.4 GHz ",
+      "liczba rdzeni": "20 rdzeni",
+      "cache": "33 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i7"
+      ],
+      "seria procesora": [
+        "i7-14700k"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "architektura": [
+        "raptor lake refresh (14 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.4 ghz (5.6 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "20 rdzeni"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "12 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "28 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "33 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel uhd graphics 770"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "253 w"
+      ],
+      "zastosowane technologie": [
+        "intel(r) sipp3",
+        "intel turbo boost max 3.0",
+        "intel(r) vpro(tm)"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071514700k"
+      ],
+      "kod x-kom": [
+        "1179921"
+      ]
+    }
+  },
+  {
+    "price": 2199.0,
+    "url": "https://www.x-kom.pl/p/1321668-procesor-amd-ryzen-9-amd-ryzen-9-9900x3d.html",
+    "title": "AMD Ryzen 9 9900X3D",
+    "rating": {
+      "score": 4.91,
+      "count": 34
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.4 GHz ",
+      "liczba rdzeni": "12 rdzeni",
+      "cache": "140 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 9 9950x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e",
+        "b840",
+        "b850"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "4.4 ghz (5.5 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "12 rdzeni"
+      ],
+      "liczba watkow": [
+        "24 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "140 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "120 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "100-100001368wof"
+      ],
+      "kod x-kom": [
+        "1321668"
+      ]
+    }
+  },
+  {
+    "price": 1999.0,
+    "url": "https://www.x-kom.pl/p/1501617-procesor-amd-ryzen-7-amd-ryzen-7-9850x3d-tray.html",
+    "title": "AMD Ryzen 7 9850X3D Tray",
+    "rating": {
+      "score": 4.95,
+      "count": 86
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.7 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "104 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja OEM"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 9850x3d"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e",
+        "b840",
+        "b850"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "4.7 ghz (5.6 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "104 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "120 w"
+      ],
+      "zastosowane technologie": [
+        "amd 3d v-cache(tm)",
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja oem"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-000001973"
+      ],
+      "kod x-kom": [
+        "1501617"
+      ]
+    }
+  },
+  {
+    "price": 1999.0,
+    "url": "https://www.x-kom.pl/p/1179909-procesor-intel-core-i9-intel-core-i9-14900kf.html",
+    "title": "Intel Core i9-14900KF",
+    "rating": {
+      "score": 4.6,
+      "count": 194
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1700",
+      "taktowanie rdzenia": "3.2 GHz ",
+      "liczba rdzeni": "24 rdzenie",
+      "cache": "36 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core i9"
+      ],
+      "seria procesora": [
+        "i9-14900kf"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1700"
+      ],
+      "architektura": [
+        "raptor lake refresh (14 generacja)"
+      ],
+      "taktowanie rdzenia": [
+        "3.2 ghz (6.0 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "24 rdzenie"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "16 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "32 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "36 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr4-3200 (pc4-25600)"
+      ],
+      "proces litograficzny": [
+        "10 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "253 w"
+      ],
+      "zastosowane technologie": [
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx8071514900kf"
+      ],
+      "kod x-kom": [
+        "1179909"
+      ]
+    }
+  },
+  {
+    "price": 2049.0,
+    "url": "https://www.x-kom.pl/p/1482469-procesor-amd-ryzen-7-amd-ryzen-7-9850x3d.html",
+    "title": "AMD Ryzen 7 9850X3D",
+    "rating": {
+      "score": 4.95,
+      "count": 86
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.7 GHz ",
+      "liczba rdzeni": "8 rdzeni",
+      "cache": "104 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 7 9850x3d"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e",
+        "b840",
+        "b850"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "4.7 ghz (5.6 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "8 rdzeni"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance"
+      ],
+      "liczba watkow": [
+        "16 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "104 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "120 w"
+      ],
+      "zastosowane technologie": [
+        "amd 3d v-cache(tm)",
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001973wof"
+      ],
+      "kod x-kom": [
+        "1482469"
+      ]
+    }
+  },
+  {
+    "price": 2299.0,
+    "url": "https://www.x-kom.pl/p/1268707-procesor-amd-ryzen-9-amd-ryzen-9-9950x.html",
+    "title": "AMD Ryzen 9 9950X",
+    "rating": {
+      "score": 4.94,
+      "count": 69
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.3 GHz ",
+      "liczba rdzeni": "16 rdzeni",
+      "cache": "80 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 9 9950x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "4.3 ghz (5.7 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "16 rdzeni"
+      ],
+      "liczba watkow": [
+        "32 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "80 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "170 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001277wof"
+      ],
+      "kod x-kom": [
+        "1268707"
+      ]
+    }
+  },
+  {
+    "price": 2499.0,
+    "url": "https://www.x-kom.pl/p/1281232-procesor-intel-core-ultra-9-intel-core-ultra-9-285k.html",
+    "title": "Intel Core Ultra 9 285K",
+    "rating": {
+      "score": 4.98,
+      "count": 48
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1851",
+      "taktowanie rdzenia": "3.2 GHz ",
+      "liczba rdzeni": "24 rdzenie",
+      "cache": "40 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core ultra 9"
+      ],
+      "seria procesora": [
+        "ultra 9 285k"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1851"
+      ],
+      "obslugiwany chipset": [
+        "z890",
+        "b860",
+        "h810"
+      ],
+      "rekomendowany chipset": [
+        "z890"
+      ],
+      "architektura": [
+        "arrow lake"
+      ],
+      "taktowanie rdzenia": [
+        "3.2 ghz (5.7 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "24 rdzenie"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "16 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "24 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "40 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6400"
+      ],
+      "proces litograficzny": [
+        "3 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "125 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "250 w"
+      ],
+      "zastosowane technologie": [
+        "intel deep learning boost",
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx80768285k"
+      ],
+      "kod x-kom": [
+        "1281232"
+      ]
+    }
+  },
+  {
+    "price": 2799.0,
+    "url": "https://www.x-kom.pl/p/1321669-procesor-amd-ryzen-9-amd-ryzen-9-9950x3d.html",
+    "title": "AMD Ryzen 9 9950X3D",
+    "rating": {
+      "score": 4.96,
+      "count": 209
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.3 GHz ",
+      "liczba rdzeni": "16 rdzeni",
+      "cache": "144 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 9 9950x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "4.3 ghz (5.7 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "16 rdzeni"
+      ],
+      "liczba watkow": [
+        "32 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "144 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "170 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000719wof"
+      ],
+      "kod x-kom": [
+        "1321669"
+      ]
+    }
+  },
+  {
+    "price": 2849.0,
+    "url": "https://www.x-kom.pl/p/1309650-procesor-intel-core-ultra-9-intel-core-ultra-9-285.html",
+    "title": "Intel Core Ultra 9 285",
+    "rating": {
+      "score": 4.98,
+      "count": 48
+    },
+    "info": {
+      "gniazdo procesora": "Socket 1851",
+      "taktowanie rdzenia": "3.2 GHz ",
+      "liczba rdzeni": "24 rdzenie",
+      "cache": "40 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "intel core ultra 9"
+      ],
+      "seria procesora": [
+        "ultra 9 285"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket 1851"
+      ],
+      "obslugiwany chipset": [
+        "z890",
+        "b860",
+        "h810"
+      ],
+      "rekomendowany chipset": [
+        "b860"
+      ],
+      "architektura": [
+        "arrow lake"
+      ],
+      "taktowanie rdzenia": [
+        "3.2 ghz (5.7 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "24 rdzenie"
+      ],
+      "typy rdzeni": [
+        "8 rdzeni performance",
+        "16 rdzeni efficient"
+      ],
+      "liczba watkow": [
+        "24 watki"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "40 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "intel graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6400"
+      ],
+      "proces litograficzny": [
+        "3 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "65 w"
+      ],
+      "maksymalna moc turbo (mtp)": [
+        "182 w"
+      ],
+      "zastosowane technologie": [
+        "intel deep learning boost",
+        "intel turbo boost max 3.0"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "bx80768285"
+      ],
+      "kod x-kom": [
+        "1309650"
+      ]
+    }
+  },
+  {
+    "price": 3699.0,
+    "url": "https://www.x-kom.pl/p/1519555-procesor-amd-ryzen-9-amd-ryzen-9-9950x3d2.html",
+    "title": "AMD Ryzen 9 9950X3D2",
+    "rating": {
+      "score": 5,
+      "count": 6
+    },
+    "info": {
+      "gniazdo procesora": "Socket AM5",
+      "taktowanie rdzenia": "4.3 GHz ",
+      "liczba rdzeni": "16 rdzeni",
+      "cache": "208 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "ryzen(tm) 9 9950x3d2"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket am5"
+      ],
+      "obslugiwany chipset": [
+        "x670",
+        "x670e",
+        "b650e",
+        "b650",
+        "a620",
+        "x870",
+        "x870e",
+        "b840",
+        "b850"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "4.3 ghz (5.6 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "16 rdzeni"
+      ],
+      "liczba watkow": [
+        "32 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "208 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "tak"
+      ],
+      "model ukladu graficznego": [
+        "radeon(tm) graphics"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5600",
+        "ddr5-3600"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "200 w"
+      ],
+      "zastosowane technologie": [
+        "amd 3d v-cache(tm)",
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001978wof"
+      ],
+      "kod x-kom": [
+        "1519555"
+      ]
+    }
+  },
+  {
+    "price": 6199.0,
+    "url": "https://www.x-kom.pl/p/1065211-procesor-amd-threadripper-amd-ryzen-threadripper-pro-5965wx.html",
+    "title": "AMD Ryzen Threadripper PRO 5965WX",
+    "rating": {
+      "score": 5,
+      "count": 1
+    },
+    "info": {
+      "gniazdo procesora": "Socket sWRX8",
+      "taktowanie rdzenia": "3.8 GHz ",
+      "liczba rdzeni": "24 rdzenie",
+      "cache": "140 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "threadripper pro 5965wx"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket swrx8"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "3.8 ghz (4.5 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "24 rdzenie"
+      ],
+      "liczba watkow": [
+        "48 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "140 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)",
+        "ddr4-2933 (pc4-23466)",
+        "ddr4-2667 (pc4-21333)",
+        "ddr4-2666 (pc4-21333)",
+        "ddr4-2400 (pc4-19200)",
+        "ddr4-2133 (pc4-17000)",
+        "ddr4-1866 (pc4-14900)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "280 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "100-100000446wof"
+      ],
+      "kod x-kom": [
+        "1065211"
+      ]
+    }
+  },
+  {
+    "price": 6799.0,
+    "url": "https://www.x-kom.pl/p/1352185-procesor-amd-threadripper-amd-ryzen-threadripper-9960x.html",
+    "title": "AMD Ryzen Threadripper 9960X",
+    "rating": {
+      "score": 5,
+      "count": 1
+    },
+    "info": {
+      "gniazdo procesora": "Socket sTR5",
+      "taktowanie rdzenia": "4.2 GHz ",
+      "liczba rdzeni": "24 rdzenie",
+      "cache": "152 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "threadripper 9960x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket str5"
+      ],
+      "obslugiwany chipset": [
+        "trx50"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "4.2 ghz (5.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "24 rdzenie"
+      ],
+      "liczba watkow": [
+        "48 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "152 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6400"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "350 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001595wof"
+      ],
+      "kod x-kom": [
+        "1352185"
+      ]
+    }
+  },
+  {
+    "price": 11299.0,
+    "url": "https://www.x-kom.pl/p/1205831-procesor-amd-threadripper-amd-ryzen-threadripper-7970x.html",
+    "title": "AMD Ryzen Threadripper 7970X",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "gniazdo procesora": "Socket sTR5",
+      "taktowanie rdzenia": "4.0 GHz ",
+      "liczba rdzeni": "32 rdzenie",
+      "cache": "162 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "threadripper 7970x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket str5"
+      ],
+      "obslugiwany chipset": [
+        "trx50"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "4.0 ghz (5.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "32 rdzenie"
+      ],
+      "liczba watkow": [
+        "64 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "162 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "350 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "100-100001351wof"
+      ],
+      "kod x-kom": [
+        "1205831"
+      ]
+    }
+  },
+  {
+    "price": 11599.0,
+    "url": "https://www.x-kom.pl/p/1205834-procesor-amd-threadripper-amd-ryzen-threadripper-pro-7965wx.html",
+    "title": "AMD Ryzen Threadripper PRO 7965WX",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "gniazdo procesora": "Socket sTR5",
+      "taktowanie rdzenia": "4.2 GHz ",
+      "liczba rdzeni": "24 rdzenie",
+      "cache": "153.5 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "threadripper pro 7965wx"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket str5"
+      ],
+      "obslugiwany chipset": [
+        "trx50",
+        "wrx90",
+        "pro 695"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "4.2 ghz (5.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "24 rdzenie"
+      ],
+      "liczba watkow": [
+        "48 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "153.5 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "350 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000885wof"
+      ],
+      "kod x-kom": [
+        "1205834"
+      ]
+    }
+  },
+  {
+    "price": 11999.0,
+    "url": "https://www.x-kom.pl/p/1352186-procesor-amd-threadripper-amd-ryzen-threadripper-9970x.html",
+    "title": "AMD Ryzen Threadripper 9970X",
+    "rating": {
+      "score": 5,
+      "count": 1
+    },
+    "info": {
+      "gniazdo procesora": "Socket sTR5",
+      "taktowanie rdzenia": "4.0 GHz ",
+      "liczba rdzeni": "32 rdzenie",
+      "cache": "160 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "threadripper 9970x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket str5"
+      ],
+      "obslugiwany chipset": [
+        "trx50"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "4.0 ghz (5.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "32 rdzenie"
+      ],
+      "liczba watkow": [
+        "64 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "160 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6400"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "350 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001594wof"
+      ],
+      "kod x-kom": [
+        "1352186"
+      ]
+    }
+  },
+  {
+    "price": 13999.0,
+    "url": "https://www.x-kom.pl/p/1352189-procesor-amd-threadripper-amd-ryzen-threadripper-pro-9965wx.html",
+    "title": "AMD Ryzen Threadripper PRO 9965WX",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "gniazdo procesora": "Socket sTR5",
+      "taktowanie rdzenia": "4.2 GHz ",
+      "liczba rdzeni": "24 rdzenie",
+      "cache": "152 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "threadripper pro 9965wx"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket str5"
+      ],
+      "obslugiwany chipset": [
+        "trx50",
+        "wrx90",
+        "pro 695"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "4.2 ghz (5.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "24 rdzenie"
+      ],
+      "liczba watkow": [
+        "48 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "152 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6400"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "350 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "100-100000724wof"
+      ],
+      "kod x-kom": [
+        "1352189"
+      ]
+    }
+  },
+  {
+    "price": 17999.0,
+    "url": "https://www.x-kom.pl/p/1352190-procesor-amd-threadripper-amd-ryzen-threadripperc2a0pro-9975wx.html",
+    "title": "AMD Ryzen Threadripper PRO 9975WX",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "gniazdo procesora": "Socket sTR5",
+      "taktowanie rdzenia": "4.0 GHz ",
+      "liczba rdzeni": "32 rdzenie",
+      "cache": "160 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "threadripper pro 9975wx"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket str5"
+      ],
+      "obslugiwany chipset": [
+        "trx50",
+        "wrx90",
+        "pro 695"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "4.0 ghz (5.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "32 rdzenie"
+      ],
+      "liczba watkow": [
+        "64 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "160 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6400"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "350 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000723wof"
+      ],
+      "kod x-kom": [
+        "1352190"
+      ]
+    }
+  },
+  {
+    "price": 18999.0,
+    "url": "https://www.x-kom.pl/p/1205828-procesor-amd-threadripper-amd-ryzen-threadripper-pro-7975wx.html",
+    "title": "AMD Ryzen Threadripper PRO 7975WX",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "gniazdo procesora": "Socket sTR5",
+      "taktowanie rdzenia": "4.0 GHz ",
+      "liczba rdzeni": "32 rdzenie",
+      "cache": "162 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "threadripper pro 7975wx"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket str5"
+      ],
+      "obslugiwany chipset": [
+        "trx50",
+        "wrx90",
+        "pro 695"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "4.0 ghz (5.3 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "32 rdzenie"
+      ],
+      "liczba watkow": [
+        "64 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "162 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "350 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000453wof"
+      ],
+      "kod x-kom": [
+        "1205828"
+      ]
+    }
+  },
+  {
+    "price": 21799.0,
+    "url": "https://www.x-kom.pl/p/1205824-procesor-amd-threadripper-amd-ryzen-threadripper-7980x.html",
+    "title": "AMD Ryzen Threadripper 7980X",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "gniazdo procesora": "Socket sTR5",
+      "taktowanie rdzenia": "3.2 GHz ",
+      "liczba rdzeni": "64 rdzenie",
+      "cache": "324 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "threadripper 7980x"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket str5"
+      ],
+      "obslugiwany chipset": [
+        "trx50"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "3.2 ghz (5.1 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "64 rdzenie"
+      ],
+      "liczba watkow": [
+        "128 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "324 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "350 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001350wof"
+      ],
+      "kod x-kom": [
+        "1205824"
+      ]
+    }
+  },
+  {
+    "price": 21999.0,
+    "url": "https://www.x-kom.pl/p/1065198-procesor-amd-threadripper-amd-ryzen-threadripper-pro-5995wx.html",
+    "title": "AMD Ryzen Threadripper PRO 5995WX",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "gniazdo procesora": "Socket sWRX8",
+      "taktowanie rdzenia": "2.7 GHz ",
+      "liczba rdzeni": "64 rdzenie",
+      "cache": "288 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "threadripper pro 5995wx"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket swrx8"
+      ],
+      "architektura": [
+        "zen 3"
+      ],
+      "taktowanie rdzenia": [
+        "2.7 ghz (4.5 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "64 rdzenie"
+      ],
+      "liczba watkow": [
+        "128 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "nie"
+      ],
+      "pamiec podreczna": [
+        "288 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "model ukladu graficznego": [
+        "brak"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr4-3200 (pc4-25600)",
+        "ddr4-2933 (pc4-23466)",
+        "ddr4-2667 (pc4-21333)",
+        "ddr4-2666 (pc4-21333)",
+        "ddr4-2400 (pc4-19200)",
+        "ddr4-2133 (pc4-17000)",
+        "ddr4-1866 (pc4-14900)"
+      ],
+      "proces litograficzny": [
+        "7 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "280 w"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100000444wof"
+      ],
+      "kod x-kom": [
+        "1065198"
+      ]
+    }
+  },
+  {
+    "price": 33799.0,
+    "url": "https://www.x-kom.pl/p/1205810-procesor-amd-threadripper-amd-ryzen-threadripper-pro-7985wx.html",
+    "title": "AMD Ryzen Threadripper PRO 7985WX",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "gniazdo procesora": "Socket sTR5",
+      "taktowanie rdzenia": "3.2 GHz ",
+      "liczba rdzeni": "64 rdzenie",
+      "cache": "324 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "threadripper pro 7985wx"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket str5"
+      ],
+      "obslugiwany chipset": [
+        "trx50",
+        "wrx90",
+        "pro 695"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "3.2 ghz (5.1 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "64 rdzenie"
+      ],
+      "liczba watkow": [
+        "128 watkow"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "324 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "350 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "100-100000454wof"
+      ],
+      "kod x-kom": [
+        "1205810"
+      ]
+    }
+  },
+  {
+    "price": 45999.0,
+    "url": "https://www.x-kom.pl/p/1205802-procesor-amd-threadripper-amd-ryzen-threadripper-pro-7995wx.html",
+    "title": "AMD Ryzen Threadripper PRO 7995WX",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "gniazdo procesora": "Socket sTR5",
+      "taktowanie rdzenia": "2.5 GHz ",
+      "liczba rdzeni": "96 rdzeni",
+      "cache": "486 MB",
+      "dodatkowe informacje": "Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "threadripper pro 7995wx"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket str5"
+      ],
+      "obslugiwany chipset": [
+        "trx50",
+        "wrx90",
+        "pro 695"
+      ],
+      "architektura": [
+        "zen 4"
+      ],
+      "taktowanie rdzenia": [
+        "2.5 ghz (5.1 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "96 rdzeni"
+      ],
+      "liczba watkow": [
+        "192 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "486 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-5200"
+      ],
+      "proces litograficzny": [
+        "5 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "350 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)"
+      ],
+      "dodatkowe informacje": [
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "100-100000884wof"
+      ],
+      "kod x-kom": [
+        "1205802"
+      ]
+    }
+  },
+  {
+    "price": 51399.0,
+    "url": "https://www.x-kom.pl/p/1352192-procesor-amd-threadripper-amd-ryzen-threadripperc2a0pro-9995wx.html",
+    "title": "AMD Ryzen Threadripper PRO 9995WX",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "gniazdo procesora": "Socket sTR5",
+      "taktowanie rdzenia": "2.5 GHz ",
+      "liczba rdzeni": "96 rdzeni",
+      "cache": "480 MB",
+      "dodatkowe informacje": "Obsługa pamięci ECC, Wersja BOX"
+    },
+    "specifications": {
+      "rodzina procesorow": [
+        "amd ryzen(tm)"
+      ],
+      "seria procesora": [
+        "threadripper pro 9995wx"
+      ],
+      "gniazdo procesora (socket)": [
+        "socket str5"
+      ],
+      "obslugiwany chipset": [
+        "trx50",
+        "wrx90",
+        "pro 695"
+      ],
+      "architektura": [
+        "zen 5"
+      ],
+      "taktowanie rdzenia": [
+        "2.5 ghz (5.4 ghz w trybie turbo)"
+      ],
+      "liczba rdzeni fizycznych": [
+        "96 rdzeni"
+      ],
+      "liczba watkow": [
+        "192 watki"
+      ],
+      "odblokowany mnoznik": [
+        "tak"
+      ],
+      "pamiec podreczna": [
+        "480 mb"
+      ],
+      "zintegrowany uklad graficzny": [
+        "nie"
+      ],
+      "rodzaj obslugiwanej pamieci": [
+        "ddr5-6400"
+      ],
+      "proces litograficzny": [
+        "4 nm"
+      ],
+      "pobor mocy (tdp)": [
+        "350 w"
+      ],
+      "zastosowane technologie": [
+        "amd expo(tm)",
+        "amd precision boost 2"
+      ],
+      "dodatkowe informacje": [
+        "obsluga pamieci ecc",
+        "wersja box"
+      ],
+      "chlodzenie w zestawie": [
+        "nie"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "100-100001361wof"
+      ],
+      "kod x-kom": [
+        "1352192"
+      ]
+    }
+  }
+]

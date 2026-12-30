@@ -1,0 +1,70 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "277 x 120 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "predkosc obrotowa": [
+    "do 2300 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "two ball bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "36 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "81,7 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4 pin pwm + 3 pin argb"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "dodatkowe informacje": [
+    "zamkniety uklad chlodzenia wodnego",
+    "miedziany blok wodny"
+  ],
+  "wysokosc": [
+    "120 mm"
+  ],
+  "szerokosc": [
+    "227 mm"
+  ],
+  "glebokosc": [
+    "52 mm"
+  ],
+  "waga": [
+    "1124 g"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "poo0000022"
+  ],
+  "kod x-kom": [
+    "1571569"
+  ]
+}

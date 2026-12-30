@@ -1,0 +1,103 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "metal"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "m-atx",
+    "microatx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "5 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "368 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "178 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "6"
+  ],
+  "opcje montazu wentylatorow": [
+    "3x 120 mm lub 2x 140 mm (przod)",
+    "1x 120/140 mm (tyl)",
+    "2x 120/140 mm (gora)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (przod) - chlodnica",
+    "1 x 140 mm (przod) - chlodnica",
+    "1 x 240 mm (przod) - chlodnica",
+    "1 x 280 mm (przod) - chlodnica",
+    "1 x 360 mm (przod) - chlodnica",
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 140 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "2"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 140 mm (przod)",
+    "1x 140 mm (tyl)"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "material": [
+    "abs",
+    "stal"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "maty wyciszajace",
+    "podkladki antywibracyjne"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych",
+    "opaski zaciskowe"
+  ],
+  "wysokosc": [
+    "449 mm"
+  ],
+  "szerokosc": [
+    "231 mm"
+  ],
+  "glebokosc": [
+    "450 mm"
+  ],
+  "waga": [
+    "6,8 kg"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "bg075"
+  ],
+  "kod x-kom": [
+    "1295992"
+  ]
+}

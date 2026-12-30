@@ -1,0 +1,32 @@
+{
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "5600 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 46"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "kod producenta": [
+    "sp016gblvu560f02"
+  ],
+  "kod x-kom": [
+    "1348680"
+  ]
+}

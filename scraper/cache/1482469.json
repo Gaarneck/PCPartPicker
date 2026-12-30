@@ -1,0 +1,80 @@
+{
+  "rodzina procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "seria procesora": [
+    "ryzen(tm) 7 9850x3d"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket am5"
+  ],
+  "obslugiwany chipset": [
+    "x670",
+    "x670e",
+    "b650e",
+    "b650",
+    "a620",
+    "x870",
+    "x870e",
+    "b840",
+    "b850"
+  ],
+  "architektura": [
+    "zen 5"
+  ],
+  "taktowanie rdzenia": [
+    "4.7 ghz (5.6 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "8 rdzeni"
+  ],
+  "typy rdzeni": [
+    "8 rdzeni performance"
+  ],
+  "liczba watkow": [
+    "16 watkow"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "104 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "tak"
+  ],
+  "model ukladu graficznego": [
+    "radeon(tm) graphics"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-5600",
+    "ddr5-3600"
+  ],
+  "proces litograficzny": [
+    "4 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "120 w"
+  ],
+  "zastosowane technologie": [
+    "amd 3d v-cache(tm)",
+    "amd expo(tm)",
+    "amd precision boost 2"
+  ],
+  "dodatkowe informacje": [
+    "obsluga pamieci ecc",
+    "wersja box"
+  ],
+  "chlodzenie w zestawie": [
+    "nie"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "100-100001973wof"
+  ],
+  "kod x-kom": [
+    "1482469"
+  ]
+}

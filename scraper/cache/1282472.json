@@ -1,0 +1,75 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "metal"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "1 x 3,5\"",
+    "1 x 5,25\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "6"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "330 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "150 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "4"
+  ],
+  "opcje montazu wentylatorow": [
+    "3x 120 mm (przod)",
+    "1x 120 mm (tyl)"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 2 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "material": [
+    "stal"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "410 mm"
+  ],
+  "szerokosc": [
+    "173 mm"
+  ],
+  "glebokosc": [
+    "370 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "cmt160"
+  ],
+  "kod x-kom": [
+    "1282472"
+  ]
+}

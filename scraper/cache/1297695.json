@@ -1,0 +1,60 @@
+{
+  "moc maksymalna": [
+    "750 w"
+  ],
+  "standard": [
+    "atx"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 20+4 (24) pin - 1 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "pci-e 2.0 6+2 (8) pin - 3 szt.",
+    "molex 4-pin - 3 szt.",
+    "sata - 6 szt."
+  ],
+  "sprawnosc": [
+    "87% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "certyfikat": [
+    "80 plus gold"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "kabel 20+4-pin - 1 szt.",
+    "kabel cpu 4+4 pin - 2 szt.",
+    "kabel molex - 1 szt.",
+    "kabel pci-e 6+2 pin - 3 szt.",
+    "kabel sata - 2 szt."
+  ],
+  "wysokosc": [
+    "150 mm"
+  ],
+  "szerokosc": [
+    "140 mm"
+  ],
+  "glebokosc": [
+    "86 mm"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ssp-750rt2"
+  ],
+  "kod x-kom": [
+    "1297695"
+  ]
+}

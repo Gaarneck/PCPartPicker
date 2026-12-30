@@ -1,0 +1,38 @@
+{
+  "rodzaj pamieci": [
+    "ddr5 sodimm"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (1x32 gb)"
+  ],
+  "pojemnosc kosci": [
+    "32 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "4800 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 40"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "mn32gsd54800-sb"
+  ],
+  "kod x-kom": [
+    "1370230"
+  ]
+}

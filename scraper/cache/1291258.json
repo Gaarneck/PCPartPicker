@@ -1,0 +1,53 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "500 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 3.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "2400 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "1500 mb/s"
+  ],
+  "odczyt losowy": [
+    "300,000 iops"
+  ],
+  "zapis losowy": [
+    "300,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "wspolczynnik tbw": [
+    "60 tb"
+  ],
+  "wysokosc": [
+    "2,38 mm"
+  ],
+  "szerokosc": [
+    "80,15 mm"
+  ],
+  "glebokosc": [
+    "22.15 mm"
+  ],
+  "waga": [
+    "8,5 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "wds500g2g0c"
+  ],
+  "kod x-kom": [
+    "1291258"
+  ]
+}

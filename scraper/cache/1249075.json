@@ -1,0 +1,95 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "drgb"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx",
+    "eatx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "5 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "415 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "184 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "10"
+  ],
+  "opcje montazu wentylatorow": [
+    "3x 120 mm lub 3x 140 mm (przod)",
+    "1x 120 mm lub 1x 140 mm (tyl)",
+    "3x 120 mm lub 2x 140 mm (gora)",
+    "3x 120 mm (dol)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 240 mm (przod) - chlodnica",
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "4"
+  ],
+  "zainstalowane wentylatory": [
+    "3x 140 mm (przod) - podswietlenie drgb",
+    "1x 140 mm (tyl) - podswietlenie drgb"
+  ],
+  "przyciski i regulatory": [
+    "kontroler led",
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 3.2 gen. 2 - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli"
+  ],
+  "wysokosc": [
+    "500 mm"
+  ],
+  "szerokosc": [
+    "230 mm"
+  ],
+  "glebokosc": [
+    "450 mm"
+  ],
+  "waga": [
+    "8,2 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "geph-179 // ph-xt523p1_dwt01"
+  ],
+  "kod x-kom": [
+    "1249075"
+  ]
+}

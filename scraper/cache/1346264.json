@@ -1,0 +1,86 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 50"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 4",
+    "nvidia dlss 5"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 5060"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16 (tryb x8)"
+  ],
+  "pamiec": [
+    "8 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr7"
+  ],
+  "szyna pamieci": [
+    "128 bit"
+  ],
+  "przepustowosc pamieci": [
+    "448 gb/s"
+  ],
+  "taktowanie rdzenia": [
+    "2512 mhz"
+  ],
+  "rdzenie cuda": [
+    "3840"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "2"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1b - 1 szt.",
+    "displayport 2.1b - 3 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12 ultimate",
+    "opengl 4.6"
+  ],
+  "zlacze zasilania": [
+    "8 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "550 w"
+  ],
+  "dlugosc": [
+    "199 mm"
+  ],
+  "szerokosc": [
+    "116 mm"
+  ],
+  "wysokosc": [
+    "40 mm"
+  ],
+  "format pcb": [
+    "atx"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "gv-n5060wf2max ocv2-8gd"
+  ],
+  "kod x-kom": [
+    "1346264"
+  ]
+}

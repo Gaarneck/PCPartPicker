@@ -1,0 +1,105 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "1 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "6"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "400 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "175 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "9"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm lub 1x 140 mm (tyl)",
+    "3x 120/140 mm (gora)",
+    "3x 120/140 mm (dol)",
+    "2x 120 mm (prawy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 120 mm (dol) - chlodnica",
+    "1 x 240 mm (dol) - chlodnica",
+    "1 x 280 mm (dol) - chlodnica",
+    "1 x 360 mm (dol) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "7"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 140 mm (tyl) - podswietlenie argb",
+    "2x 140 mm (gora) - podswietlenie rgb",
+    "2x 120 mm (prawy bok) - podswietlenie argb",
+    "2x 140 mm (dol) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 1 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "material": [
+    "stal"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "panel przedni ze szkla hartowanego"
+  ],
+  "dolaczone akcesoria": [
+    "sciereczka",
+    "pudelko na srubki",
+    "srubokret"
+  ],
+  "wysokosc": [
+    "388 mm"
+  ],
+  "szerokosc": [
+    "295 mm"
+  ],
+  "glebokosc": [
+    "433 mm"
+  ],
+  "waga": [
+    "7,7 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "at-panorama-7f-argb-20-000000-0002"
+  ],
+  "kod x-kom": [
+    "1242245"
+  ]
+}

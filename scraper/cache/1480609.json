@@ -1,0 +1,62 @@
+{
+  "przeznaczenie produktu": [
+    "gaming",
+    "pc"
+  ],
+  "pojemnosc": [
+    "500 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "3600 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "2300 mb/s"
+  ],
+  "odczyt losowy": [
+    "370,000 iops"
+  ],
+  "zapis losowy": [
+    "380,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia ldpc",
+    "technologia s.m.a.r.t.",
+    "technologia trim"
+  ],
+  "kolor": [
+    "niebieski"
+  ],
+  "wysokosc": [
+    "2,15 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "s78-440k380-p83"
+  ],
+  "kod x-kom": [
+    "1480609"
+  ]
+}

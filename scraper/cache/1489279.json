@@ -1,0 +1,77 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium + miedz niklowana"
+  ],
+  "cieplowody": [
+    "8 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "2x 140 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "rodzaj lozyska": [
+    "self-stabilising oil-pressure bearing (sso)"
+  ],
+  "maksymalny poziom halasu": [
+    "24.8 db"
+  ],
+  "rozmiar wentylatora": [
+    "140 x 140 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "zywotnosc mtbf": [
+    "150000 h"
+  ],
+  "wysokosc": [
+    "168 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "152 mm"
+  ],
+  "waga": [
+    "1525 g"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd",
+    "dwa wentylatory",
+    "splitter do wentylatorow",
+    "srubokret"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "wersja": [
+    "standard"
+  ],
+  "kod producenta": [
+    "nh-d15 g2 ch.bk"
+  ],
+  "kod x-kom": [
+    "1489279"
+  ]
+}

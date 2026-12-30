@@ -1,0 +1,103 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "m-atx",
+    "mini-itx",
+    "eatx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "2 x 3,5\"/2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "413 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "185 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "7"
+  ],
+  "opcje montazu wentylatorow": [
+    "3x 120/140 mm (przod)",
+    "1x 120/140 mm (tyl)",
+    "3x 120 lub 2x 140/180 mm (gora)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 360 mm (przod) - chlodnica",
+    "1 x 420 mm (przod) - chlodnica",
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 140 mm (tyl) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "3"
+  ],
+  "zainstalowane wentylatory": [
+    "3x 140 mm (przod)"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt.",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "material": [
+    "drewno",
+    "stal",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "otwor wspomagajacy montaz chlodzenia na procesor",
+    "montaz zasilacza na dole obudowy",
+    "filtry antykurzowe",
+    "wyjmowana klatka hdd"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "509 mm"
+  ],
+  "szerokosc": [
+    "240 mm"
+  ],
+  "glebokosc": [
+    "503 mm"
+  ],
+  "waga": [
+    "9,5 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "fd-c-nor1x-02"
+  ],
+  "kod x-kom": [
+    "1228497"
+  ]
+}

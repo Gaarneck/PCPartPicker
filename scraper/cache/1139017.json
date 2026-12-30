@@ -1,0 +1,59 @@
+{
+  "seria": [
+    "beast"
+  ],
+  "rodzaj pamieci": [
+    "ddr5 dimm"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (1x32 gb)"
+  ],
+  "pojemnosc kosci": [
+    "32 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "6000 mhz"
+  ],
+  "szybkosc transferu": [
+    "6000 mt/s"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 36"
+  ],
+  "timingi": [
+    "cl36-38-38"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "wysokosc z chlodzeniem": [
+    "42.23 mm"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "tak"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "gwarancja": [
+    "dozytownia (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "kf560c36bwea-32"
+  ],
+  "kod x-kom": [
+    "1139017"
+  ]
+}

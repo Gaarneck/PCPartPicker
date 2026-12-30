@@ -1,0 +1,90 @@
+{
+  "typ obudowy": [
+    "mini tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "m-atx",
+    "microatx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "1 x 2,5\"",
+    "1 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "4"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "388 mm",
+    "413 mm (bez gornych klatek hdd)"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "174 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "6"
+  ],
+  "opcje montazu wentylatorow": [
+    "2x 120 mm (przod)",
+    "1x 120 mm (tyl)",
+    "3x 120 mm lub 2x 140 mm (gora)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 1 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt"
+  ],
+  "material": [
+    "abs",
+    "szklo hartowane",
+    "stal spcc"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "filtry antykurzowe"
+  ],
+  "wysokosc": [
+    "312 mm"
+  ],
+  "szerokosc": [
+    "225 mm"
+  ],
+  "glebokosc": [
+    "438 mm"
+  ],
+  "waga": [
+    "5,3 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "r-ch260-bkngm0-g-1"
+  ],
+  "kod x-kom": [
+    "1336386"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "argb",
+    "podswietlane wentylatory"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "m-atx",
+    "mini-itx",
+    "eatx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "1 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "380 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "175 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "9"
+  ],
+  "opcje montazu wentylatorow": [
+    "3x 120/140 mm (przod)",
+    "1x 120/140 mm (tyl)",
+    "3x 120/140 mm (gora)",
+    "2x 120 mm (dol)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (przod) - chlodnica",
+    "1 x 140 mm (przod) - chlodnica",
+    "1 x 240 mm (przod) - chlodnica",
+    "1 x 280 mm (przod) - chlodnica",
+    "1 x 360 mm (przod) - chlodnica",
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 140 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 140 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "4"
+  ],
+  "zainstalowane wentylatory": [
+    "3x 140 mm (przod) - podswietlenie argb",
+    "1x 120 mm (tyl) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "kontroler argb"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 3.2 gen. 1 typu-c - 1 szt.",
+    "hd audio (ctia - spk/mic)"
+  ],
+  "material": [
+    "abs",
+    "stal spcc"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "montaz zasilacza na dole obudowy",
+    "filtry antykurzowe",
+    "wyswietlacz led/lcd"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "471 mm"
+  ],
+  "szerokosc": [
+    "230 mm"
+  ],
+  "glebokosc": [
+    "458 mm"
+  ],
+  "waga": [
+    "7,7 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "r-ch560-whape4d-g-1"
+  ],
+  "kod x-kom": [
+    "1201360"
+  ]
+}

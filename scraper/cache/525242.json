@@ -1,0 +1,59 @@
+{
+  "przeznaczenie produktu": [
+    "monitoring i nas"
+  ],
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "m.2 sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "560 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "530 mb/s"
+  ],
+  "odczyt losowy": [
+    "95,000 iops"
+  ],
+  "zapis losowy": [
+    "85,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "2 000 000 godz."
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "kolor": [
+    "czarno - czerwony"
+  ],
+  "wysokosc": [
+    "2,4 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "waga": [
+    "7 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "wds100t1r0b"
+  ],
+  "kod x-kom": [
+    "525242"
+  ]
+}

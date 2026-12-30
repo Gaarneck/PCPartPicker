@@ -1,0 +1,64 @@
+{
+  "rodzina procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "seria procesora": [
+    "threadripper pro 7975wx"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket str5"
+  ],
+  "obslugiwany chipset": [
+    "trx50",
+    "wrx90",
+    "pro 695"
+  ],
+  "architektura": [
+    "zen 4"
+  ],
+  "taktowanie rdzenia": [
+    "4.0 ghz (5.3 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "32 rdzenie"
+  ],
+  "liczba watkow": [
+    "64 watki"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "162 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "nie"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-5200"
+  ],
+  "proces litograficzny": [
+    "5 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "350 w"
+  ],
+  "zastosowane technologie": [
+    "amd expo(tm)"
+  ],
+  "dodatkowe informacje": [
+    "wersja box"
+  ],
+  "chlodzenie w zestawie": [
+    "nie"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "100-100000453wof"
+  ],
+  "kod x-kom": [
+    "1205828"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "rgb"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx",
+    "eatx (do 280 mm szerokosci)"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "3 x 2,5\"",
+    "4 x 3,5\"/2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "8"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "460 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "167 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "11"
+  ],
+  "opcje montazu wentylatorow": [
+    "2x 120 mm (tyl)",
+    "3x 120/140 mm (gora)",
+    "3x 120/140 mm (dol)",
+    "3x 120/140 mm (lewy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 420 mm (gora) - chlodnica",
+    "1 x 240 mm (dol) - chlodnica",
+    "1 x 280 mm (dol) - chlodnica",
+    "1 x 360 mm (dol) - chlodnica",
+    "1 x 420 mm (dol) - chlodnica",
+    "1 x 240 mm (lewy bok) - chlodnica",
+    "1 x 280 mm (lewy bok) - chlodnica",
+    "1 x 360 mm (lewy bok) - chlodnica",
+    "1 x 420 mm (lewy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "kontroler led",
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 4 szt.",
+    "usb 3.2 gen. 1 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt"
+  ],
+  "material": [
+    "aluminium",
+    "stal",
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "filtry antykurzowe"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "532 mm"
+  ],
+  "szerokosc": [
+    "304 mm"
+  ],
+  "glebokosc": [
+    "522 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "geli-931 // o11dexl-w"
+  ],
+  "kod x-kom": [
+    "1188429"
+  ]
+}

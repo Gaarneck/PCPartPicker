@@ -1,0 +1,44 @@
+{
+  "seria": [
+    "irdm pro"
+  ],
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "3600 mhz (pc4-28800)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 18"
+  ],
+  "timingi": [
+    "cl18-22-22"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "irp-k3600d4v64l18/16g"
+  ],
+  "kod x-kom": [
+    "647611"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "pojemnosc": [
+    "32000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "512 mb"
+  ],
+  "predkosc obrotowa": [
+    "7200 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "285 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "2 500 000 godz"
+  ],
+  "minimalna glosnosc pracy": [
+    "28 db"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,85 mm"
+  ],
+  "glebokosc": [
+    "146,99 mm"
+  ],
+  "waga": [
+    "695 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "st32000nt000"
+  ],
+  "kod x-kom": [
+    "1480165"
+  ]
+}

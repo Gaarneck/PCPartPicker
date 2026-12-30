@@ -1,0 +1,41 @@
+{
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "2.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "128 mb"
+  ],
+  "predkosc obrotowa": [
+    "5400 obr./min"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "69,85 mm"
+  ],
+  "glebokosc": [
+    "100,3 mm"
+  ],
+  "waga": [
+    "90 g"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "st1000lm048"
+  ],
+  "kod x-kom": [
+    "338374"
+  ]
+}

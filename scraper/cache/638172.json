@@ -1,0 +1,54 @@
+{
+  "pojemnosc": [
+    "16000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "512 mb"
+  ],
+  "predkosc obrotowa": [
+    "7200 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "259 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "minimalna glosnosc pracy": [
+    "20 db"
+  ],
+  "dodatkowe informacje": [
+    "3d active balance plus",
+    "technologia zapisu cmr",
+    "dostep do danych: 24x7",
+    "zgodnosc z systemami nas",
+    "zaawansowane formatowanie (af)"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,6 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "690 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "wd161kfgx"
+  ],
+  "kod x-kom": [
+    "638172"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "pojemnosc": [
+    "8000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "256 mb"
+  ],
+  "predkosc obrotowa": [
+    "7200 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "267 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "2 500 000 godz"
+  ],
+  "dodatkowe informacje": [
+    "technologia zapisu cmr",
+    "zwiekszona odpornosc na drgania"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,6 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "715 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "wd8005fryz"
+  ],
+  "kod x-kom": [
+    "1502696"
+  ]
+}

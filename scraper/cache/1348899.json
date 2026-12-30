@@ -1,0 +1,44 @@
+{
+  "rodzaj pamieci": [
+    "ddr5 sodimm"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (1x32 gb)"
+  ],
+  "pojemnosc kosci": [
+    "32 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "6400 mhz (pc5-51200)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 52"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarno - zielony"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "kvr64v52bd8-32"
+  ],
+  "kod x-kom": [
+    "1348899"
+  ]
+}

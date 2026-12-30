@@ -1,0 +1,74 @@
+{
+  "rodzina procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "seria procesora": [
+    "ryzen(tm) 9 9900x"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket am5"
+  ],
+  "obslugiwany chipset": [
+    "x670",
+    "x670e",
+    "b650e",
+    "b650",
+    "a620",
+    "x870",
+    "x870e"
+  ],
+  "architektura": [
+    "zen 5"
+  ],
+  "taktowanie rdzenia": [
+    "4.4 ghz (5.6 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "12 rdzeni"
+  ],
+  "liczba watkow": [
+    "24 watki"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "76 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "tak"
+  ],
+  "model ukladu graficznego": [
+    "radeon(tm) graphics"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-5600",
+    "ddr5-3600"
+  ],
+  "proces litograficzny": [
+    "4 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "120 w"
+  ],
+  "zastosowane technologie": [
+    "amd expo(tm)",
+    "amd precision boost 2"
+  ],
+  "dodatkowe informacje": [
+    "obsluga pamieci ecc",
+    "wersja box"
+  ],
+  "chlodzenie w zestawie": [
+    "nie"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "100-100000662wof"
+  ],
+  "kod x-kom": [
+    "1268710"
+  ]
+}

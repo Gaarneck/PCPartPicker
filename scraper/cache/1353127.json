@@ -1,0 +1,57 @@
+{
+  "seria": [
+    "beast"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "64 gb (2x32 gb)"
+  ],
+  "pojemnosc kosci": [
+    "32 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "5200 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 40"
+  ],
+  "timingi": [
+    "cl40-40-40"
+  ],
+  "napiecie": [
+    "1,25 v"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo",
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "wysokosc z chlodzeniem": [
+    "34.9 mm"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "kf552c40bb2k2-64"
+  ],
+  "kod x-kom": [
+    "1353127"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "rodzina procesorow": [
+    "intel core i9"
+  ],
+  "seria procesora": [
+    "i9-14900kf"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket 1700"
+  ],
+  "architektura": [
+    "raptor lake refresh (14 generacja)"
+  ],
+  "taktowanie rdzenia": [
+    "3.2 ghz (6.0 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "24 rdzenie"
+  ],
+  "typy rdzeni": [
+    "8 rdzeni performance",
+    "16 rdzeni efficient"
+  ],
+  "liczba watkow": [
+    "32 watki"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "36 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "nie"
+  ],
+  "model ukladu graficznego": [
+    "brak"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-5600",
+    "ddr4-3200 (pc4-25600)"
+  ],
+  "proces litograficzny": [
+    "10 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "125 w"
+  ],
+  "maksymalna moc turbo (mtp)": [
+    "253 w"
+  ],
+  "zastosowane technologie": [
+    "intel turbo boost max 3.0"
+  ],
+  "dodatkowe informacje": [
+    "wersja box"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bx8071514900kf"
+  ],
+  "kod x-kom": [
+    "1179909"
+  ]
+}

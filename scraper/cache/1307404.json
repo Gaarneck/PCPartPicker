@@ -1,0 +1,77 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "276 x 120 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "400 - 2000 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "hydraulic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "30 db"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4 pin pwm + 3 pin argb"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.15 a"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "tdp": [
+    "300 w"
+  ],
+  "maksymalna wysokosc pamieci ram": [
+    "bez ograniczen"
+  ],
+  "waga": [
+    "1200 g"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy intel & amd",
+    "instrukcja instalacji"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "wersja": [
+    "hayate 240 argb"
+  ],
+  "kod producenta": [
+    "smxc073"
+  ],
+  "kod x-kom": [
+    "1307404"
+  ]
+}

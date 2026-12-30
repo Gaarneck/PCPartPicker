@@ -1,0 +1,6139 @@
+[
+  {
+    "price": 589.0,
+    "url": "https://www.x-kom.pl/p/1339427-dysk-hdd-toshiba-s300-2tb-5400obr-128mb-smr-bulk.html",
+    "title": "Toshiba S300 2TB 5400obr. 128MB SMR BULK",
+    "rating": {
+      "score": 4.8,
+      "count": 5
+    },
+    "info": {
+      "pojemnosc": "2048 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "cache": "128 MB",
+      "kolor": "Czarno - srebrny",
+      "waga": "440 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "2048 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "128 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia smr",
+        "dostep do danych: 24x7",
+        "czujnik wstrzasow",
+        "zwiekszona odpornosc na drgania"
+      ],
+      "kolor": [
+        "czarno - srebrny"
+      ],
+      "waga": [
+        "440 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "hdwt720uzsva"
+      ],
+      "kod x-kom": [
+        "1339427"
+      ]
+    }
+  },
+  {
+    "price": 589.0,
+    "url": "https://www.x-kom.pl/p/461759-dysk-hdd-seagate-barracuda-2tb-7200obr-256mb.html",
+    "title": "Seagate BARRACUDA 2TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.62,
+      "count": 804
+    },
+    "info": {
+      "pojemnosc": "2000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "cache": "256 MB",
+      "waga": "490 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "2000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "wysokosc": [
+        "20,5 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "490 g"
+      ],
+      "gwarancja": [
+        "24 miesiace (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st2000dm008"
+      ],
+      "kod x-kom": [
+        "461759"
+      ]
+    }
+  },
+  {
+    "price": 649.0,
+    "url": "https://www.x-kom.pl/p/1160825-dysk-hdd-wd-blue-2tb-5400obr64mb.html",
+    "title": "WD BLUE 2TB 5400obr.64MB",
+    "rating": {
+      "score": 4.76,
+      "count": 58
+    },
+    "info": {
+      "pojemnosc": "2000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "180 mb/s",
+      "cache": "64 MB",
+      "waga": "450 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "2000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "64 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "180 mb/s"
+      ],
+      "minimalna glosnosc pracy": [
+        "21 db"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zaawansowane formatowanie (af)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "450 g"
+      ],
+      "gwarancja": [
+        "24 miesiace (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd20earz"
+      ],
+      "kod x-kom": [
+        "1160825"
+      ]
+    }
+  },
+  {
+    "price": 679.0,
+    "url": "https://www.x-kom.pl/p/1604791-dysk-hdd-wd-purple-1tb-5400obr64mb.html",
+    "title": "WD Purple 1TB 5400obr.64MB",
+    "rating": {
+      "score": 4.85,
+      "count": 102
+    },
+    "info": {
+      "pojemnosc": "1000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "110 mb/s",
+      "cache": "64 MB",
+      "kolor": "Szaro-fioletowy",
+      "waga": "450 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "1000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "64 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "110 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "minimalna glosnosc pracy": [
+        "21 db"
+      ],
+      "dodatkowe informacje": [
+        "przystosowany do pracy 24/7",
+        "technologia zapisu cmr",
+        "technologia allframe",
+        "zaawansowane formatowanie (af)",
+        "obsluga do 64 kamer",
+        "limit obciazenia: 180 tb/rok",
+        "obsluga systemow z maksymalnie 8 kieszeniami na dyski",
+        "temperatura pracy: od 0 do 65degc"
+      ],
+      "kolor": [
+        "szaro-fioletowy"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "450 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd11purz"
+      ],
+      "kod x-kom": [
+        "1604791"
+      ]
+    }
+  },
+  {
+    "price": 679.0,
+    "url": "https://www.x-kom.pl/p/1160885-dysk-hdd-wd-purple-2tb-5400obr-64mb.html",
+    "title": "WD PURPLE 2TB 5400obr. 64MB",
+    "rating": {
+      "score": 4.85,
+      "count": 102
+    },
+    "info": {
+      "pojemnosc": "2000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "180 mb/s",
+      "cache": "64 MB",
+      "waga": "450 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "2000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "64 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "180 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "minimalna glosnosc pracy": [
+        "21 db"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zaawansowane formatowanie (af)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "450 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd23purz"
+      ],
+      "kod x-kom": [
+        "1160885"
+      ]
+    }
+  },
+  {
+    "price": 689.0,
+    "url": "https://www.x-kom.pl/p/1160833-dysk-hdd-wd-blue-2tb-7200obr-256mb.html",
+    "title": "WD BLUE 2TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.76,
+      "count": 58
+    },
+    "info": {
+      "pojemnosc": "2000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "215 mb/s",
+      "cache": "256 MB",
+      "waga": "450 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "2000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "215 mb/s"
+      ],
+      "minimalna glosnosc pracy": [
+        "27 db"
+      ],
+      "dodatkowe informacje": [
+        "technologia smr",
+        "zaawansowane formatowanie (af)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "450 g"
+      ],
+      "gwarancja": [
+        "24 miesiace (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd20ezbx"
+      ],
+      "kod x-kom": [
+        "1160833"
+      ]
+    }
+  },
+  {
+    "price": 689.0,
+    "url": "https://www.x-kom.pl/p/367205-dysk-hdd-wd-purple-1tb-5400obr-64mb-cmr.html",
+    "title": "WD PURPLE 1TB 5400obr. 64MB CMR",
+    "rating": {
+      "score": 4.71,
+      "count": 28
+    },
+    "info": {
+      "pojemnosc": "1000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "cache": "64 MB",
+      "waga": "450 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "1000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "64 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "minimalna glosnosc pracy": [
+        "22 db"
+      ],
+      "dodatkowe informacje": [
+        "dostep do danych: 24x7"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "450 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd10purz"
+      ],
+      "kod x-kom": [
+        "367205"
+      ]
+    }
+  },
+  {
+    "price": 699.0,
+    "url": "https://www.x-kom.pl/p/1189884-dysk-hdd-seagate-skyhawk-2tb-5900obr-256mb.html",
+    "title": "Seagate SKYHAWK 2TB 5900obr. 256MB",
+    "rating": {
+      "score": 4.87,
+      "count": 45
+    },
+    "info": {
+      "pojemnosc": "2000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5900 obr./min",
+      "predkosc odczytu": "180 mb/s",
+      "cache": "256 MB",
+      "kolor": "Czarno - srebrny",
+      "waga": "415 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "2000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5900 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "180 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia raid",
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nvr i dvr",
+        "seagate rescue services (uslugi odzyskiwania danych)",
+        "czujnik wstrzasow"
+      ],
+      "kolor": [
+        "czarno - srebrny"
+      ],
+      "wysokosc": [
+        "20,2 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "146,99 mm"
+      ],
+      "waga": [
+        "415 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st2000vx017"
+      ],
+      "kod x-kom": [
+        "1189884"
+      ]
+    }
+  },
+  {
+    "price": 769.0,
+    "url": "https://www.x-kom.pl/p/1502701-dysk-hdd-wd-purple-3tb-5400obr-128mb.html",
+    "title": "WD PURPLE 3TB 5400obr. 128MB",
+    "rating": {
+      "score": 4.85,
+      "count": 102
+    },
+    "info": {
+      "pojemnosc": "3000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "175 mb/s",
+      "cache": "128 MB",
+      "waga": "570 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "3000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "128 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "175 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "570 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd34purz"
+      ],
+      "kod x-kom": [
+        "1502701"
+      ]
+    }
+  },
+  {
+    "price": 779.0,
+    "url": "https://www.x-kom.pl/p/338374-dysk-hdd-seagate-barracuda-1tb-5400obr-128mb.html",
+    "title": "Seagate BARRACUDA 1TB 5400obr. 128MB",
+    "rating": {
+      "score": 4.63,
+      "count": 271
+    },
+    "info": {
+      "pojemnosc": "1000 GB",
+      "interfejs": "SATA III ",
+      "format": "2.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "cache": "128 MB",
+      "waga": "90 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "1000 gb"
+      ],
+      "format": [
+        "2.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "128 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "wysokosc": [
+        "7 mm"
+      ],
+      "szerokosc": [
+        "69,85 mm"
+      ],
+      "glebokosc": [
+        "100,3 mm"
+      ],
+      "waga": [
+        "90 g"
+      ],
+      "gwarancja": [
+        "24 miesiace (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st1000lm048"
+      ],
+      "kod x-kom": [
+        "338374"
+      ]
+    }
+  },
+  {
+    "price": 799.0,
+    "url": "https://www.x-kom.pl/p/1189908-dysk-hdd-seagate-skyhawk-4tb-5900obr-256mb.html",
+    "title": "Seagate SKYHAWK 4TB 5900obr. 256MB",
+    "rating": {
+      "score": 4.87,
+      "count": 45
+    },
+    "info": {
+      "pojemnosc": "4000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5900 obr./min",
+      "predkosc odczytu": "180 mb/s",
+      "cache": "256 MB",
+      "kolor": "Czarno - srebrny",
+      "waga": "490 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "4000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5900 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "180 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia raid",
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nvr i dvr",
+        "seagate rescue services (uslugi odzyskiwania danych)",
+        "czujnik wstrzasow"
+      ],
+      "kolor": [
+        "czarno - srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "146,99 mm"
+      ],
+      "waga": [
+        "490 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st4000vx016"
+      ],
+      "kod x-kom": [
+        "1189908"
+      ]
+    }
+  },
+  {
+    "price": 799.0,
+    "url": "https://www.x-kom.pl/p/399469-dysk-hdd-seagate-barracuda-4tb-5400obr-256mb.html",
+    "title": "Seagate BARRACUDA 4TB 5400obr. 256MB",
+    "rating": {
+      "score": 4.63,
+      "count": 271
+    },
+    "info": {
+      "pojemnosc": "4000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "190 mb/s",
+      "cache": "256 MB",
+      "waga": "490 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "4000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "190 mb/s"
+      ],
+      "wysokosc": [
+        "20 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "490 g"
+      ],
+      "gwarancja": [
+        "24 miesiace (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st4000dm004"
+      ],
+      "kod x-kom": [
+        "399469"
+      ]
+    }
+  },
+  {
+    "price": 819.0,
+    "url": "https://www.x-kom.pl/p/1224344-dysk-hdd-wd-red-plus-2tb-5400obr-64mb.html",
+    "title": "WD RED PLUS 2TB 5400obr. 64MB",
+    "rating": {
+      "score": 4.9,
+      "count": 185
+    },
+    "info": {
+      "pojemnosc": "2000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5640 obr./min",
+      "predkosc odczytu": "175 mb/s",
+      "predkosc zapisu": "175 MB/s",
+      "cache": "64 MB",
+      "kolor": "Czerwony"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "2000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "64 mb"
+      ],
+      "predkosc obrotowa": [
+        "5640 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "175 mb/s"
+      ],
+      "predkosc zapisu (maksymalna)": [
+        "175 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "3d active balance plus",
+        "technologia raid",
+        "technologia zapisu cmr"
+      ],
+      "kolor": [
+        "czerwony"
+      ],
+      "wysokosc": [
+        "26,11 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "146,99 mm"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd20efpx"
+      ],
+      "kod x-kom": [
+        "1224344"
+      ]
+    }
+  },
+  {
+    "price": 869.0,
+    "url": "https://www.x-kom.pl/p/1163044-dysk-hdd-seagate-ironwolf-2tb-5400obr-256mb.html",
+    "title": "Seagate IRONWOLF 2TB 5400obr. 256MB",
+    "rating": {
+      "score": 4.9,
+      "count": 124
+    },
+    "info": {
+      "pojemnosc": "2000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "180 mb/s",
+      "cache": "256 MB",
+      "waga": "415 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "2000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "180 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas",
+        "seagate rescue services (uslugi odzyskiwania danych)"
+      ],
+      "wysokosc": [
+        "20,2 mm"
+      ],
+      "szerokosc": [
+        "102 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "415 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "st2000vn003"
+      ],
+      "kod x-kom": [
+        "1163044"
+      ]
+    }
+  },
+  {
+    "price": 874.5,
+    "url": "https://www.x-kom.pl/p/1189868-dysk-hdd-seagate-skyhawk-1tb-5400obr-256mb.html",
+    "title": "Seagate SKYHAWK 1TB 5400obr. 256MB",
+    "rating": {
+      "score": 4.87,
+      "count": 45
+    },
+    "info": {
+      "pojemnosc": "1000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "180 mb/s",
+      "cache": "256 MB",
+      "kolor": "Czarno - srebrny",
+      "waga": "415 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "1000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "180 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia raid",
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nvr i dvr"
+      ],
+      "kolor": [
+        "czarno - srebrny"
+      ],
+      "wysokosc": [
+        "20,2 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "146,99 mm"
+      ],
+      "waga": [
+        "415 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st1000vx013"
+      ],
+      "kod x-kom": [
+        "1189868"
+      ]
+    }
+  },
+  {
+    "price": 919.0,
+    "url": "https://www.x-kom.pl/p/1605047-dysk-hdd-wd-purple-4tb-5400obr-128mb.html",
+    "title": "WD PURPLE 4TB 5400obr. 128MB",
+    "rating": {
+      "score": 4.85,
+      "count": 102
+    },
+    "info": {
+      "pojemnosc": "4000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5640 obr./min",
+      "cache": "128 MB",
+      "kolor": "Fioletowy",
+      "waga": "570 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "4000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "128 mb"
+      ],
+      "predkosc obrotowa": [
+        "5640 obr./min"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "zwiekszona odpornosc na drgania"
+      ],
+      "kolor": [
+        "fioletowy"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "102 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "570 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "wd44purz"
+      ],
+      "kod x-kom": [
+        "1605047"
+      ]
+    }
+  },
+  {
+    "price": 919.0,
+    "url": "https://www.x-kom.pl/p/1339428-dysk-hdd-toshiba-s300-4tb-5400obr-256mb-smr-bulk.html",
+    "title": "Toshiba S300 4TB 5400obr. 256MB SMR BULK",
+    "rating": {
+      "score": 4.22,
+      "count": 9
+    },
+    "info": {
+      "pojemnosc": "4000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "cache": "256 MB",
+      "kolor": "Czarno - srebrny",
+      "waga": "650 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "4000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia smr",
+        "dostep do danych: 24x7",
+        "czujnik wstrzasow",
+        "zwiekszona odpornosc na drgania"
+      ],
+      "kolor": [
+        "czarno - srebrny"
+      ],
+      "waga": [
+        "650 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "hdwt840uzsva"
+      ],
+      "kod x-kom": [
+        "1339428"
+      ]
+    }
+  },
+  {
+    "price": 959.0,
+    "url": "https://www.x-kom.pl/p/1059100-dysk-hdd-seagate-ironwolf-4tb-5400obr-256mb.html",
+    "title": "Seagate IRONWOLF 4TB 5400obr. 256MB",
+    "rating": {
+      "score": 4.9,
+      "count": 124
+    },
+    "info": {
+      "pojemnosc": "4000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "202 mb/s",
+      "cache": "256 MB",
+      "waga": "490 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "4000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "202 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas",
+        "seagate rescue services (uslugi odzyskiwania danych)",
+        "zwiekszona odpornosc na drgania"
+      ],
+      "wysokosc": [
+        "20,2 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "146,99 mm"
+      ],
+      "waga": [
+        "490 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "st4000vn006"
+      ],
+      "kod x-kom": [
+        "1059100"
+      ]
+    }
+  },
+  {
+    "price": 999.0,
+    "url": "https://www.x-kom.pl/p/1472714-dysk-hdd-wd-red-plus-4tb-5400obr-128mb.html",
+    "title": "WD RED PLUS 4TB 5400obr. 128MB",
+    "rating": {
+      "score": 4.9,
+      "count": 185
+    },
+    "info": {
+      "pojemnosc": "4000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "180 mb/s",
+      "cache": "128 MB",
+      "kolor": "Czerwony",
+      "waga": "550 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "4000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "128 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "180 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia raid",
+        "technologia zapisu cmr"
+      ],
+      "kolor": [
+        "czerwony"
+      ],
+      "wysokosc": [
+        "26,11 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "146,99 mm"
+      ],
+      "waga": [
+        "550 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "wd40efzz"
+      ],
+      "kod x-kom": [
+        "1472714"
+      ]
+    }
+  },
+  {
+    "price": 1099.0,
+    "url": "https://www.x-kom.pl/p/1189901-dysk-hdd-seagate-ironwolf-pro-4tb-7200obr-256mb.html",
+    "title": "Seagate IRONWOLF PRO 4TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.42,
+      "count": 19
+    },
+    "info": {
+      "pojemnosc": "4000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "256 mb/s",
+      "cache": "256 MB",
+      "waga": "650 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "4000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "256 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas",
+        "seagate rescue services (uslugi odzyskiwania danych)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "650 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st4000nt001"
+      ],
+      "kod x-kom": [
+        "1189901"
+      ]
+    }
+  },
+  {
+    "price": 1149.0,
+    "url": "https://www.x-kom.pl/p/1161640-dysk-hdd-synology-hat3300-4t-4tb-plus.html",
+    "title": "Synology HAT3300-4T 4TB Plus",
+    "rating": {
+      "score": 4.83,
+      "count": 41
+    },
+    "info": {
+      "pojemnosc": "4000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "202 mb/s",
+      "cache": "256 MB",
+      "kolor": "Biało - zielony",
+      "waga": "690 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "4000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "202 mb/s"
+      ],
+      "kolor": [
+        "bialo - zielony"
+      ],
+      "waga": [
+        "690 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "hat3300-4t"
+      ],
+      "kod x-kom": [
+        "1161640"
+      ]
+    }
+  },
+  {
+    "price": 1149.0,
+    "url": "https://www.x-kom.pl/p/1160883-dysk-hdd-wd-purple-3tb-5400obr-256mb.html",
+    "title": "WD PURPLE 3TB 5400obr. 256MB",
+    "rating": {
+      "score": 4.85,
+      "count": 102
+    },
+    "info": {
+      "pojemnosc": "3000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "180 mb/s",
+      "cache": "256 MB",
+      "waga": "570 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "3000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "180 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "minimalna glosnosc pracy": [
+        "23 db"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zaawansowane formatowanie (af)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "570 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd33purz"
+      ],
+      "kod x-kom": [
+        "1160883"
+      ]
+    }
+  },
+  {
+    "price": 1299.0,
+    "url": "https://www.x-kom.pl/p/1604793-dysk-hdd-wd-red-pro-4tb-7200obr256mb.html",
+    "title": "WD Red Pro 4TB 7200obr.256MB",
+    "rating": {
+      "score": 4.81,
+      "count": 53
+    },
+    "info": {
+      "pojemnosc": "4000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "217 mb/s",
+      "cache": "256 MB",
+      "kolor": "Szaro - czerwony",
+      "waga": "715 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "4000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "217 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia ncq",
+        "technologia raid",
+        "technologia zapisu cmr",
+        "dostep do danych: 24x7",
+        "zgodnosc z systemami nas",
+        "czujniki drgan obrotowych rv",
+        "limit obciazenia: 550 tb/rok",
+        "minimalna glosnosc pracy: 29 db"
+      ],
+      "kolor": [
+        "szaro - czerwony"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "715 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd4006ffbx"
+      ],
+      "kod x-kom": [
+        "1604793"
+      ]
+    }
+  },
+  {
+    "price": 1299.0,
+    "url": "https://www.x-kom.pl/p/1339429-dysk-hdd-toshiba-s300-6tb-5400-256mb-smr-bulk.html",
+    "title": "Toshiba S300 6TB 5400 256MB SMR BULK",
+    "rating": {
+      "score": 3,
+      "count": 4
+    },
+    "info": {
+      "pojemnosc": "6000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "cache": "256 MB",
+      "kolor": "Czarno - srebrny",
+      "waga": "680 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "6000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia smr",
+        "dostep do danych: 24x7",
+        "czujnik wstrzasow",
+        "zwiekszona odpornosc na drgania"
+      ],
+      "kolor": [
+        "czarno - srebrny"
+      ],
+      "waga": [
+        "680 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "hdwt860uzsva"
+      ],
+      "kod x-kom": [
+        "1339429"
+      ]
+    }
+  },
+  {
+    "price": 1299.0,
+    "url": "https://www.x-kom.pl/p/528611-dysk-hdd-seagate-barracuda-8tb-5400obr-256mb.html",
+    "title": "Seagate BARRACUDA 8TB 5400obr. 256MB",
+    "rating": {
+      "score": 4.63,
+      "count": 271
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "190 mb/s",
+      "cache": "256 MB",
+      "waga": "630 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "190 mb/s"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "630 g"
+      ],
+      "gwarancja": [
+        "24 miesiace (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st8000dm004"
+      ],
+      "kod x-kom": [
+        "528611"
+      ]
+    }
+  },
+  {
+    "price": 1329.0,
+    "url": "https://www.x-kom.pl/p/1286033-dysk-hdd-seagate-ironwolf-6tb-5400obr-256mb.html",
+    "title": "Seagate IRONWOLF 6TB 5400obr. 256MB",
+    "rating": {
+      "score": 4.9,
+      "count": 124
+    },
+    "info": {
+      "pojemnosc": "6000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "cache": "256 MB",
+      "waga": "630 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "6000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "dostep do danych: 24x7",
+        "zgodnosc z systemami nas",
+        "zwiekszona odpornosc na drgania"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "630 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "st6000vn006"
+      ],
+      "kod x-kom": [
+        "1286033"
+      ]
+    }
+  },
+  {
+    "price": 1339.0,
+    "url": "https://www.x-kom.pl/p/1189893-dysk-hdd-seagate-barracuda-4tb-5400obr-128mb.html",
+    "title": "Seagate BARRACUDA 4TB 5400obr. 128MB",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "pojemnosc": "4000 GB",
+      "interfejs": "SATA III ",
+      "format": "2.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "140 mb/s",
+      "cache": "128 MB",
+      "waga": "190 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "4000 gb"
+      ],
+      "format": [
+        "2.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "128 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "140 mb/s"
+      ],
+      "wysokosc": [
+        "15 mm"
+      ],
+      "szerokosc": [
+        "69,85 mm"
+      ],
+      "glebokosc": [
+        "100,35 mm"
+      ],
+      "waga": [
+        "190 g"
+      ],
+      "gwarancja": [
+        "24 miesiace (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st4000lm024"
+      ],
+      "kod x-kom": [
+        "1189893"
+      ]
+    }
+  },
+  {
+    "price": 1369.0,
+    "url": "https://www.x-kom.pl/p/1160894-dysk-hdd-wd-purple-6tb-5400obr-256mb.html",
+    "title": "WD PURPLE 6TB 5400obr. 256MB",
+    "rating": {
+      "score": 4.85,
+      "count": 102
+    },
+    "info": {
+      "pojemnosc": "6000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "180 mb/s",
+      "cache": "256 MB",
+      "waga": "570 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "6000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "180 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "minimalna glosnosc pracy": [
+        "23 db"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zaawansowane formatowanie (af)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "570 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd64purz"
+      ],
+      "kod x-kom": [
+        "1160894"
+      ]
+    }
+  },
+  {
+    "price": 1375.8,
+    "url": "https://www.x-kom.pl/p/1339419-dysk-hdd-toshiba-n300-4tb-7200obr-512mb-retail.html",
+    "title": "Toshiba N300 4TB 7200obr. 512MB RETAIL",
+    "rating": {
+      "score": 4.67,
+      "count": 3
+    },
+    "info": {
+      "pojemnosc": "4000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "cache": "512 MB",
+      "kolor": "Srebrny",
+      "waga": "710 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "4000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "rodzaj kosci pamieci": [
+        "cmr"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "dostep do danych: 24x7",
+        "czujnik wstrzasow"
+      ],
+      "kolor": [
+        "srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "102 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "710 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "hdwg740ezstc"
+      ],
+      "kod x-kom": [
+        "1339419"
+      ]
+    }
+  },
+  {
+    "price": 1399.0,
+    "url": "https://www.x-kom.pl/p/1604792-dysk-hdd-wd-gold-4tb-7200obr256mb.html",
+    "title": "WD Gold 4TB 7200obr.256MB",
+    "rating": {
+      "score": 4.48,
+      "count": 77
+    },
+    "info": {
+      "pojemnosc": "4000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "201 mb/s",
+      "predkosc zapisu": "201 MB/s",
+      "cache": "128 MB",
+      "kolor": "Szaro - złoty",
+      "waga": "715 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "4000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "128 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "201 mb/s"
+      ],
+      "predkosc zapisu (maksymalna)": [
+        "201 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia ncq",
+        "technologia raid",
+        "technologia s.m.a.r.t.",
+        "technologia zapisu cmr",
+        "dostep do danych: 24x7",
+        "czujniki drgan obrotowych rv",
+        "600 000 cykli start/stop",
+        "limit obciazenia: 550 tb/rok"
+      ],
+      "kolor": [
+        "szaro - zloty"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "715 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd4004fryz"
+      ],
+      "kod x-kom": [
+        "1604792"
+      ]
+    }
+  },
+  {
+    "price": 1399.0,
+    "url": "https://www.x-kom.pl/p/1604787-dysk-hdd-seagate-skyhawk-6tb-5400obr256-mb.html",
+    "title": "Seagate SkyHawk 6TB 5400obr.256 MB",
+    "rating": {
+      "score": 4.87,
+      "count": 45
+    },
+    "info": {
+      "pojemnosc": "6000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "cache": "256 MB",
+      "waga": "630 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "6000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "technologia imageperfect",
+        "dostep do danych: 24x7",
+        "maksymalny ciagly transfer danych: 180 mb/s",
+        "obsluga do 64 kamer",
+        "obsluga systemow do 16 dyskow",
+        "czujniki drgan obrotowych rv",
+        "limit obciazenia: 180 tb/rok"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "146,99 mm"
+      ],
+      "waga": [
+        "630 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st6000vx009"
+      ],
+      "kod x-kom": [
+        "1604787"
+      ]
+    }
+  },
+  {
+    "price": 1499.0,
+    "url": "https://www.x-kom.pl/p/1164894-dysk-hdd-wd-red-plus-6tb-5400obr-256mb.html",
+    "title": "WD RED PLUS 6TB 5400obr. 256MB",
+    "rating": {
+      "score": 4.9,
+      "count": 185
+    },
+    "info": {
+      "pojemnosc": "6000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "cache": "256 MB",
+      "kolor": "Czerwony"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "6000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "3d active balance plus",
+        "technologia raid",
+        "technologia zapisu cmr"
+      ],
+      "kolor": [
+        "czerwony"
+      ],
+      "wysokosc": [
+        "26,11 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "146,99 mm"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd60efpx"
+      ],
+      "kod x-kom": [
+        "1164894"
+      ]
+    }
+  },
+  {
+    "price": 1499.0,
+    "url": "https://www.x-kom.pl/p/339831-dysk-hdd-seagate-barracuda-5tb-5400obr-128mb.html",
+    "title": "Seagate BARRACUDA 5TB 5400obr. 128MB",
+    "rating": {
+      "score": 2,
+      "count": 1
+    },
+    "info": {
+      "pojemnosc": "5000 GB",
+      "interfejs": "SATA III ",
+      "format": "2.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "cache": "128 MB",
+      "waga": "190 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "5000 gb"
+      ],
+      "format": [
+        "2.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "128 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "wysokosc": [
+        "15 mm"
+      ],
+      "szerokosc": [
+        "69,85 mm"
+      ],
+      "glebokosc": [
+        "100,3 mm"
+      ],
+      "waga": [
+        "190 g"
+      ],
+      "gwarancja": [
+        "24 miesiace (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st5000lm000"
+      ],
+      "kod x-kom": [
+        "339831"
+      ]
+    }
+  },
+  {
+    "price": 1529.0,
+    "url": "https://www.x-kom.pl/p/1079372-dysk-hdd-seagate-ironwolf-pro-cmr-6tb-7200obr-256mb.html",
+    "title": "Seagate IRONWOLF PRO CMR 6TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.55,
+      "count": 95
+    },
+    "info": {
+      "pojemnosc": "6000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "250 mb/s",
+      "cache": "256 MB",
+      "waga": "716 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "6000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "250 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas",
+        "seagate rescue services (uslugi odzyskiwania danych)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "716 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "st6000nt001"
+      ],
+      "kod x-kom": [
+        "1079372"
+      ]
+    }
+  },
+  {
+    "price": 1569.0,
+    "url": "https://www.x-kom.pl/p/1188949-dysk-hdd-seagate-skyhawk-8tb-5900obr-256mb.html",
+    "title": "Seagate SKYHAWK 8TB 5900obr. 256MB",
+    "rating": {
+      "score": 4.87,
+      "count": 45
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5900 obr./min",
+      "predkosc odczytu": "180 mb/s",
+      "cache": "256 MB",
+      "kolor": "Czarno - srebrny",
+      "waga": "630 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5900 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "180 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia raid",
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nvr i dvr",
+        "seagate rescue services (uslugi odzyskiwania danych)",
+        "czujnik wstrzasow"
+      ],
+      "kolor": [
+        "czarno - srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "146,99 mm"
+      ],
+      "waga": [
+        "630 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "st8000vx010"
+      ],
+      "kod x-kom": [
+        "1188949"
+      ]
+    }
+  },
+  {
+    "price": 1699.0,
+    "url": "https://www.x-kom.pl/p/1627689-dysk-hdd-toshiba-s300-ai-surveillance-8tb.html",
+    "title": "Toshiba S300 AI Surveillance 8TB",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "281 mb/s",
+      "cache": "512 MB",
+      "kolor": "Czarno - srebrny",
+      "waga": "755 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "281 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia ncq",
+        "technologia zapisu cmr",
+        "dostep do danych: 24x7",
+        "czujnik wstrzasow",
+        "obsluga do 64 kamer"
+      ],
+      "kolor": [
+        "czarno - srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "755 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "mg10ada800e-v"
+      ],
+      "kod x-kom": [
+        "1627689"
+      ]
+    }
+  },
+  {
+    "price": 1599.0,
+    "url": "https://www.x-kom.pl/p/1161641-dysk-hdd-synology-hat3300-6t-6tb-plus.html",
+    "title": "Synology HAT3300-6T 6TB Plus",
+    "rating": {
+      "score": 4.83,
+      "count": 41
+    },
+    "info": {
+      "pojemnosc": "6000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5400 obr./min",
+      "predkosc odczytu": "202 mb/s",
+      "cache": "256 MB",
+      "kolor": "Biało - zielony",
+      "waga": "690 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "6000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5400 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "202 mb/s"
+      ],
+      "kolor": [
+        "bialo - zielony"
+      ],
+      "waga": [
+        "690 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "hat3300-6t"
+      ],
+      "kod x-kom": [
+        "1161641"
+      ]
+    }
+  },
+  {
+    "price": 1659.0,
+    "url": "https://www.x-kom.pl/p/1339423-dysk-hdd-toshiba-n300-6tb-7200obr-512mb-bulk.html",
+    "title": "Toshiba N300 6TB 7200obr. 512MB BULK",
+    "rating": {
+      "score": 4.92,
+      "count": 13
+    },
+    "info": {
+      "pojemnosc": "6000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "cache": "512 MB",
+      "kolor": "Srebrny",
+      "waga": "730 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "6000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "rodzaj kosci pamieci": [
+        "cmr"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "dostep do danych: 24x7",
+        "czujnik wstrzasow"
+      ],
+      "kolor": [
+        "srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "102 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "730 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "mn10ada600s"
+      ],
+      "kod x-kom": [
+        "1339423"
+      ]
+    }
+  },
+  {
+    "price": 1699.0,
+    "url": "https://www.x-kom.pl/p/1632970-dysk-hdd-wd-red-pro-nas-6tb-7200obr-256mb.html",
+    "title": "WD Red Pro NAS 6TB 7200obr. 256MB",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "pojemnosc": "6000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "238 mb/s",
+      "cache": "256 MB",
+      "kolor": "Czerwony",
+      "waga": "715 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "6000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "238 mb/s"
+      ],
+      "rodzaj kosci pamieci": [
+        "cmr"
+      ],
+      "niezawodnosc mtbf": [
+        "2 000 000 godz."
+      ],
+      "minimalna glosnosc pracy": [
+        "29 db"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "technologia nasware",
+        "limit obciazenia: 550 tb/rok",
+        "zgodnosc z systemami nas do 8 dyskow"
+      ],
+      "kolor": [
+        "czerwony"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "715 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "wd6006ffbx"
+      ],
+      "kod x-kom": [
+        "1632970"
+      ]
+    }
+  },
+  {
+    "price": 1701.8,
+    "url": "https://www.x-kom.pl/p/1339420-dysk-hdd-toshiba-n300-6tb-7200obr-512mb-retail.html",
+    "title": "Toshiba N300 6TB 7200obr. 512MB RETAIL",
+    "rating": {
+      "score": 4.67,
+      "count": 3
+    },
+    "info": {
+      "pojemnosc": "6000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "cache": "512 MB",
+      "kolor": "Srebrny",
+      "waga": "730 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "6000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "rodzaj kosci pamieci": [
+        "cmr"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "dostep do danych: 24x7",
+        "czujnik wstrzasow"
+      ],
+      "kolor": [
+        "srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "102 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "730 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "hdwg760ezsta"
+      ],
+      "kod x-kom": [
+        "1339420"
+      ]
+    }
+  },
+  {
+    "price": 1739.0,
+    "url": "https://www.x-kom.pl/p/524761-dysk-hdd-seagate-ironwolf-8tb-7200obr-256mb.html",
+    "title": "Seagate IRONWOLF 8TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.78,
+      "count": 145
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "210 mb/s",
+      "cache": "256 MB",
+      "waga": "720 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "210 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas",
+        "seagate rescue services (uslugi odzyskiwania danych)",
+        "zwiekszona odpornosc na drgania"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "720 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st8000vn004"
+      ],
+      "kod x-kom": [
+        "524761"
+      ]
+    }
+  },
+  {
+    "price": 1799.0,
+    "url": "https://www.x-kom.pl/p/1315850-dysk-hdd-wd-purple-8tb-5640obr-256mb.html",
+    "title": "WD PURPLE 8TB 5640obr. 256MB",
+    "rating": {
+      "score": 4.85,
+      "count": 102
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5640 obr./min",
+      "predkosc odczytu": "215 mb/s",
+      "predkosc zapisu": "215 MB/s",
+      "cache": "256 MB",
+      "kolor": "Fioletowy",
+      "waga": "720 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5640 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "215 mb/s"
+      ],
+      "predkosc zapisu (maksymalna)": [
+        "215 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "zwiekszona odpornosc na drgania"
+      ],
+      "kolor": [
+        "fioletowy"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "102 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "720 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd85purz"
+      ],
+      "kod x-kom": [
+        "1315850"
+      ]
+    }
+  },
+  {
+    "price": 1849.0,
+    "url": "https://www.x-kom.pl/p/1042652-dysk-hdd-seagate-skyhawk-ai-8tb-7200obr-256mb.html",
+    "title": "Seagate SKYHAWK AI 8TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.5,
+      "count": 8
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "cache": "256 MB",
+      "waga": "716 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "716 g"
+      ],
+      "gwarancja": [
+        "24 miesiace (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "st8000ve001"
+      ],
+      "kod x-kom": [
+        "1042652"
+      ]
+    }
+  },
+  {
+    "price": 1899.0,
+    "url": "https://www.x-kom.pl/p/337219-dysk-hdd-seagate-ironwolf-nas-8tb-7200obr-256mb.html",
+    "title": "Seagate IRONWOLF NAS 8TB 7200obr. 256MB",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "210 mb/s",
+      "cache": "256 MB",
+      "waga": "780 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "210 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "zgodnosc z systemami nas"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "780 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st8000vn002"
+      ],
+      "kod x-kom": [
+        "337219"
+      ]
+    }
+  },
+  {
+    "price": 1949.0,
+    "url": "https://www.x-kom.pl/p/1311810-dysk-hdd-wd-purple-pro-8tb-7200obr-256mb.html",
+    "title": "WD PURPLE PRO 8TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.88,
+      "count": 16
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "cache": "256 MB",
+      "kolor": "Fioletowy",
+      "waga": "715 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "niezawodnosc mtbf": [
+        "2 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zaawansowane formatowanie (af)",
+        "zwiekszona odpornosc na drgania"
+      ],
+      "kolor": [
+        "fioletowy"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "102 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "715 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "wd8002purp"
+      ],
+      "kod x-kom": [
+        "1311810"
+      ]
+    }
+  },
+  {
+    "price": 1979.0,
+    "url": "https://www.x-kom.pl/p/1608799-dysk-hdd-wd-red-pro-nas-8tb-7200obr-256mb.html",
+    "title": "WD RED PRO NAS 8TB 7200obr. 256MB",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "235 mb/s",
+      "cache": "256 MB",
+      "kolor": "Czerwony",
+      "waga": "715 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "235 mb/s"
+      ],
+      "rodzaj kosci pamieci": [
+        "cmr"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "technologia nasware",
+        "limit obciazenia: 550 tb/rok",
+        "zgodnosc z systemami nas do 8 dyskow"
+      ],
+      "kolor": [
+        "czerwony"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "715 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "wd8006ffbx"
+      ],
+      "kod x-kom": [
+        "1608799"
+      ]
+    }
+  },
+  {
+    "price": 2099.0,
+    "url": "https://www.x-kom.pl/p/1502696-dysk-hdd-wd-gold-8tb-7200obr-256mb.html",
+    "title": "WD GOLD 8TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.48,
+      "count": 77
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "267 mb/s",
+      "cache": "256 MB",
+      "waga": "715 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "267 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zwiekszona odpornosc na drgania"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "715 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd8005fryz"
+      ],
+      "kod x-kom": [
+        "1502696"
+      ]
+    }
+  },
+  {
+    "price": 1999.0,
+    "url": "https://www.x-kom.pl/p/1339407-dysk-hdd-toshiba-mg-series-8tb-7200obr-512mb.html",
+    "title": "Toshiba MG Series 8TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.8,
+      "count": 10
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "cache": "512 MB",
+      "kolor": "Czarno - srebrny",
+      "waga": "730 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "niezawodnosc mtbf": [
+        "2 000 000 godz."
+      ],
+      "kolor": [
+        "czarno - srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "waga": [
+        "730 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "mg10ada800e"
+      ],
+      "kod x-kom": [
+        "1339407"
+      ]
+    }
+  },
+  {
+    "price": 1999.0,
+    "url": "https://www.x-kom.pl/p/1279833-dysk-hdd-wd-red-plus-8tb-5640obr-256mb.html",
+    "title": "WD RED PLUS 8TB 5640obr. 256MB",
+    "rating": {
+      "score": 4.9,
+      "count": 185
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "5640 obr./min",
+      "predkosc odczytu": "215 mb/s",
+      "cache": "256 MB",
+      "kolor": "Czerwony",
+      "waga": "715 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "5640 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "215 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "3d active balance plus",
+        "technologia raid",
+        "technologia zapisu cmr"
+      ],
+      "kolor": [
+        "czerwony"
+      ],
+      "wysokosc": [
+        "26,11 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "146,99 mm"
+      ],
+      "waga": [
+        "715 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd80efpx"
+      ],
+      "kod x-kom": [
+        "1279833"
+      ]
+    }
+  },
+  {
+    "price": 2149.0,
+    "url": "https://www.x-kom.pl/p/1604794-dysk-hdd-wd-red-plus-10tb-7200obr512mb.html",
+    "title": "WD Red Plus 10TB 7200obr.512MB",
+    "rating": {
+      "score": 4.9,
+      "count": 185
+    },
+    "info": {
+      "pojemnosc": "10000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "260 mb/s",
+      "predkosc zapisu": "260 MB/s",
+      "cache": "512 MB",
+      "waga": "750 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "10000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "260 mb/s"
+      ],
+      "predkosc zapisu (maksymalna)": [
+        "260 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia ncq",
+        "technologia zapisu cmr",
+        "technologia nasware",
+        "dostep do danych: 24x7",
+        "zgodnosc z systemami nas",
+        "limit obciazenia: 180 tb/rok",
+        "600 000 cykli start/stop",
+        "zgodnosc z systemami nas do 8 dyskow"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "750 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd100efgx"
+      ],
+      "kod x-kom": [
+        "1604794"
+      ]
+    }
+  },
+  {
+    "price": 2178.7,
+    "url": "https://www.x-kom.pl/p/1339418-dysk-hdd-toshiba-n300-10tb-7200obr-512mb-retail.html",
+    "title": "Toshiba N300 10TB 7200obr. 512MB RETAIL",
+    "rating": {
+      "score": 4.67,
+      "count": 3
+    },
+    "info": {
+      "pojemnosc": "10000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "cache": "512 MB",
+      "kolor": "Srebrny",
+      "waga": "755 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "10000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "rodzaj kosci pamieci": [
+        "cmr"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "dostep do danych: 24x7",
+        "czujnik wstrzasow"
+      ],
+      "kolor": [
+        "srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "102 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "755 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "hdwg71aezsta"
+      ],
+      "kod x-kom": [
+        "1339418"
+      ]
+    }
+  },
+  {
+    "price": 2189.2,
+    "url": "https://www.x-kom.pl/p/1418287-dysk-hdd-synology-hat5320-4t-4tb-enterprise.html",
+    "title": "Synology HAT5320-4T 4TB Enterprise",
+    "rating": {
+      "score": 1,
+      "count": 1
+    },
+    "info": {
+      "pojemnosc": "4000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "cache": "512 MB",
+      "kolor": "Srebrny",
+      "waga": "690 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "4000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "niezawodnosc mtbf": [
+        "2 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr"
+      ],
+      "kolor": [
+        "srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "690 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "hat5320-4t"
+      ],
+      "kod x-kom": [
+        "1418287"
+      ]
+    }
+  },
+  {
+    "price": 2199.0,
+    "url": "https://www.x-kom.pl/p/1339405-dysk-hdd-toshiba-mg-series-10tb-7200obr-512mb.html",
+    "title": "Toshiba MG Series 10TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.8,
+      "count": 10
+    },
+    "info": {
+      "pojemnosc": "10000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "cache": "512 MB",
+      "kolor": "Czarno - srebrny",
+      "waga": "755 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "10000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "rodzaj kosci pamieci": [
+        "cmr"
+      ],
+      "niezawodnosc mtbf": [
+        "2 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "dostep do danych: 24x7"
+      ],
+      "kolor": [
+        "czarno - srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "waga": [
+        "755 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "mg10ada10te"
+      ],
+      "kod x-kom": [
+        "1339405"
+      ]
+    }
+  },
+  {
+    "price": 2259.0,
+    "url": "https://www.x-kom.pl/p/1502697-dysk-hdd-wd-purple-pro-10tb-7200obr-512mb.html",
+    "title": "WD PURPLE PRO 10TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.88,
+      "count": 16
+    },
+    "info": {
+      "pojemnosc": "10000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "272 mb/s",
+      "cache": "512 MB",
+      "waga": "750 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "10000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "272 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "750 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd102purp"
+      ],
+      "kod x-kom": [
+        "1502697"
+      ]
+    }
+  },
+  {
+    "price": 2299.0,
+    "url": "https://www.x-kom.pl/p/1079373-dysk-hdd-seagate-ironwolf-pro-cmr-8tb-7200obr-256mb.html",
+    "title": "Seagate IRONWOLF PRO CMR 8TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.55,
+      "count": 95
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "255 mb/s",
+      "cache": "256 MB",
+      "waga": "720 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "255 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas",
+        "seagate rescue services (uslugi odzyskiwania danych)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "720 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "st8000nt001"
+      ],
+      "kod x-kom": [
+        "1079373"
+      ]
+    }
+  },
+  {
+    "price": 2319.0,
+    "url": "https://www.x-kom.pl/p/1339422-dysk-hdd-toshiba-n300-10tb-7200obr-512mb-bulk.html",
+    "title": "Toshiba N300 10TB 7200obr. 512MB BULK",
+    "rating": {
+      "score": 4.92,
+      "count": 13
+    },
+    "info": {
+      "pojemnosc": "10000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "cache": "512 MB",
+      "kolor": "Srebrny",
+      "waga": "755 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "10000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "rodzaj kosci pamieci": [
+        "cmr"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "dostep do danych: 24x7",
+        "czujnik wstrzasow"
+      ],
+      "kolor": [
+        "srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "102 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "755 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "mn10ada10ts"
+      ],
+      "kod x-kom": [
+        "1339422"
+      ]
+    }
+  },
+  {
+    "price": 2399.0,
+    "url": "https://www.x-kom.pl/p/685500-dysk-hdd-seagate-skyhawk-ai-10tb-7200obr-256mb.html",
+    "title": "Seagate SKYHAWK AI 10TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.5,
+      "count": 8
+    },
+    "info": {
+      "pojemnosc": "10000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "cache": "256 MB",
+      "kolor": "Srebrny",
+      "waga": "720 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "10000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "niezawodnosc mtbf": [
+        "2 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia ncq",
+        "technologia s.m.a.r.t.",
+        "seagate rescue services (uslugi odzyskiwania danych)"
+      ],
+      "kolor": [
+        "srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "102 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "720 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st10000ve001"
+      ],
+      "kod x-kom": [
+        "685500"
+      ]
+    }
+  },
+  {
+    "price": 2499.0,
+    "url": "https://www.x-kom.pl/p/1627691-dysk-hdd-toshiba-s300-ai-surveillance-10tb.html",
+    "title": "Toshiba S300 AI Surveillance 10TB",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "pojemnosc": "10000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "281 mb/s",
+      "cache": "512 MB",
+      "kolor": "Czarno - srebrny",
+      "waga": "755 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "10000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "281 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia ncq",
+        "technologia zapisu cmr",
+        "dostep do danych: 24x7",
+        "czujnik wstrzasow",
+        "obsluga do 64 kamer"
+      ],
+      "kolor": [
+        "czarno - srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "755 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "mg10ada10te-v"
+      ],
+      "kod x-kom": [
+        "1627691"
+      ]
+    }
+  },
+  {
+    "price": 2499.0,
+    "url": "https://www.x-kom.pl/p/1275731-dysk-hdd-wd-red-pro-8tb-7200obr-256mb.html",
+    "title": "WD RED PRO 8TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.81,
+      "count": 53
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "235 mb/s",
+      "cache": "256 MB",
+      "waga": "720 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "235 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "720 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "wd8005ffbx"
+      ],
+      "kod x-kom": [
+        "1275731"
+      ]
+    }
+  },
+  {
+    "price": 2499.0,
+    "url": "https://www.x-kom.pl/p/488299-dysk-hdd-seagate-ironwolf-cmr-12tb-7200obr-256mb.html",
+    "title": "Seagate IRONWOLF CMR 12TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.78,
+      "count": 145
+    },
+    "info": {
+      "pojemnosc": "12000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "210 mb/s",
+      "cache": "256 MB",
+      "waga": "690 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "12000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "210 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas",
+        "seagate rescue services (uslugi odzyskiwania danych)",
+        "zwiekszona odpornosc na drgania"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "690 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st12000vn0008"
+      ],
+      "kod x-kom": [
+        "488299"
+      ]
+    }
+  },
+  {
+    "price": 2599.0,
+    "url": "https://www.x-kom.pl/p/1502691-dysk-hdd-wd-gold-10tb-7200obr-256mb.html",
+    "title": "WD GOLD 10TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.48,
+      "count": 77
+    },
+    "info": {
+      "pojemnosc": "10000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "262 mb/s",
+      "cache": "256 MB",
+      "waga": "750 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "10000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "262 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zwiekszona odpornosc na drgania"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "750 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "wd103kryz"
+      ],
+      "kod x-kom": [
+        "1502691"
+      ]
+    }
+  },
+  {
+    "price": 2599.0,
+    "url": "https://www.x-kom.pl/p/1339410-dysk-hdd-toshiba-n300-12tb-7200obr-512mb.html",
+    "title": "Toshiba N300 12TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.67,
+      "count": 3
+    },
+    "info": {
+      "pojemnosc": "12000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "cache": "512 MB",
+      "kolor": "Srebrny",
+      "waga": "690 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "12000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "rodzaj kosci pamieci": [
+        "cmr"
+      ],
+      "niezawodnosc mtbf": [
+        "1 200 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "dostep do danych: 24x7",
+        "czujnik wstrzasow"
+      ],
+      "kolor": [
+        "srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "102 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "690 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "hdwg51cezsta"
+      ],
+      "kod x-kom": [
+        "1339410"
+      ]
+    }
+  },
+  {
+    "price": 2699.0,
+    "url": "https://www.x-kom.pl/p/1339411-dysk-hdd-toshiba-n300-12tb-7200obr-512mb-bulk.html",
+    "title": "Toshiba N300 12TB 7200obr. 512MB BULK",
+    "rating": {
+      "score": 4.92,
+      "count": 13
+    },
+    "info": {
+      "pojemnosc": "12000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "cache": "512 MB",
+      "kolor": "Srebrny",
+      "waga": "690 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "12000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "rodzaj kosci pamieci": [
+        "cmr"
+      ],
+      "niezawodnosc mtbf": [
+        "1 200 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "dostep do danych: 24x7",
+        "czujnik wstrzasow"
+      ],
+      "kolor": [
+        "srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "102 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "690 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "hdwg51cuzsva"
+      ],
+      "kod x-kom": [
+        "1339411"
+      ]
+    }
+  },
+  {
+    "price": 2899.0,
+    "url": "https://www.x-kom.pl/p/1604795-dysk-hdd-wd-red-plus-12tb-7200obr512mb.html",
+    "title": "WD RED PLUS 12TB 7200obr.512MB",
+    "rating": {
+      "score": 4.9,
+      "count": 185
+    },
+    "info": {
+      "pojemnosc": "12000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "260 mb/s",
+      "predkosc zapisu": "260 MB/s",
+      "cache": "512 MB",
+      "waga": "750 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "12000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "260 mb/s"
+      ],
+      "predkosc zapisu (maksymalna)": [
+        "260 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia ncq",
+        "technologia zapisu cmr",
+        "technologia nasware",
+        "dostep do danych: 24x7",
+        "zgodnosc z systemami nas",
+        "limit obciazenia: 180 tb/rok",
+        "600 000 cykli start/stop",
+        "zgodnosc z systemami nas do 8 dyskow"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "750 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd120efgx"
+      ],
+      "kod x-kom": [
+        "1604795"
+      ]
+    }
+  },
+  {
+    "price": 2899.0,
+    "url": "https://www.x-kom.pl/p/1502698-dysk-hdd-wd-purple-pro-12tb-7200obr-512mb.html",
+    "title": "WD PURPLE PRO 12TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.88,
+      "count": 16
+    },
+    "info": {
+      "pojemnosc": "12000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "272 mb/s",
+      "cache": "512 MB",
+      "waga": "750 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "12000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "272 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "750 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd122purp"
+      ],
+      "kod x-kom": [
+        "1502698"
+      ]
+    }
+  },
+  {
+    "price": 2999.0,
+    "url": "https://www.x-kom.pl/p/1079376-dysk-hdd-seagate-ironwolf-pro-cmr-12tb-7200obr-256mb.html",
+    "title": "Seagate IRONWOLF PRO CMR 12TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.55,
+      "count": 95
+    },
+    "info": {
+      "pojemnosc": "12000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "270 mb/s",
+      "cache": "256 MB",
+      "waga": "670 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "12000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "270 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas",
+        "seagate rescue services (uslugi odzyskiwania danych)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "670 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "st12000nt001"
+      ],
+      "kod x-kom": [
+        "1079376"
+      ]
+    }
+  },
+  {
+    "price": 3150.2,
+    "url": "https://www.x-kom.pl/p/1418292-dysk-hdd-synology-hat5320-8t-8tb-enterprise.html",
+    "title": "Synology HAT5320-8T 8TB Enterprise",
+    "rating": {
+      "score": 1,
+      "count": 1
+    },
+    "info": {
+      "pojemnosc": "8000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "281 mb/s",
+      "cache": "512 MB",
+      "kolor": "Srebrny",
+      "waga": "730 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "8000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "281 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 000 000 godz."
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr"
+      ],
+      "kolor": [
+        "srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "730 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "hat5320-8t"
+      ],
+      "kod x-kom": [
+        "1418292"
+      ]
+    }
+  },
+  {
+    "price": 3299.0,
+    "url": "https://www.x-kom.pl/p/1502692-dysk-hdd-wd-gold-12tb-7200obr-512mb.html",
+    "title": "WD GOLD 12TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.48,
+      "count": 77
+    },
+    "info": {
+      "pojemnosc": "12000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "267 mb/s",
+      "cache": "512 MB",
+      "waga": "750 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "12000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "267 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zwiekszona odpornosc na drgania"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "750 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd122kryz"
+      ],
+      "kod x-kom": [
+        "1502692"
+      ]
+    }
+  },
+  {
+    "price": 3299.0,
+    "url": "https://www.x-kom.pl/p/1229326-dysk-hdd-synology-hat3310-16t-16tb-plus.html",
+    "title": "Synology HAT3310-16T 16TB Plus",
+    "rating": {
+      "score": 4.67,
+      "count": 15
+    },
+    "info": {
+      "pojemnosc": "16000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "281 mb/s",
+      "kolor": "Biało - zielony"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "16000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "281 mb/s"
+      ],
+      "kolor": [
+        "bialo - zielony"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "hat3310-16t"
+      ],
+      "kod x-kom": [
+        "1229326"
+      ]
+    }
+  },
+  {
+    "price": 3399.0,
+    "url": "https://www.x-kom.pl/p/1627690-dysk-hdd-toshiba-n300-nas-hard-drive-16tb-1024mb.html",
+    "title": "Toshiba N300 NAS Hard Drive 16TB 1024MB",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "pojemnosc": "16000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "294 mb/s",
+      "cache": "1024.000 MB",
+      "kolor": "Czarno - srebrny",
+      "waga": "720 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "16000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "1024.000 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "294 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 200 000 godz"
+      ],
+      "minimalna glosnosc pracy": [
+        "34 db"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "czujnik wstrzasow"
+      ],
+      "kolor": [
+        "czarno - srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "720 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "mn11aca16ts"
+      ],
+      "kod x-kom": [
+        "1627690"
+      ]
+    }
+  },
+  {
+    "price": 3399.0,
+    "url": "https://www.x-kom.pl/p/1502693-dysk-hdd-wd-gold-14tb-7200obr-512mb.html",
+    "title": "WD GOLD 14TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.48,
+      "count": 77
+    },
+    "info": {
+      "pojemnosc": "14000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "262 mb/s",
+      "cache": "512 MB",
+      "waga": "690 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "14000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "262 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zwiekszona odpornosc na drgania"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "690 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd142kryz"
+      ],
+      "kod x-kom": [
+        "1502693"
+      ]
+    }
+  },
+  {
+    "price": 3586.7,
+    "url": "https://www.x-kom.pl/p/1306354-dysk-hdd-seagate-skyhawk-ai-16tb-7200obr-512mb.html",
+    "title": "Seagate SKYHAWK AI 16TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.5,
+      "count": 8
+    },
+    "info": {
+      "pojemnosc": "16000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "cache": "512 MB",
+      "kolor": "Szary",
+      "waga": "685 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "16000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "kolor": [
+        "szary"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "685 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st16000ve004"
+      ],
+      "kod x-kom": [
+        "1306354"
+      ]
+    }
+  },
+  {
+    "price": 3599.0,
+    "url": "https://www.x-kom.pl/p/1079380-dysk-hdd-seagate-ironwolf-pro-cmr-16tb-7200obr-256mb.html",
+    "title": "Seagate IRONWOLF PRO CMR 16TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.55,
+      "count": 95
+    },
+    "info": {
+      "pojemnosc": "16000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "270 mb/s",
+      "cache": "256 MB",
+      "waga": "670 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "16000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "270 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas",
+        "seagate rescue services (uslugi odzyskiwania danych)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "670 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "st16000nt001"
+      ],
+      "kod x-kom": [
+        "1079380"
+      ]
+    }
+  },
+  {
+    "price": 3799.0,
+    "url": "https://www.x-kom.pl/p/1604786-dysk-hdd-seagate-barracuda-24tb-7200obr512mb.html",
+    "title": "Seagate BarraCuda 24TB 7200obr.512MB",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "pojemnosc": "24000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "190 mb/s",
+      "cache": "512 MB",
+      "waga": "695 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "24000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "190 mb/s"
+      ],
+      "dodatkowe informacje": [
+        "technologia ncq",
+        "technologia s.m.a.r.t.",
+        "technologia zapisu cmr",
+        "zaawansowane formatowanie (af)",
+        "600 000 cykli start/stop",
+        "limit obciazenia: 120 tb/rok"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "695 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "st24000dm001"
+      ],
+      "kod x-kom": [
+        "1604786"
+      ]
+    }
+  },
+  {
+    "price": 3899.0,
+    "url": "https://www.x-kom.pl/p/1528279-dysk-hdd-synology-hat3320-20t-20tb-plus.html",
+    "title": "Synology HAT3320-20T 20TB Plus",
+    "rating": {
+      "score": 5,
+      "count": 3
+    },
+    "info": {
+      "pojemnosc": "20000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "295 mb/s",
+      "cache": "1024.000 MB",
+      "kolor": "Srebrny",
+      "waga": "730 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "20000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "1024.000 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "295 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 200 000 godz."
+      ],
+      "minimalna glosnosc pracy": [
+        "20 db"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr"
+      ],
+      "kolor": [
+        "srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "730 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "hat3320-20t"
+      ],
+      "kod x-kom": [
+        "1528279"
+      ]
+    }
+  },
+  {
+    "price": 3899.0,
+    "url": "https://www.x-kom.pl/p/638172-dysk-hdd-wd-red-pro-16tb-7200obr-512mb-cmr.html",
+    "title": "WD RED PRO 16TB 7200obr. 512MB CMR",
+    "rating": {
+      "score": 4.55,
+      "count": 109
+    },
+    "info": {
+      "pojemnosc": "16000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "259 mb/s",
+      "cache": "512 MB",
+      "waga": "690 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "16000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "259 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "minimalna glosnosc pracy": [
+        "20 db"
+      ],
+      "dodatkowe informacje": [
+        "3d active balance plus",
+        "technologia zapisu cmr",
+        "dostep do danych: 24x7",
+        "zgodnosc z systemami nas",
+        "zaawansowane formatowanie (af)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "690 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd161kfgx"
+      ],
+      "kod x-kom": [
+        "638172"
+      ]
+    }
+  },
+  {
+    "price": 3999.0,
+    "url": "https://www.x-kom.pl/p/582671-dysk-hdd-wd-gold-16tb-7200obr-512mb.html",
+    "title": "WD GOLD 16TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.48,
+      "count": 77
+    },
+    "info": {
+      "pojemnosc": "16000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "262 mb/s",
+      "cache": "512 MB",
+      "waga": "690 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "16000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "262 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "minimalna glosnosc pracy": [
+        "20 db"
+      ],
+      "dodatkowe informacje": [
+        "zgodnosc z systemami nas"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "690 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd161kryz"
+      ],
+      "kod x-kom": [
+        "582671"
+      ]
+    }
+  },
+  {
+    "price": 4399.0,
+    "url": "https://www.x-kom.pl/p/1544813-dysk-hdd-seagate-skyhawk-ai-20tb-7200obr-512mb.html",
+    "title": "Seagate SKYHAWK AI 20TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.5,
+      "count": 8
+    },
+    "info": {
+      "pojemnosc": "20000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "285 mb/s",
+      "predkosc zapisu": "272 MB/s",
+      "cache": "512 MB",
+      "waga": "685 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "20000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "285 mb/s"
+      ],
+      "predkosc zapisu (maksymalna)": [
+        "272 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "konstrukcja helowa",
+        "technologia zapisu cmr",
+        "dostep do danych: 24x7",
+        "obsluga do 64 kamer",
+        "czujniki drgan obrotowych rv",
+        "obsluga do 32 kanalow ai",
+        "srednia szybkosc transferu: 240 mb/s",
+        "maksymalna utrzymywana szybkosc transferu: 229 mb/s",
+        "600 000 cykli start/stop",
+        "limit obciazenia: 550 tb/rok"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "685 g"
+      ],
+      "gwarancja": [
+        "24 miesiace (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "st20000ve003"
+      ],
+      "kod x-kom": [
+        "1544813"
+      ]
+    }
+  },
+  {
+    "price": 4399.0,
+    "url": "https://www.x-kom.pl/p/1079384-dysk-hdd-seagate-ironwolf-pro-cmr-20tb-7200obr-256mb.html",
+    "title": "Seagate IRONWOLF PRO CMR 20TB 7200obr. 256MB",
+    "rating": {
+      "score": 4.55,
+      "count": 95
+    },
+    "info": {
+      "pojemnosc": "20000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "285 mb/s",
+      "cache": "256 MB",
+      "waga": "670 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "20000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "256 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "285 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas",
+        "seagate rescue services (uslugi odzyskiwania danych)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "670 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "st20000nt001"
+      ],
+      "kod x-kom": [
+        "1079384"
+      ]
+    }
+  },
+  {
+    "price": 4699.0,
+    "url": "https://www.x-kom.pl/p/1604790-dysk-hdd-seagate-skyhawk-ai-24tb-7200obr512mb.html",
+    "title": "Seagate SkyHawk AI 24TB 7200obr.512MB",
+    "rating": {
+      "score": 4.5,
+      "count": 8
+    },
+    "info": {
+      "pojemnosc": "24000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "285 mb/s",
+      "predkosc zapisu": "272 MB/s",
+      "cache": "512 MB",
+      "waga": "685 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "24000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "285 mb/s"
+      ],
+      "predkosc zapisu (maksymalna)": [
+        "272 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "konstrukcja helowa",
+        "technologia zapisu cmr",
+        "dostep do danych: 24x7",
+        "obsluga do 64 kamer",
+        "czujniki drgan obrotowych rv",
+        "obsluga do 32 kanalow ai",
+        "srednia szybkosc transferu: 240 mb/s",
+        "maksymalna utrzymywana szybkosc transferu: 229 mb/s",
+        "600 000 cykli start/stop",
+        "limit obciazenia: 550 tb/rok"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "685 g"
+      ],
+      "gwarancja": [
+        "36 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st24000ve002"
+      ],
+      "kod x-kom": [
+        "1604790"
+      ]
+    }
+  },
+  {
+    "price": 4699.0,
+    "url": "https://www.x-kom.pl/p/582668-dysk-hdd-wd-gold-18tb-7200obr-512mb.html",
+    "title": "WD GOLD 18TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.48,
+      "count": 77
+    },
+    "info": {
+      "pojemnosc": "18000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "269 mb/s",
+      "cache": "512 MB",
+      "waga": "690 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "18000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "269 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "minimalna glosnosc pracy": [
+        "20 db"
+      ],
+      "dodatkowe informacje": [
+        "zgodnosc z systemami nas"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "690 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd181kryz"
+      ],
+      "kod x-kom": [
+        "582668"
+      ]
+    }
+  },
+  {
+    "price": 4999.0,
+    "url": "https://www.x-kom.pl/p/638174-dysk-hdd-wd-red-pro-18tb-7200obr-512mb-cmr.html",
+    "title": "WD RED PRO 18TB 7200obr. 512MB CMR",
+    "rating": {
+      "score": 4.55,
+      "count": 109
+    },
+    "info": {
+      "pojemnosc": "18000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "272 mb/s",
+      "cache": "512 MB",
+      "waga": "690 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "18000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "272 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "minimalna glosnosc pracy": [
+        "20 db"
+      ],
+      "dodatkowe informacje": [
+        "3d active balance plus",
+        "technologia zapisu cmr",
+        "dostep do danych: 24x7",
+        "zgodnosc z systemami nas",
+        "zaawansowane formatowanie (af)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "690 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd181kfgx"
+      ],
+      "kod x-kom": [
+        "638174"
+      ]
+    }
+  },
+  {
+    "price": 5134.0,
+    "url": "https://www.x-kom.pl/p/659174-dysk-hdd-wd-purple-pro-18tb-7200obr-512mb.html",
+    "title": "WD PURPLE PRO 18TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.88,
+      "count": 16
+    },
+    "info": {
+      "pojemnosc": "18000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "cache": "512 MB",
+      "waga": "690 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "18000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "dodatkowe informacje": [
+        "technologia raid",
+        "dostep do danych: 24x7"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "102 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "690 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "wd181purp"
+      ],
+      "kod x-kom": [
+        "659174"
+      ]
+    }
+  },
+  {
+    "price": 5299.0,
+    "url": "https://www.x-kom.pl/p/1220941-dysk-hdd-seagate-ironwolf-pro-24tb-7200obr-512mb.html",
+    "title": "Seagate IRONWOLF PRO 24TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.42,
+      "count": 19
+    },
+    "info": {
+      "pojemnosc": "24000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "285 mb/s",
+      "cache": "512 MB",
+      "waga": "690 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "24000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "285 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas",
+        "seagate rescue services (uslugi odzyskiwania danych)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "690 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st24000nt002"
+      ],
+      "kod x-kom": [
+        "1220941"
+      ]
+    }
+  },
+  {
+    "price": 5325.7,
+    "url": "https://www.x-kom.pl/p/1319049-dysk-hdd-synology-hat5310-20t-20tb-enterprise.html",
+    "title": "Synology HAT5310-20T 20TB Enterprise",
+    "rating": {
+      "score": 4,
+      "count": 1
+    },
+    "info": {
+      "pojemnosc": "20000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "281 mb/s",
+      "cache": "512 MB",
+      "kolor": "Srebrny",
+      "waga": "720 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "20000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "281 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "zgodnosc z systemami nas",
+        "zabezpieczenie przed utrata zasilania"
+      ],
+      "kolor": [
+        "srebrny"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "720 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja sprzedawcy)"
+      ],
+      "kod producenta": [
+        "hat5310-20t"
+      ],
+      "kod x-kom": [
+        "1319049"
+      ]
+    }
+  },
+  {
+    "price": 5499.0,
+    "url": "https://www.x-kom.pl/p/1502700-dysk-hdd-wd-purple-pro-26tb-7200obr-512mb.html",
+    "title": "WD PURPLE PRO 26TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.88,
+      "count": 16
+    },
+    "info": {
+      "pojemnosc": "26000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "287 mb/s",
+      "cache": "512 MB",
+      "waga": "690 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "26000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "287 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "690 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd260purp"
+      ],
+      "kod x-kom": [
+        "1502700"
+      ]
+    }
+  },
+  {
+    "price": 5799.0,
+    "url": "https://www.x-kom.pl/p/1344649-dysk-hdd-seagate-ironwolf-pro-28tb-7200obr-512mb.html",
+    "title": "Seagate IRONWOLF PRO 28TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.42,
+      "count": 19
+    },
+    "info": {
+      "pojemnosc": "28000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "270 mb/s",
+      "cache": "512 MB",
+      "waga": "695 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "28000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "270 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas",
+        "seagate rescue services (uslugi odzyskiwania danych)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "695 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st28000nt000"
+      ],
+      "kod x-kom": [
+        "1344649"
+      ]
+    }
+  },
+  {
+    "price": 5799.0,
+    "url": "https://www.x-kom.pl/p/1160864-dysk-hdd-wd-red-pro-22tb-7200obr-512mb.html",
+    "title": "WD RED PRO 22TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.81,
+      "count": 53
+    },
+    "info": {
+      "pojemnosc": "22000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "265 mb/s",
+      "cache": "512 MB",
+      "waga": "670 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "22000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "265 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "1 000 000 godz."
+      ],
+      "minimalna glosnosc pracy": [
+        "20 db"
+      ],
+      "dodatkowe informacje": [
+        "3d active balance plus",
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas",
+        "zaawansowane formatowanie (af)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "670 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd221kfgx"
+      ],
+      "kod x-kom": [
+        "1160864"
+      ]
+    }
+  },
+  {
+    "price": 5999.0,
+    "url": "https://www.x-kom.pl/p/1480168-dysk-hdd-seagate-skyhawk-ai-32tb-7200obr-512mb.html",
+    "title": "Seagate SKYHAWK AI 32TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.5,
+      "count": 8
+    },
+    "info": {
+      "pojemnosc": "32000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "cache": "512 MB",
+      "waga": "695 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "32000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "czujnik wstrzasow"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "695 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st32000ve000"
+      ],
+      "kod x-kom": [
+        "1480168"
+      ]
+    }
+  },
+  {
+    "price": 5999.0,
+    "url": "https://www.x-kom.pl/p/1344650-dysk-hdd-seagate-ironwolf-pro-30tb-7200obr-512mb.html",
+    "title": "Seagate IRONWOLF PRO 30TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.42,
+      "count": 19
+    },
+    "info": {
+      "pojemnosc": "30000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "275 mb/s",
+      "cache": "512 MB",
+      "waga": "695 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "30000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "275 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "dodatkowe informacje": [
+        "technologia zapisu cmr",
+        "zgodnosc z systemami nas",
+        "seagate rescue services (uslugi odzyskiwania danych)"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "waga": [
+        "695 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st30000nt011"
+      ],
+      "kod x-kom": [
+        "1344650"
+      ]
+    }
+  },
+  {
+    "price": 6399.0,
+    "url": "https://www.x-kom.pl/p/1502704-dysk-hdd-wd-red-pro-26tb-7200obr-512mb.html",
+    "title": "WD RED PRO 26TB 7200obr. 512MB",
+    "rating": {
+      "score": null,
+      "count": 0
+    },
+    "info": {
+      "pojemnosc": "26000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "272 mb/s",
+      "cache": "512 MB"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "26000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "272 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,6 mm"
+      ],
+      "glebokosc": [
+        "147 mm"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "wd260kfgx"
+      ],
+      "kod x-kom": [
+        "1502704"
+      ]
+    }
+  },
+  {
+    "price": 7399.0,
+    "url": "https://www.x-kom.pl/p/1480165-dysk-hdd-seagate-ironwolf-pro-32tb-7200obr-512mb.html",
+    "title": "Seagate IRONWOLF PRO 32TB 7200obr. 512MB",
+    "rating": {
+      "score": 4.42,
+      "count": 19
+    },
+    "info": {
+      "pojemnosc": "32000 GB",
+      "interfejs": "SATA III ",
+      "format": "3.5 \"",
+      "predkosc obr.": "7200 obr./min",
+      "predkosc odczytu": "285 mb/s",
+      "cache": "512 MB",
+      "waga": "695 g"
+    },
+    "specifications": {
+      "pojemnosc": [
+        "32000 gb"
+      ],
+      "format": [
+        "3.5 \""
+      ],
+      "interfejs": [
+        "sata iii (6.0 gb/s) - 1 szt."
+      ],
+      "pamiec podreczna cache": [
+        "512 mb"
+      ],
+      "predkosc obrotowa": [
+        "7200 obr./min"
+      ],
+      "predkosc odczytu (maksymalna)": [
+        "285 mb/s"
+      ],
+      "niezawodnosc mtbf": [
+        "2 500 000 godz"
+      ],
+      "minimalna glosnosc pracy": [
+        "28 db"
+      ],
+      "wysokosc": [
+        "26,1 mm"
+      ],
+      "szerokosc": [
+        "101,85 mm"
+      ],
+      "glebokosc": [
+        "146,99 mm"
+      ],
+      "waga": [
+        "695 g"
+      ],
+      "gwarancja": [
+        "60 miesiecy (gwarancja producenta)"
+      ],
+      "kod producenta": [
+        "st32000nt000"
+      ],
+      "kod x-kom": [
+        "1480165"
+      ]
+    }
+  }
+]

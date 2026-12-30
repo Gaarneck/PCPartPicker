@@ -1,0 +1,54 @@
+{
+  "seria": [
+    "trident z rgb"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "64 gb (2x32 gb)"
+  ],
+  "pojemnosc kosci": [
+    "32 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "szybkosc transferu": [
+    "6000 mt/s"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 36"
+  ],
+  "timingi": [
+    "cl36-36-36-96"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo",
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "tak"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "f5-6000j3636f32gx2-tz5rk"
+  ],
+  "kod x-kom": [
+    "1350966"
+  ]
+}

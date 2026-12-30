@@ -1,0 +1,79 @@
+{
+  "moc maksymalna": [
+    "1200 w"
+  ],
+  "standard": [
+    "pci-e",
+    "atx 3.1",
+    "eps 12v 2.92"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 18+10 (28) pin - 1 szt.",
+    "cpu / pci-e (8) pin - 2 szt.",
+    "pci-e 5.1 12v-2x6 (16) pin - 1 szt",
+    "cpu / pci-e (12) pin - 2 szt.",
+    "sata / molex (5) pin - 2 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "eps12v 4+4 (8) - 1 szt.",
+    "eps 8 pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 4 szt.",
+    "pci-e 5.1 12v-2x6 (16) pin - 1 szt.",
+    "molex 4-pin - 2 szt.",
+    "sata - 6 szt.",
+    "atx 24-pin - 1 szt."
+  ],
+  "sprawnosc": [
+    "91-94% przy 230v oraz 20-100% obciazeniu"
+  ],
+  "certyfikat": [
+    "ce",
+    "cybenetics platinum",
+    "80 plus gold"
+  ],
+  "zabezpieczenia": [
+    "zabezpieczenie termiczne (otp)",
+    "zabezpieczenie nadnapieciowe (ovp)",
+    "zabezpieczenie podnapieciowe (uvp)",
+    "zabezpieczenie nadpradowe (ocp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przed pradami udarowymi (sip)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "kabel zasilajacy",
+    "opaski zaciskowe",
+    "sruby montazowe",
+    "zestaw przewodow modularnych"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "160 mm"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bp029eu"
+  ],
+  "kod x-kom": [
+    "1545407"
+  ]
+}

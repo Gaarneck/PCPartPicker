@@ -1,0 +1,57 @@
+{
+  "pojemnosc": [
+    "4000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "256 mb"
+  ],
+  "predkosc obrotowa": [
+    "7200 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "217 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "2 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "technologia ncq",
+    "technologia raid",
+    "technologia zapisu cmr",
+    "dostep do danych: 24x7",
+    "zgodnosc z systemami nas",
+    "czujniki drgan obrotowych rv",
+    "limit obciazenia: 550 tb/rok",
+    "minimalna glosnosc pracy: 29 db"
+  ],
+  "kolor": [
+    "szaro - czerwony"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,6 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "715 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "wd4006ffbx"
+  ],
+  "kod x-kom": [
+    "1604793"
+  ]
+}

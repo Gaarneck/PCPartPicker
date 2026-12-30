@@ -1,0 +1,98 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 50"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 4"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 5080"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "16 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr7"
+  ],
+  "szyna pamieci": [
+    "256 bit"
+  ],
+  "przepustowosc pamieci": [
+    "960 gb/s"
+  ],
+  "rzeczywiste taktowanie pamieci": [
+    "1875 mhz"
+  ],
+  "efektywne taktowanie pamieci": [
+    "15000 mhz"
+  ],
+  "taktowanie rdzenia": [
+    "2295 mhz"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "2625 mhz"
+  ],
+  "rdzenie cuda": [
+    "10752"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "3"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1b - 1 szt.",
+    "displayport 2.1b - 3 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12 ultimate",
+    "opengl 4.6",
+    "vulkan 1.4"
+  ],
+  "zlacze zasilania": [
+    "16 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "850 w"
+  ],
+  "pobor mocy": [
+    "360 w"
+  ],
+  "dlugosc": [
+    "332 mm"
+  ],
+  "szerokosc": [
+    "127 mm"
+  ],
+  "wysokosc": [
+    "57 mm"
+  ],
+  "liczba zajmowanych slotow": [
+    "2.8 slot"
+  ],
+  "dolaczone akcesoria": [
+    "adapter zasilania - 1 szt."
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "ne75080u19t2-gb2035t"
+  ],
+  "kod x-kom": [
+    "1618389"
+  ]
+}

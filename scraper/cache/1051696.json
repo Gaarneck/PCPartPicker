@@ -1,0 +1,58 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "535 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "515 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "2 000 000 godz."
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia ncq",
+    "technologia s.m.a.r.t.",
+    "technologia trim"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja obslugi"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "70 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "waga": [
+    "45 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ssd7cs900-1tb-rb"
+  ],
+  "kod x-kom": [
+    "1051696"
+  ]
+}

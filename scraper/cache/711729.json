@@ -1,0 +1,41 @@
+{
+  "rodzaj pamieci": [
+    "ddr4 sodimm"
+  ],
+  "pojemnosc calkowita": [
+    "8 gb (1x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "3200 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 22"
+  ],
+  "napiecie": [
+    "1,2 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ld4as008g-b3200gsst"
+  ],
+  "kod x-kom": [
+    "711729"
+  ]
+}

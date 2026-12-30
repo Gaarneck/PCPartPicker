@@ -1,0 +1,63 @@
+{
+  "seria": [
+    "flare x"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "8 gb (1x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "6000 mhz (pc5-48000)"
+  ],
+  "szybkosc transferu": [
+    "6000 mt/s"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 30"
+  ],
+  "timingi": [
+    "cl30-38-38-96"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "wysokosc z chlodzeniem": [
+    "33 mm"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "aluminiowy radiator",
+    "niskoprofilowa konstrukcja"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "f5-6000j3038f8gh1-fx5"
+  ],
+  "kod x-kom": [
+    "1538486"
+  ]
+}

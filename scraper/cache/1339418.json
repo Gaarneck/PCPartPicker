@@ -1,0 +1,51 @@
+{
+  "pojemnosc": [
+    "10000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "512 mb"
+  ],
+  "predkosc obrotowa": [
+    "7200 obr./min"
+  ],
+  "rodzaj kosci pamieci": [
+    "cmr"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "dostep do danych: 24x7",
+    "czujnik wstrzasow"
+  ],
+  "kolor": [
+    "srebrny"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "102 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "755 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "hdwg71aezsta"
+  ],
+  "kod x-kom": [
+    "1339418"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "seria": [
+    "aegis"
+  ],
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "2400 mhz (pc4-19200)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 17"
+  ],
+  "timingi": [
+    "cl17-17-17-39"
+  ],
+  "napiecie": [
+    "1,2 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "f4-2400c17s-16gis"
+  ],
+  "kod x-kom": [
+    "464364"
+  ]
+}

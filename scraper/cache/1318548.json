@@ -1,0 +1,64 @@
+{
+  "moc maksymalna": [
+    "1650 w"
+  ],
+  "standard": [
+    "atx"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 20+4 (24) pin - 1 szt.",
+    "eps12v / atx (10) pin - 1 szt",
+    "cpu / pci-e (8) pin - 8 szt.",
+    "12vhpwr - 2 szt.",
+    "sata - 6 szt."
+  ],
+  "certyfikat": [
+    "80 plus titanium"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "135 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "kabel 20+4-pin - 1 szt.",
+    "kabel cpu 4+4 pin - 2 szt.",
+    "kabel sata - 3 szt.",
+    "kabel pata - 1 szt.",
+    "kabel 12+4-pin pcie 5.0-12vhpwr - 2 szt.",
+    "kabel pci-e 6+2 pin - 6 szt."
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "180 mm"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "tc-1650t"
+  ],
+  "kod x-kom": [
+    "1318548"
+  ]
+}

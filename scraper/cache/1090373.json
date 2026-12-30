@@ -1,0 +1,98 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "metal"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "1 x 3,5\"/2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "315 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "161 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "7"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (przod) - chlodnica",
+    "1 x 240 mm (przod) - chlodnica",
+    "1 x 280 mm (przod) - chlodnica",
+    "1 x 360 mm (przod) - chlodnica",
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "1"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 120 mm (tyl)"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt.",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "material": [
+    "stal"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "otwor wspomagajacy montaz chlodzenia na procesor",
+    "montaz zasilacza na dole obudowy",
+    "filtry antykurzowe",
+    "zdejmowany przedni panel",
+    "mozliwosc montazu chlodzenia wodnego"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja montazu",
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "440 mm"
+  ],
+  "szerokosc": [
+    "211 mm"
+  ],
+  "glebokosc": [
+    "373 mm"
+  ],
+  "waga": [
+    "3,5 kg"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ey2a001"
+  ],
+  "kod x-kom": [
+    "1090373"
+  ]
+}

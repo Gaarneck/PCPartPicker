@@ -1,0 +1,62 @@
+{
+  "przeznaczenie produktu": [
+    "gaming"
+  ],
+  "pojemnosc": [
+    "4000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 5.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "14900 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "14000 mb/s"
+  ],
+  "odczyt losowy": [
+    "2,300,000 iops"
+  ],
+  "zapis losowy": [
+    "2,400,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 750 000 godz."
+  ],
+  "wspolczynnik tbw": [
+    "2400 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "2,38 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "waga": [
+    "7,5 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "wds400t1x0m-00cmt0"
+  ],
+  "kod x-kom": [
+    "1336175"
+  ]
+}

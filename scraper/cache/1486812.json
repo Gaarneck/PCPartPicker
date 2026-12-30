@@ -1,0 +1,57 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "600 - 2200 obr./min"
+  ],
+  "maksymalny poziom halasu": [
+    "36.5 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "70,1 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4 pin pwm + 3 pin argb"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja instalacji",
+    "zestaw montazowy",
+    "kabel rozgaleznika pwm 1 do 3",
+    "kabel rozgaleznika pwm 1 do 4"
+  ],
+  "gwarancja": [
+    "72 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "90rc00j2-m0uay0"
+  ],
+  "kod x-kom": [
+    "1486812"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "panel boczny": [
+    "metal"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "m-atx",
+    "itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "1 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "4"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "260 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "135 mm"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 2 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "material": [
+    "stal spcc"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "293 mm"
+  ],
+  "szerokosc": [
+    "160 mm"
+  ],
+  "glebokosc": [
+    "382 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "q15"
+  ],
+  "kod x-kom": [
+    "1283560"
+  ]
+}

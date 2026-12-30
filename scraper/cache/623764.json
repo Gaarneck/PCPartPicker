@@ -1,0 +1,94 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "akryl"
+  ],
+  "podswietlenie": [
+    "rgb"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "3 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "6"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "335 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "142 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "3"
+  ],
+  "opcje montazu wentylatorow": [
+    "2x 120 mm (przod)",
+    "1x 80/92 mm (tyl)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (przod) - chlodnica",
+    "1 x 240 mm (przod) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "1"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 80 mm (tyl)"
+  ],
+  "przyciski i regulatory": [
+    "kontroler led",
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 2 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt.",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "material": [
+    "stal",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "otwor wspomagajacy montaz chlodzenia na procesor"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "413 mm"
+  ],
+  "szerokosc": [
+    "190 mm"
+  ],
+  "glebokosc": [
+    "383 mm"
+  ],
+  "waga": [
+    "2,7 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "aeropgsstreak-a-bkrg"
+  ],
+  "kod x-kom": [
+    "623764"
+  ]
+}

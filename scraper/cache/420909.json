@@ -1,0 +1,47 @@
+{
+  "rodzaj pamieci": [
+    "ddr3 sodimm"
+  ],
+  "pojemnosc calkowita": [
+    "8 gb (1x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "1600 mhz (pc3-12800)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 11"
+  ],
+  "napiecie": [
+    "1,5 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "pamiec przeznaczona dla procesorow intel 3 gen. i starszych"
+  ],
+  "kolor": [
+    "zielony"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "gr1600s364l11/8g"
+  ],
+  "kod x-kom": [
+    "420909"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "rodzina procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "seria procesora": [
+    "ryzen(tm) 7 5800x3d"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket am4"
+  ],
+  "obslugiwany chipset": [
+    "a520",
+    "b450",
+    "b550",
+    "x470",
+    "x570"
+  ],
+  "architektura": [
+    "zen 3"
+  ],
+  "taktowanie rdzenia": [
+    "3.4 ghz (4.5 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "8 rdzeni"
+  ],
+  "liczba watkow": [
+    "16 watkow"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "100 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "nie"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr4-3200 (pc4-25600)",
+    "ddr4-2933 (pc4-23466)",
+    "ddr4-2667 (pc4-21333)"
+  ],
+  "proces litograficzny": [
+    "7 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "105 w"
+  ],
+  "zastosowane technologie": [
+    "amd 3d v-cache(tm)",
+    "amd precision boost 2"
+  ],
+  "dodatkowe informacje": [
+    "obsluga pamieci ecc",
+    "wersja box",
+    "termopad carbice ice pad w zestawie"
+  ],
+  "chlodzenie w zestawie": [
+    "nie"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "100-100000651pof"
+  ],
+  "kod x-kom": [
+    "1540608"
+  ]
+}

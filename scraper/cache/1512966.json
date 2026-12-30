@@ -1,0 +1,129 @@
+{
+  "budowa sekcji zasilania": [
+    "18+1+2"
+  ],
+  "chlodzenie sekcji zasilania radiatorem": [
+    "tak (w pelni chlodzona sekcja zasilania aluminiowym radiatorem)"
+  ],
+  "kompatybilnosc z dyskami ssd m.2 z radiatorem": [
+    "nie"
+  ],
+  "rodzaj chlodzenia chipsetu plyty glownej": [
+    "pasywny"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "intel core ultra 2"
+  ],
+  "gniazdo procesora": [
+    "socket 1851"
+  ],
+  "chipset": [
+    "intel z890"
+  ],
+  "architektura procesora": [
+    "arrow lake (15 generacja)"
+  ],
+  "typ obslugiwanej pamieci": [
+    "ddr5-6400 mhz",
+    "ddr5-6200 mhz",
+    "ddr5-6000 mhz",
+    "ddr5-5800 mhz",
+    "ddr5-5600 mhz"
+  ],
+  "typ obslugiwanej pamieci oc": [
+    "ddr5-9500 mhz",
+    "ddr5-9466 mhz",
+    "ddr5-9333 mhz",
+    "ddr5-9200 mhz",
+    "ddr5-9066 mhz",
+    "ddr5-8933 mhz",
+    "ddr5-8800 mhz",
+    "ddr5-8600 mhz",
+    "ddr5-8400 mhz",
+    "ddr5-8266 mhz",
+    "ddr5-8200 mhz",
+    "ddr5-8000 mhz",
+    "ddr5-7950 mhz",
+    "ddr5-7900 mhz",
+    "ddr5-7800 mhz",
+    "ddr5-7600 mhz",
+    "ddr5-7400 mhz",
+    "ddr5-7200 mhz",
+    "ddr5-7000 mhz",
+    "ddr5-6800 mhz",
+    "ddr5-6600 mhz",
+    "ddr5-10400 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "2 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "128 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 pcie nvme 5.0 x4 - 1 szt.",
+    "m.2 pcie nvme 4.0 x4 - 3 szt.",
+    "pcie 5.0 x16 - 1 szt.",
+    "pcie 5.0 x16 (tryb x8) - 1 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 2.0 - 1 szt.",
+    "zlacze argb 3 pin - 3 szt.",
+    "zlacze rgb 4 pin - 1 szt.",
+    "zlacze wentylatora cpu 4 pin - 2 szt.",
+    "zlacze wentylatora sys/cha - 7 szt.",
+    "zlacze zasilania 8 pin - 2 szt.",
+    "zlacze zasilania 24 pin - 1 szt.",
+    "czujnik temperatury - 2 szt.",
+    "thunderbolt 4 - 1 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "rj45 (lan) 5 gbps - 1 szt.",
+    "usb 3.2 gen. 2x2 type-c - 1 szt.",
+    "usb 3.2 gen. 2 - 5 szt.",
+    "ps/2 - 2 szt.",
+    "audio jack - 2 szt.",
+    "s/pdif - 1 szt.",
+    "zlacze anteny wi-fi - 2 szt.",
+    "przycisk q-flash plus - 1 szt.",
+    "przycisk protection mode - 1 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 5",
+    "raid 10"
+  ],
+  "obsluga wielu kart graficznych": [
+    "nie"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "tak"
+  ],
+  "uklad audio": [
+    "realtek alc1220"
+  ],
+  "lacznosc bezprzewodowa": [
+    "wi-fi 7 (802.11 be)",
+    "bluetooth 5.4"
+  ],
+  "format": [
+    "e-atx"
+  ],
+  "szerokosc": [
+    "285 mm"
+  ],
+  "wysokosc": [
+    "305 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod x-kom": [
+    "1512966"
+  ]
+}

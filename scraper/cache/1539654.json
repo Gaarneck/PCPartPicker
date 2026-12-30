@@ -1,0 +1,47 @@
+{
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "8 gb (1x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "5600 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 46"
+  ],
+  "timingi": [
+    "cl46-45-45"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "wysokosc z chlodzeniem": [
+    "31.25 mm"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "kvr56u46bs6-8"
+  ],
+  "kod x-kom": [
+    "1539654"
+  ]
+}

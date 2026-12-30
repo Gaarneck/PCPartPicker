@@ -1,0 +1,63 @@
+{
+  "moc maksymalna": [
+    "750 w"
+  ],
+  "standard": [
+    "atx 3.0"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "eps12v 4+4 (8) - 2 szt.",
+    "pci-e 5.0 12+4 (16) pin - 1 szt",
+    "pci-e 2.0 6+2 (8) pin - 2 szt.",
+    "pci-e 8-pin - 2 szt.",
+    "molex 4-pin - 4 szt.",
+    "sata - 9 szt.",
+    "atx 24-pin - 1 szt."
+  ],
+  "certyfikat": [
+    "80 plus gold"
+  ],
+  "zabezpieczenia": [
+    "automatyczna kontrola obrotow wentylatora (afc)",
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "130 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "elementy montazowe"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "140 mm"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "cpx-750fc"
+  ],
+  "kod x-kom": [
+    "1187784"
+  ]
+}

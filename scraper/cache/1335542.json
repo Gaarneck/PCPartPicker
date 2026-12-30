@@ -1,0 +1,102 @@
+{
+  "typ obudowy": [
+    "super tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "rgb"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx",
+    "eatx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "6 x 2,5\"",
+    "5 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "8",
+    "+4 pionowo"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "580 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "180 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "21"
+  ],
+  "opcje montazu wentylatorow": [
+    "3x 140 mm (przod)",
+    "2x 200 mm (przod)",
+    "8x 120 mm (przod)",
+    "1x 140 mm (tyl)",
+    "2x 120 mm (tyl)",
+    "3x 140 mm (gora)",
+    "2x 200 mm (gora)",
+    "8x 120 mm (gora)",
+    "3x 120 mm (prawy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 480 mm (przod) - chlodnica",
+    "1 x 240 mm (tyl) - chlodnica",
+    "1 x 480 mm (gora) - chlodnica",
+    "1 x 360 mm (prawy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "kontroler wentylatorow",
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 4 szt.",
+    "usb 3.2 gen. 2 typu-c - 2 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "filtry antykurzowe"
+  ],
+  "dolaczone akcesoria": [
+    "pudelko na srubki"
+  ],
+  "wysokosc": [
+    "698 mm"
+  ],
+  "szerokosc": [
+    "307 mm"
+  ],
+  "glebokosc": [
+    "698 mm"
+  ],
+  "waga": [
+    "37,3 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "cc-9011273-ww"
+  ],
+  "kod x-kom": [
+    "1335542"
+  ]
+}

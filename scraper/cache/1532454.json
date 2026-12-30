@@ -1,0 +1,86 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "130 x 75 x 158 mm"
+  ],
+  "material radiatora": [
+    "aluminium + miedz"
+  ],
+  "cieplowody": [
+    "6 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "1x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "600 - 1800 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "rifle bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "36 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "78,6 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4 pin pwm + 3 pin argb"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.28 a"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "zywotnosc mtbf": [
+    "50000 h"
+  ],
+  "dodatkowe informacje": [
+    "wyswietlacz lcd"
+  ],
+  "wysokosc": [
+    "158 mm"
+  ],
+  "szerokosc": [
+    "130 mm"
+  ],
+  "glebokosc": [
+    "75 mm"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd",
+    "instrukcja instalacji"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "wersja": [
+    "standard"
+  ],
+  "kod producenta": [
+    "x-ac-therpulb6"
+  ],
+  "kod x-kom": [
+    "1532454"
+  ]
+}

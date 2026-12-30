@@ -1,0 +1,47 @@
+{
+  "seria": [
+    "value"
+  ],
+  "rodzaj pamieci": [
+    "ddr5 cudimm"
+  ],
+  "pojemnosc calkowita": [
+    "8 gb (1x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "6400 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 52"
+  ],
+  "timingi": [
+    "cl52-52-52"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "wysokosc z chlodzeniem": [
+    "31.25 mm"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarno - zielony"
+  ],
+  "kod producenta": [
+    "kvr64a52bs6-8"
+  ],
+  "kod x-kom": [
+    "1539656"
+  ]
+}

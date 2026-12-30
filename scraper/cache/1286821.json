@@ -1,0 +1,57 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "396 x 120 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "predkosc obrotowa": [
+    "do 2100 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "magnetic dome bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "36 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "72,8 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "dodatkowe informacje": [
+    "miedziany blok wodny"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy intel & amd",
+    "srubki montazowe"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "cw-9060089-ww"
+  ],
+  "kod x-kom": [
+    "1286821"
+  ]
+}

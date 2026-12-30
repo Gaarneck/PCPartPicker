@@ -1,0 +1,48 @@
+{
+  "pojemnosc": [
+    "2000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "64 mb"
+  ],
+  "predkosc obrotowa": [
+    "5400 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "180 mb/s"
+  ],
+  "minimalna glosnosc pracy": [
+    "21 db"
+  ],
+  "dodatkowe informacje": [
+    "technologia zapisu cmr",
+    "zaawansowane formatowanie (af)"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,6 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "450 g"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "wd20earz"
+  ],
+  "kod x-kom": [
+    "1160825"
+  ]
+}

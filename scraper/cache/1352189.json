@@ -1,0 +1,69 @@
+{
+  "rodzina procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "seria procesora": [
+    "threadripper pro 9965wx"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket str5"
+  ],
+  "obslugiwany chipset": [
+    "trx50",
+    "wrx90",
+    "pro 695"
+  ],
+  "architektura": [
+    "zen 5"
+  ],
+  "taktowanie rdzenia": [
+    "4.2 ghz (5.4 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "24 rdzenie"
+  ],
+  "liczba watkow": [
+    "48 watkow"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "152 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "nie"
+  ],
+  "model ukladu graficznego": [
+    "brak"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-6400"
+  ],
+  "proces litograficzny": [
+    "4 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "350 w"
+  ],
+  "zastosowane technologie": [
+    "amd expo(tm)",
+    "amd precision boost 2"
+  ],
+  "dodatkowe informacje": [
+    "obsluga pamieci ecc",
+    "wersja box"
+  ],
+  "chlodzenie w zestawie": [
+    "nie"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "100-100000724wof"
+  ],
+  "kod x-kom": [
+    "1352189"
+  ]
+}

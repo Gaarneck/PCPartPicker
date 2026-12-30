@@ -1,0 +1,68 @@
+{
+  "moc maksymalna": [
+    "1200 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "pci-e 5.1 12v-2x6 (16) pin - 2 szt",
+    "eps12v / atx 18+10 (28) pin - 1 szt.",
+    "cpu / pci-e (8) pin - 5 szt.",
+    "sata / molex (6) pin - 3 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 5 szt.",
+    "pci-e 5.1 12v-2x6 (16) pin - 2 szt.",
+    "molex 4-pin - 4 szt.",
+    "sata - 6 szt."
+  ],
+  "certyfikat": [
+    "80 plus gold"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "135 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "wentylator z lozyskiem hydraulicznym",
+    "mtbf> 100 000 godzin",
+    "zdejmowany panel ze zlaczami"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "160 mm"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ps-dcp-1200fnfage-2"
+  ],
+  "kod x-kom": [
+    "1608675"
+  ]
+}

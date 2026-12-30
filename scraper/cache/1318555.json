@@ -1,0 +1,63 @@
+{
+  "moc maksymalna": [
+    "850 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 20+4 (24) pin - 1 szt.",
+    "12vhpwr - 1 szt.",
+    "cpu / pci-e (8) pin - 5 szt.",
+    "sata / molex (6) pin - 4 szt."
+  ],
+  "certyfikat": [
+    "80 plus gold"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "135 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "kabel 20+4-pin - 1 szt.",
+    "kabel 12+4-pin pcie 5.0-12vhpwr - 1 szt.",
+    "kabel cpu 4+4 pin - 2 szt.",
+    "kabel pci-e 6+2 pin - 3 szt.",
+    "kabel sata - 3 szt.",
+    "kabel pata - 1 szt."
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "150 mm"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "sl-850g"
+  ],
+  "kod x-kom": [
+    "1318555"
+  ]
+}

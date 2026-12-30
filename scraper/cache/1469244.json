@@ -1,0 +1,67 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "am3",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "275 x 120 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "predkosc obrotowa": [
+    "800 - 1800 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "hydraulic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "30 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "61,7 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4 pin pwm + 3 pin argb",
+    "9-pin usb 2.0 (lcd)"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "zywotnosc mtbf": [
+    "40000 h"
+  ],
+  "dodatkowe informacje": [
+    "wyswietlacz lcd"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd",
+    "srubki montazowe"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "dn-d240 white"
+  ],
+  "kod x-kom": [
+    "1469244"
+  ]
+}

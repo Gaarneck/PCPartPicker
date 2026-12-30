@@ -1,0 +1,53 @@
+{
+  "seria": [
+    "irdm rgb"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (2x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "6400 mhz (pc5-51200)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 32"
+  ],
+  "timingi": [
+    "cl32-38-38"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "wysokosc z chlodzeniem": [
+    "44.8 mm"
+  ],
+  "podswietlenie pamieci": [
+    "tak"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "irg-64d5l32s/32gdc"
+  ],
+  "kod x-kom": [
+    "1216997"
+  ]
+}

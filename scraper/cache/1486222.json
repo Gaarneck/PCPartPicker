@@ -1,0 +1,54 @@
+{
+  "seria": [
+    "vengeance"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (2x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "szybkosc transferu": [
+    "5600 mt/s"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 40"
+  ],
+  "timingi": [
+    "cl40-40-40-70"
+  ],
+  "napiecie": [
+    "1,25 v"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo",
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "wysokosc z chlodzeniem": [
+    "35 mm"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "szary"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "cmk16gx5m2b5600z40"
+  ],
+  "kod x-kom": [
+    "1486222"
+  ]
+}

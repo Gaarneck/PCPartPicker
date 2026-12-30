@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- One symbol per category, on a 24 x 24 grid. The id is the category name used in the database. -->
+  <defs>
+    <symbol id="CPU" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3M12 3v3M15 3v3M9 18v3M12 18v3M15 18v3M3 9h3M3 12h3M3 15h3M18 9h3M18 12h3M18 15h3"/></symbol>
+    <symbol id="GPU" viewBox="0 0 24 24"><path d="M2 5v15"/><rect x="2" y="7" width="20" height="10" rx="2"/><circle cx="8" cy="12" r="2.8"/><circle cx="16" cy="12" r="2.8"/><path d="M6 17v2.5h7V17"/></symbol>
+    <symbol id="Motherboard" viewBox="0 0 24 24"><rect x="3.5" y="3" width="17" height="18" rx="2"/><rect x="6.5" y="6" width="5.5" height="5.5" rx="1"/><path d="M15 6v5.5M17.5 6v5.5M6.5 15h11M6.5 18h7"/></symbol>
+    <symbol id="RAM" viewBox="0 0 24 24"><path d="M3 7h18v3a1.5 1.5 0 0 0 0 3v4h-8v-1.5h-2V17H3v-4a1.5 1.5 0 0 0 0-3z"/><path d="M7 10v3M10.3 10v3M13.7 10v3M17 10v3"/></symbol>
+    <symbol id="SSD" viewBox="0 0 24 24"><rect x="2.5" y="8" width="19" height="8" rx="1.5"/><rect x="6.5" y="10.5" width="4" height="3" rx=".5"/><rect x="13" y="10.5" width="4" height="3" rx=".5"/><path d="M4.3 10.5v3"/></symbol>
+    <symbol id="HDD" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2"/><circle cx="12" cy="9.5" r="4.5"/><circle cx="12" cy="9.5" r="1"/><path d="M8.5 17.5l3-4"/></symbol>
+    <symbol id="PSU" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="9" cy="12" r="3.6"/><path d="M9 8.4v7.2M5.4 12h7.2M16 10v4M18.5 10v4"/></symbol>
+    <symbol id="Case" viewBox="0 0 24 24"><rect x="5.5" y="2.5" width="13" height="18" rx="2"/><path d="M8 20.5v1.5M16 20.5v1.5M9 6.5h6M9 9h6"/><circle cx="12" cy="15" r="2"/></symbol>
+    <symbol id="AirCooler" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.5"/><path d="M12 10.5c-1-2 0-4 2-4.8M13.3 12.8c2.2-.3 3.7 1.3 3.7 3.2M10.7 12.8c-1.3 1.8-3.4 1.9-4.9.600"/></symbol>
+    <symbol id="WaterCooler" viewBox="0 0 24 24"><path d="M12 3c3.5 4.2 6 7.2 6 10.5a6 6 0 0 1-12 0C6 10.2 8.5 7.2 12 3z"/><path d="M9 14a3 3 0 0 0 3 3"/></symbol>
+  </defs>
+</svg>

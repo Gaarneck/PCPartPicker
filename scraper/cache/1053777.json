@@ -1,0 +1,53 @@
+{
+  "pojemnosc": [
+    "2000 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "560 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "530 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia ncq",
+    "technologia slc",
+    "technologia s.m.a.r.t.",
+    "technologia trim"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "70 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "waga": [
+    "63 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "sp002tbss3a55s25"
+  ],
+  "kod x-kom": [
+    "1053777"
+  ]
+}

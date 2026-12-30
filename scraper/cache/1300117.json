@@ -1,0 +1,56 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "396 x 120 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "predkosc obrotowa": [
+    "300 - 2100 obr./min"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "73,5 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "podswietlenie": [
+    "rgb"
+  ],
+  "dodatkowe informacje": [
+    "miedziana podstawa"
+  ],
+  "wysokosc": [
+    "125 mm"
+  ],
+  "szerokosc": [
+    "396 mm"
+  ],
+  "glebokosc": [
+    "125 mm"
+  ],
+  "waga": [
+    "1880 g"
+  ],
+  "gwarancja": [
+    "72 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "cw-9061018-ww"
+  ],
+  "kod x-kom": [
+    "1300117"
+  ]
+}

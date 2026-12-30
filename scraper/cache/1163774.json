@@ -1,0 +1,91 @@
+{
+  "typ obudowy": [
+    "mini tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "microatx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "3 x 3,5\""
+  ],
+  "miejsca na zewnetrzne dyski/napedy": [
+    "1 x 5,25''"
+  ],
+  "miejsca na karty rozszerzen": [
+    "4"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "250 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "151 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "2"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm (przod)",
+    "1x 120 mm (tyl)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (tyl) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "1"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 120 mm (tyl)"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt.",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "material": [
+    "abs",
+    "stal spcc"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli"
+  ],
+  "wysokosc": [
+    "378 mm"
+  ],
+  "szerokosc": [
+    "193 mm"
+  ],
+  "glebokosc": [
+    "406 mm"
+  ],
+  "waga": [
+    "3,62 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "dp-matx-matrexx30"
+  ],
+  "kod x-kom": [
+    "1163774"
+  ]
+}

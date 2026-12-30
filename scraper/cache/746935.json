@@ -1,0 +1,73 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "2011-3",
+    "2066",
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium + miedz"
+  ],
+  "cieplowody": [
+    "4 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "1x 135 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "do 1400 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "rifle bearing"
+  ],
+  "rozmiar wentylatora": [
+    "135 x 135 x 22 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0,11 a"
+  ],
+  "zywotnosc mtbf": [
+    "80000 h"
+  ],
+  "wysokosc": [
+    "161 mm"
+  ],
+  "szerokosc": [
+    "137 mm"
+  ],
+  "glebokosc": [
+    "74 mm"
+  ],
+  "waga": [
+    "690 g"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bk032"
+  ],
+  "kod x-kom": [
+    "746935"
+  ]
+}

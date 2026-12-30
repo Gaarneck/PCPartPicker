@@ -1,0 +1,83 @@
+{
+  "typ obudowy": [
+    "cube case"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "m-atx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "3 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na zewnetrzne dyski/napedy": [
+    "1 x 3,5''",
+    "1 x 5,25''"
+  ],
+  "miejsca na karty rozszerzen": [
+    "4"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "320 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "150 mm"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120/140 mm (przod)",
+    "1x 120 mm (tyl)",
+    "1x 120 mm (gora)"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 2 szt.",
+    "usb 3.2 gen. 1 - 2 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt.",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "material": [
+    "stal"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "montaz zasilacza na dole obudowy"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "325 mm"
+  ],
+  "szerokosc": [
+    "265 mm"
+  ],
+  "glebokosc": [
+    "390 mm"
+  ],
+  "waga": [
+    "5,9 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ci-01b-op"
+  ],
+  "kod x-kom": [
+    "1161271"
+  ]
+}

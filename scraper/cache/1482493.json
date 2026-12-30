@@ -1,0 +1,73 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "z oknem"
+  ],
+  "podswietlenie": [
+    "podswietlane wentylatory"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx",
+    "eatx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "400 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "168 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "11"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "3"
+  ],
+  "zainstalowane wentylatory": [
+    "3x 140 mm (przod) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "wyjscie sluchawkowe/glosnikowe - 2 szt.",
+    "wejscie mikrofonowe - 2 szt."
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "500 mm"
+  ],
+  "szerokosc": [
+    "215 mm"
+  ],
+  "glebokosc": [
+    "460 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "gemt-035/sky two gx (b)"
+  ],
+  "kod x-kom": [
+    "1482493"
+  ]
+}

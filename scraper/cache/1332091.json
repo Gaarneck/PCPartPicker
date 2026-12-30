@@ -1,0 +1,52 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "279,5 x 120 x 30 mm"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "predkosc obrotowa": [
+    "do 1850 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "fluid dynamic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "27.8 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "66 cfm"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "dodatkowe informacje": [
+    "kolorowy ekran amoled"
+  ],
+  "waga": [
+    "1,42 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "l-p240a-as2m-g0w"
+  ],
+  "kod x-kom": [
+    "1332091"
+  ]
+}

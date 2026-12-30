@@ -1,0 +1,68 @@
+{
+  "przeznaczenie produktu": [
+    "gaming"
+  ],
+  "pojemnosc": [
+    "4000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 5.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "14800 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "13400 mb/s"
+  ],
+  "odczyt losowy": [
+    "2,200,000 iops"
+  ],
+  "zapis losowy": [
+    "2,600,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "wspolczynnik tbw": [
+    "2400 tb"
+  ],
+  "radiator": [
+    "tak"
+  ],
+  "dodatkowe informacje": [
+    "technologia s.m.a.r.t.",
+    "technologia trim",
+    "zwiekszona odpornosc na drgania",
+    "256-bitowe szyfrowanie danych aes"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "25 mm"
+  ],
+  "szerokosc": [
+    "80,15 mm"
+  ],
+  "glebokosc": [
+    "8,88 mm"
+  ],
+  "waga": [
+    "30 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "mz-vap4t0cw"
+  ],
+  "kod x-kom": [
+    "1322628"
+  ]
+}

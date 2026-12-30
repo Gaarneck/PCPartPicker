@@ -1,0 +1,73 @@
+{
+  "moc maksymalna": [
+    "1200 w"
+  ],
+  "standard": [
+    "atx 3.0",
+    "pci-e"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "cpu / pci-e (8) pin - 4 szt.",
+    "pci-e 5.0 12+4 (16) pin - 1 szt"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "eps12v 4+4 (8) - 1 szt.",
+    "eps 8 pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 1 szt.",
+    "molex 4-pin - 8 szt.",
+    "sata - 8 szt.",
+    "atx 24-pin - 1 szt.",
+    "fdd - 1 szt."
+  ],
+  "sprawnosc": [
+    "90-93% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "certyfikat": [
+    "ce",
+    "80 plus gold"
+  ],
+  "zabezpieczenia": [
+    "zabezpieczenie termiczne (otp)",
+    "zabezpieczenie nadnapieciowe (ovp)",
+    "zabezpieczenie podnapieciowe (uvp)",
+    "zabezpieczenie nadpradowe (ocp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "140 mm"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dolaczone akcesoria": [
+    "kabel zasilajacy",
+    "sruby montazowe - 4 szt.",
+    "opaski zaciskowe",
+    "zestaw przewodow modularnych"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "160 mm"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ps-tpd-1200fnfage-n"
+  ],
+  "kod x-kom": [
+    "1473638"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "seria": [
+    "irdm black v silver"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "7200 mhz (pc5-57600)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 34"
+  ],
+  "napiecie": [
+    "1,4 v"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo",
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ir-7200d564l34s/16g"
+  ],
+  "kod x-kom": [
+    "1474330"
+  ]
+}

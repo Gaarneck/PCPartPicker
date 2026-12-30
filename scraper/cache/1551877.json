@@ -1,0 +1,91 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na zewnetrzne dyski/napedy": [
+    "2 x 3,5\"/2,5\" (hot swap)"
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "315 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "160 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "5"
+  ],
+  "opcje montazu wentylatorow": [
+    "2x 160 mm (przod)",
+    "1x 120 mm (tyl)",
+    "2x 120/140 mm (gora)"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "3"
+  ],
+  "zainstalowane wentylatory": [
+    "2x 160 mm (przod)",
+    "1x 120 mm (tyl)"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2x2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt"
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja montazu",
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "503 mm"
+  ],
+  "szerokosc": [
+    "225 mm"
+  ],
+  "glebokosc": [
+    "412 mm"
+  ],
+  "waga": [
+    "8,6 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "90dc00m0-b39020"
+  ],
+  "kod x-kom": [
+    "1551877"
+  ]
+}

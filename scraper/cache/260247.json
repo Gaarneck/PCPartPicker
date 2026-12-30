@@ -1,0 +1,90 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "2011",
+    "2011-3",
+    "2066",
+    "am2",
+    "am2+",
+    "am3",
+    "am3+",
+    "fm1",
+    "fm2",
+    "fm2+",
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium + miedz"
+  ],
+  "liczba wentylatorow": [
+    "2x 140 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm + lnc (low-noise cable)"
+  ],
+  "predkosc obrotowa": [
+    "300 - 1200 obr./min (z lnc)",
+    "300 - 1500 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "self-stabilising oil-pressure bearing (sso)"
+  ],
+  "maksymalny poziom halasu": [
+    "24.6 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "82,5 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "150 x 140 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "tdp": [
+    "220 w"
+  ],
+  "maksymalna wysokosc pamieci ram": [
+    "41 mm"
+  ],
+  "dodatkowe informacje": [
+    "automatyczna regulacja predkosci wentylatorow"
+  ],
+  "wysokosc": [
+    "168 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "161 mm"
+  ],
+  "waga": [
+    "1320 g"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd"
+  ],
+  "gwarancja": [
+    "72 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "nh-d15"
+  ],
+  "kod x-kom": [
+    "260247"
+  ]
+}

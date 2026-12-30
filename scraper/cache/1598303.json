@@ -1,0 +1,96 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 50"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 5060"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16 (tryb x8)"
+  ],
+  "pamiec": [
+    "8 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr7"
+  ],
+  "szyna pamieci": [
+    "128 bit"
+  ],
+  "przepustowosc pamieci": [
+    "448 gb/s"
+  ],
+  "rzeczywiste taktowanie pamieci": [
+    "1750 mhz"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "2587 mhz"
+  ],
+  "rdzenie cuda": [
+    "3840"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "2"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1b - 1 szt.",
+    "displayport 2.1b - 3 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12 ultimate",
+    "opengl 4.6",
+    "vulkan rt apis",
+    "vulkan 1.4"
+  ],
+  "zlacze zasilania": [
+    "8 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "550 w"
+  ],
+  "pobor mocy": [
+    "145 w"
+  ],
+  "dlugosc": [
+    "221 mm"
+  ],
+  "szerokosc": [
+    "120 mm"
+  ],
+  "wysokosc": [
+    "42 mm"
+  ],
+  "format pcb": [
+    "atx"
+  ],
+  "liczba zajmowanych slotow": [
+    "2 slot"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja obslugi"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "zt-b50600f2-10m"
+  ],
+  "kod x-kom": [
+    "1598303"
+  ]
+}

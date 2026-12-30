@@ -1,0 +1,89 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 50"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 4",
+    "nvidia dlss 5"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 5080"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "16 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr7"
+  ],
+  "szyna pamieci": [
+    "256 bit"
+  ],
+  "przepustowosc pamieci": [
+    "960 gb/s"
+  ],
+  "taktowanie rdzenia": [
+    "2805 mhz"
+  ],
+  "rdzenie cuda": [
+    "10752"
+  ],
+  "liczba wentylatorow": [
+    "2"
+  ],
+  "podswietlenie": [
+    "tak"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1b - 1 szt.",
+    "displayport 2.1b - 3 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12",
+    "opengl 4.6"
+  ],
+  "zlacze zasilania": [
+    "16 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "850 w"
+  ],
+  "dlugosc": [
+    "330 mm"
+  ],
+  "szerokosc": [
+    "145 mm"
+  ],
+  "wysokosc": [
+    "65 mm"
+  ],
+  "format pcb": [
+    "atx"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja obslugi",
+    "wspornik",
+    "adapter pcie 16pin do 3x 8pin",
+    "magnetyczny backplate"
+  ],
+  "gwarancja": [
+    "48 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "gv-n5080aorus if-16gd"
+  ],
+  "kod x-kom": [
+    "1592489"
+  ]
+}

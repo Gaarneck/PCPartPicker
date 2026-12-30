@@ -1,0 +1,53 @@
+{
+  "seria": [
+    "beast rgb"
+  ],
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "64 gb (2x32 gb)"
+  ],
+  "pojemnosc kosci": [
+    "32 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "3600 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 18"
+  ],
+  "timingi": [
+    "cl17-17-17"
+  ],
+  "napiecie": [
+    "1,2 v"
+  ],
+  "obslugiwane profile oc": [
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "wysokosc z chlodzeniem": [
+    "41.2 mm"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "tak"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "kf436c18bb2ak2/64"
+  ],
+  "kod x-kom": [
+    "1220333"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "moc maksymalna": [
+    "350 w"
+  ],
+  "standard": [
+    "atx"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "nie dotyczy"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 1 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 1 szt.",
+    "molex 4-pin - 2 szt.",
+    "sata - 4 szt."
+  ],
+  "certyfikat": [
+    "80 plus"
+  ],
+  "zabezpieczenia": [
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "niemodularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "elementy montazowe"
+  ],
+  "wysokosc": [
+    "87 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "140 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ey7a003"
+  ],
+  "kod x-kom": [
+    "1236843"
+  ]
+}

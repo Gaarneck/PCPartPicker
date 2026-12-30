@@ -1,0 +1,78 @@
+{
+  "moc maksymalna": [
+    "1000 w"
+  ],
+  "standard": [
+    "sfx",
+    "atx 3.1"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 18+10 (28) pin - 1 szt.",
+    "cpu / pci-e (8) pin - 4 szt.",
+    "pci-e 5.0 12+4 (16) pin - 1 szt",
+    "sata / molex (6) pin - 3 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 3 szt.",
+    "pci-e 5.1 12v-2x6 (16) pin - 1 szt.",
+    "molex 4-pin - 2 szt.",
+    "sata - 5 szt."
+  ],
+  "sprawnosc": [
+    "91-93% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "certyfikat": [
+    "80 plus platinum"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "92 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "funkcja niskiego poziomu halasu",
+    "tryb zerorpm",
+    "wentylator z lozyskiem hydraulicznym"
+  ],
+  "dolaczone akcesoria": [
+    "adapter sfx na atx",
+    "kabel zasilajacy",
+    "elementy montazowe"
+  ],
+  "wysokosc": [
+    "63,5 mm"
+  ],
+  "szerokosc": [
+    "125 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "neli-041/g9p.sp1000p.b000.eu"
+  ],
+  "kod x-kom": [
+    "1476709"
+  ]
+}

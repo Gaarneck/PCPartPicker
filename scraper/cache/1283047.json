@@ -1,0 +1,69 @@
+{
+  "typ obudowy": [
+    "mini tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "microatx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx",
+    "sfx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "3 x 2,5\"",
+    "1 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "4"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "363 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "164 mm"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt."
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "czarno - pomaranczowy"
+  ],
+  "wysokosc": [
+    "295 mm"
+  ],
+  "szerokosc": [
+    "186 mm"
+  ],
+  "glebokosc": [
+    "370 mm"
+  ],
+  "waga": [
+    "5,0 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "gejp-014 // z20 black-orange"
+  ],
+  "kod x-kom": [
+    "1283047"
+  ]
+}

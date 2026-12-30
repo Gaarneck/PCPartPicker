@@ -1,0 +1,123 @@
+{
+  "chlodzenie sekcji zasilania radiatorem": [
+    "nie"
+  ],
+  "kompatybilnosc z dyskami ssd m.2 z radiatorem": [
+    "tak - brak kolizji"
+  ],
+  "rodzaj chlodzenia chipsetu plyty glownej": [
+    "pasywny"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "gniazdo procesora": [
+    "socket am5"
+  ],
+  "chipset": [
+    "amd a620"
+  ],
+  "architektura procesora": [
+    "zen 4 (5 generacja)"
+  ],
+  "typ obslugiwanej pamieci": [
+    "ddr5-5200 mhz",
+    "ddr5-5000 mhz",
+    "ddr5-4800 mhz"
+  ],
+  "typ obslugiwanej pamieci oc": [
+    "ddr5-8000 mhz",
+    "ddr5-7800 mhz",
+    "ddr5-7600 mhz",
+    "ddr5-7200 mhz",
+    "ddr5-7000 mhz",
+    "ddr5-6800 mhz",
+    "ddr5-6600 mhz",
+    "ddr5-6400 mhz",
+    "ddr5-6200 mhz",
+    "ddr5-6000 mhz",
+    "ddr5-5800 mhz",
+    "ddr5-5600 mhz",
+    "ddr5-5400 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "2 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "96 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 pcie nvme 4.0 x4 - 2 szt.",
+    "pcie 4.0 x16 - 1 szt.",
+    "pcie 3.0 x1 - 2 szt.",
+    "pci - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 2.0 - 2 szt.",
+    "zlacze com - 1 szt.",
+    "zlacze lpt - 1 szt.",
+    "front panel audio",
+    "zlacze wentylatora cpu 4 pin - 1 szt.",
+    "zlacze wentylatora sys/cha - 2 szt.",
+    "zlacze zasilania 8 pin - 1 szt.",
+    "zlacze zasilania 24 pin - 1 szt.",
+    "zlacze modulu tpm - 1 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "dvi-d - 1 szt.",
+    "vga (d-sub) - 1 szt.",
+    "hdmi - 1 szt.",
+    "displayport - 1 szt.",
+    "rj45 (lan) 1 gbps - 1 szt.",
+    "usb 3.2 gen. 2 type-c - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 3.2 gen. 2 - 1 szt.",
+    "usb 2.0 - 3 szt.",
+    "ps/2 klawiatura/mysz - 1 szt.",
+    "audio jack - 3 szt.",
+    "com - 1 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 10"
+  ],
+  "obsluga wielu kart graficznych": [
+    "nie"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "tak"
+  ],
+  "uklad audio": [
+    "realtek hd audio"
+  ],
+  "lacznosc bezprzewodowa": [
+    "nie"
+  ],
+  "format": [
+    "matx"
+  ],
+  "szerokosc": [
+    "224 mm"
+  ],
+  "wysokosc": [
+    "244 mm"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja obslugi",
+    "kabel sata - 2 szt.",
+    "elementy montazowe m.2 - 2 szt."
+  ],
+  "kolor": [
+    "zielony"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod x-kom": [
+    "1243670"
+  ]
+}

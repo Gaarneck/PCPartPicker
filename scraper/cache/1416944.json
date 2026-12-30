@@ -1,0 +1,59 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "5100 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "3200 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "wspolczynnik tbw": [
+    "250 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia ecc",
+    "technologia ldpc",
+    "technologia s.m.a.r.t.",
+    "technologia trim"
+  ],
+  "kolor": [
+    "czarno - niebieski"
+  ],
+  "wysokosc": [
+    "4 mm"
+  ],
+  "szerokosc": [
+    "80 mm"
+  ],
+  "glebokosc": [
+    "22 mm"
+  ],
+  "waga": [
+    "6,6 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "m280cs2241-1tb-rb"
+  ],
+  "kod x-kom": [
+    "1416944"
+  ]
+}

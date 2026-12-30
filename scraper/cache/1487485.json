@@ -1,0 +1,53 @@
+{
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "3200 mhz (pc4-25600)"
+  ],
+  "szybkosc transferu": [
+    "3200 mt/s"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 22"
+  ],
+  "timingi": [
+    "cl22-22-22"
+  ],
+  "napiecie": [
+    "1,2 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "wysokosc z chlodzeniem": [
+    "31.25 mm"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "zielono - czarny"
+  ],
+  "gwarancja": [
+    "dozytownia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "kvr32n22s8/16"
+  ],
+  "kod x-kom": [
+    "1487485"
+  ]
+}

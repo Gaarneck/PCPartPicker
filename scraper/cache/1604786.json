@@ -1,0 +1,49 @@
+{
+  "pojemnosc": [
+    "24000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "512 mb"
+  ],
+  "predkosc obrotowa": [
+    "7200 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "190 mb/s"
+  ],
+  "dodatkowe informacje": [
+    "technologia ncq",
+    "technologia s.m.a.r.t.",
+    "technologia zapisu cmr",
+    "zaawansowane formatowanie (af)",
+    "600 000 cykli start/stop",
+    "limit obciazenia: 120 tb/rok"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,85 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "695 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "st24000dm001"
+  ],
+  "kod x-kom": [
+    "1604786"
+  ]
+}

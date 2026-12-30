@@ -1,0 +1,41 @@
+{
+  "pojemnosc": [
+    "32000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "512 mb"
+  ],
+  "niezawodnosc mtbf": [
+    "2 500 000 godz"
+  ],
+  "dodatkowe informacje": [
+    "czujnik wstrzasow"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,85 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "695 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "st32000ve000"
+  ],
+  "kod x-kom": [
+    "1480168"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "775",
+    "1156",
+    "1155",
+    "1150",
+    "1151"
+  ],
+  "rozmiar radiatora": [
+    "87,2 x 85,2 x 29,5 mm"
+  ],
+  "material radiatora": [
+    "aluminium + miedz"
+  ],
+  "liczba wentylatorow": [
+    "1x 74 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "600 - 3000 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "hydro-dynamic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "28.71 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "33,5 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "74 x 74 x 15 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.19 a"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "zywotnosc mtbf": [
+    "50000 h"
+  ],
+  "dodatkowe informacje": [
+    "automatyczna regulacja predkosci wentylatorow"
+  ],
+  "wysokosc": [
+    "29.5 mm"
+  ],
+  "szerokosc": [
+    "87.2 mm"
+  ],
+  "glebokosc": [
+    "85,2 mm"
+  ],
+  "waga": [
+    "220 g"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "instrukcja instalacji",
+    "srubki montazowe"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ak-cce-7106hp"
+  ],
+  "kod x-kom": [
+    "600090"
+  ]
+}

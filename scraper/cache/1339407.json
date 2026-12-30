@@ -1,0 +1,38 @@
+{
+  "pojemnosc": [
+    "8000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "512 mb"
+  ],
+  "predkosc obrotowa": [
+    "7200 obr./min"
+  ],
+  "niezawodnosc mtbf": [
+    "2 000 000 godz."
+  ],
+  "kolor": [
+    "czarno - srebrny"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "waga": [
+    "730 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "mg10ada800e"
+  ],
+  "kod x-kom": [
+    "1339407"
+  ]
+}

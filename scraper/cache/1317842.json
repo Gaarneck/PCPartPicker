@@ -1,0 +1,91 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "podswietlane wentylatory"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "m-atx",
+    "itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "420 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "180 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "7"
+  ],
+  "opcje montazu wentylatorow": [
+    "3x 120/140 mm (przod)",
+    "1x 120/140 mm (tyl)",
+    "3x 120/140 mm (gora)"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "4"
+  ],
+  "zainstalowane wentylatory": [
+    "3x 120 mm (przod) - podswietlenie argb",
+    "1x 120 mm (tyl) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset",
+    "kontroler argb"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb typu-c - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "montaz zasilacza na dole obudowy"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych",
+    "kontroler rgb"
+  ],
+  "wysokosc": [
+    "520 mm"
+  ],
+  "szerokosc": [
+    "445 mm"
+  ],
+  "glebokosc": [
+    "235 mm"
+  ],
+  "waga": [
+    "9,8 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "hydrav1-black"
+  ],
+  "kod x-kom": [
+    "1317842"
+  ]
+}

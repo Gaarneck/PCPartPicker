@@ -1,0 +1,114 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "xl-atx",
+    "eatx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "4 x 2,5\"",
+    "1 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "8"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "495 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "190 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "10"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120/140 mm (tyl)",
+    "3x 120/140 mm (gora)",
+    "3x 120/140 mm (dol)",
+    "3x 120/140 mm (prawy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 140 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 140 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 420 mm (gora) - chlodnica",
+    "1 x 120 mm (dol) - chlodnica",
+    "1 x 140 mm (dol) - chlodnica",
+    "1 x 240 mm (dol) - chlodnica",
+    "1 x 280 mm (dol) - chlodnica",
+    "1 x 360 mm (dol) - chlodnica",
+    "1 x 420 mm (dol) - chlodnica",
+    "1 x 120 mm (prawy bok) - chlodnica",
+    "1 x 140 mm (prawy bok) - chlodnica",
+    "1 x 240 mm (prawy bok) - chlodnica",
+    "1 x 280 mm (prawy bok) - chlodnica",
+    "1 x 360 mm (prawy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt"
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "otwor wspomagajacy montaz chlodzenia na procesor",
+    "filtry antykurzowe",
+    "kontroler / hub wentylatorow",
+    "podkladki antywibracyjne",
+    "mozliwosc ustawienia w poziomie"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "484 mm"
+  ],
+  "szerokosc": [
+    "327 mm"
+  ],
+  "glebokosc": [
+    "532 mm"
+  ],
+  "waga": [
+    "15,3 kg"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bgw70"
+  ],
+  "kod x-kom": [
+    "1264427"
+  ]
+}

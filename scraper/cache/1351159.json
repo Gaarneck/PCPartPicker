@@ -1,0 +1,59 @@
+{
+  "przeznaczenie produktu": [
+    "gaming",
+    "pc"
+  ],
+  "pojemnosc": [
+    "2000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 3.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "2100 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "1900 mb/s"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "2 000 000 godz."
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia ldpc",
+    "technologia s.m.a.r.t.",
+    "technologia trim"
+  ],
+  "kolor": [
+    "czarno - niebieski"
+  ],
+  "wysokosc": [
+    "4 mm"
+  ],
+  "szerokosc": [
+    "80 mm"
+  ],
+  "glebokosc": [
+    "22 mm"
+  ],
+  "waga": [
+    "6,6 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "m280cs1030-2tb-rb"
+  ],
+  "kod x-kom": [
+    "1351159"
+  ]
+}

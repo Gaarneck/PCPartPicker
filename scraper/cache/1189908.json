@@ -1,0 +1,54 @@
+{
+  "pojemnosc": [
+    "4000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "256 mb"
+  ],
+  "predkosc obrotowa": [
+    "5900 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "180 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "technologia raid",
+    "technologia zapisu cmr",
+    "zgodnosc z systemami nvr i dvr",
+    "seagate rescue services (uslugi odzyskiwania danych)",
+    "czujnik wstrzasow"
+  ],
+  "kolor": [
+    "czarno - srebrny"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,6 mm"
+  ],
+  "glebokosc": [
+    "146,99 mm"
+  ],
+  "waga": [
+    "490 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "st4000vx016"
+  ],
+  "kod x-kom": [
+    "1189908"
+  ]
+}

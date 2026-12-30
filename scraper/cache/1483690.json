@@ -1,0 +1,79 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "2011",
+    "2066",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "140 x 132 x 165 mm"
+  ],
+  "material radiatora": [
+    "miedz + nikiel"
+  ],
+  "cieplowody": [
+    "6 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "1x 120 mm + 1x 140 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "do 1500 obr./min",
+    "do 1850 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "fluid dynamic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "25.6 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "82 cfm",
+    "77,8 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 28 mm",
+    "140 x 140 x 27 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm",
+    "9-pin usb 2.0 (lcd)"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "dodatkowe informacje": [
+    "wyswietlacz lcd"
+  ],
+  "wysokosc": [
+    "165 mm"
+  ],
+  "szerokosc": [
+    "132 mm"
+  ],
+  "glebokosc": [
+    "168 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "peerless assassin 140 digital white"
+  ],
+  "kod x-kom": [
+    "1483690"
+  ]
+}

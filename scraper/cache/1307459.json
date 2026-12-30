@@ -1,0 +1,98 @@
+{
+  "budowa sekcji zasilania": [
+    "16+2+2"
+  ],
+  "chlodzenie sekcji zasilania radiatorem": [
+    "tak (w pelni chlodzona sekcja zasilania aluminiowym radiatorem)"
+  ],
+  "kompatybilnosc z dyskami ssd m.2 z radiatorem": [
+    "nie"
+  ],
+  "rodzaj chlodzenia chipsetu plyty glownej": [
+    "pasywny"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "intel core ultra 2"
+  ],
+  "gniazdo procesora": [
+    "socket 1851"
+  ],
+  "chipset": [
+    "intel b860"
+  ],
+  "architektura procesora": [
+    "arrow lake (15 generacja)"
+  ],
+  "typ obslugiwanej pamieci": [
+    "ddr5-9066 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "4 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "256 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 - 4 szt.",
+    "pcie 5.0 x16 - 1 szt.",
+    "usb 3.2 gen. 2 - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 2.0 - 2 szt.",
+    "zlacze wentylatora cpu 4 pin - 2 szt.",
+    "zlacze wentylatora sys/cha - 2 szt.",
+    "zlacze pompy aio - 1 szt.",
+    "zlacze zasilania 8 pin - 2 szt.",
+    "zlacze zasilania 24 pin - 1 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "hdmi - 1 szt.",
+    "displayport - 1 szt.",
+    "usb 3.2 gen. 1 type-c - 1 szt.",
+    "usb 3.2 gen. 1 - 5 szt.",
+    "usb 3.2 gen. 2 - 1 szt.",
+    "usb 2.0 - 4 szt.",
+    "thunderbolt 4 - 1 szt.",
+    "audio jack - 2 szt.",
+    "s/pdif - 1 szt.",
+    "zlacze anteny wi-fi - 2 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 5",
+    "raid 10"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "tak"
+  ],
+  "uklad audio": [
+    "realtek alc1220p"
+  ],
+  "lacznosc bezprzewodowa": [
+    "wi-fi 7 (802.11 be)",
+    "bluetooth"
+  ],
+  "format": [
+    "matx"
+  ],
+  "szerokosc": [
+    "244 mm"
+  ],
+  "wysokosc": [
+    "244 mm"
+  ],
+  "dolaczone akcesoria": [
+    "antena wi-fi 2.4/5 ghz  - 2 szt.",
+    "kabel sata - 2 szt."
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod x-kom": [
+    "1307459"
+  ]
+}

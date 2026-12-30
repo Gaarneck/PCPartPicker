@@ -1,0 +1,44 @@
+{
+  "rodzaj pamieci": [
+    "ddr3 sodimm"
+  ],
+  "pojemnosc calkowita": [
+    "8 gb (1x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "1333 mhz (pc3-10600)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 9"
+  ],
+  "timingi": [
+    "cl9-9-9-24"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "afsd38ak1p"
+  ],
+  "kod x-kom": [
+    "1540327"
+  ]
+}

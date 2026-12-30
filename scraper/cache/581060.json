@@ -1,0 +1,53 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "960 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "555 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "540 mb/s"
+  ],
+  "odczyt losowy": [
+    "81,000 iops"
+  ],
+  "zapis losowy": [
+    "88,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "odpornosc na wibracje i upadki"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "waga": [
+    "45 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ltc10z960gg8"
+  ],
+  "kod x-kom": [
+    "581060"
+  ]
+}

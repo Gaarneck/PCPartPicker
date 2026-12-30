@@ -1,0 +1,69 @@
+{
+  "moc maksymalna": [
+    "650 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 2 szt.",
+    "pci-e 5.1 12v-2x6 (16) pin - 1 szt.",
+    "molex 4-pin - 1 szt.",
+    "sata - 5 szt."
+  ],
+  "sprawnosc": [
+    "91-93% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "certyfikat": [
+    "cybenetics platinum",
+    "80 plus gold"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)"
+  ],
+  "typ okablowania": [
+    "niemodularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "automatyczna kontrola wentylatora",
+    "wentylator z lozyskiem hydraulicznym",
+    "mtbf> 80 000 godzin"
+  ],
+  "dolaczone akcesoria": [
+    "kabel zasilajacy",
+    "elementy montazowe",
+    "opaska zaciskowa - 3 szt."
+  ],
+  "wysokosc": [
+    "87 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "140 mm"
+  ],
+  "gwarancja": [
+    "84 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ey7a019"
+  ],
+  "kod x-kom": [
+    "1534416"
+  ]
+}

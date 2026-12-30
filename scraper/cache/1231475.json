@@ -1,0 +1,56 @@
+{
+  "pojemnosc": [
+    "2000 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "560 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "520 mb/s"
+  ],
+  "odczyt losowy": [
+    "87,000 iops"
+  ],
+  "zapis losowy": [
+    "83,000 iops"
+  ],
+  "wspolczynnik tbw": [
+    "1300 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy"
+  ],
+  "kolor": [
+    "czarno - czerwony"
+  ],
+  "wysokosc": [
+    "7,1 mm"
+  ],
+  "szerokosc": [
+    "70 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "waga": [
+    "35 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "wds200t2r0a"
+  ],
+  "kod x-kom": [
+    "1231475"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "pojemnosc": [
+    "20000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "512 mb"
+  ],
+  "predkosc obrotowa": [
+    "7200 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "281 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "2 500 000 godz"
+  ],
+  "dodatkowe informacje": [
+    "zgodnosc z systemami nas",
+    "zabezpieczenie przed utrata zasilania"
+  ],
+  "kolor": [
+    "srebrny"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,85 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "720 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "hat5310-20t"
+  ],
+  "kod x-kom": [
+    "1319049"
+  ]
+}

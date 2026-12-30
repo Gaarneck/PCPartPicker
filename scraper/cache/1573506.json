@@ -1,0 +1,100 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "445 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "160 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "10"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm (tyl)",
+    "3x 120 mm lub 2x 140 mm (gora)",
+    "3x 120 mm (dol)",
+    "3x 120 mm lub 2x 140 mm (prawy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 360 mm (dol) - chlodnica",
+    "1 x 280 mm (prawy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "4"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 120 mm (tyl)",
+    "3x 120 mm (prawy bok) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "kontroler led",
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb typu-c - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt.",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "otwor wspomagajacy montaz chlodzenia na procesor",
+    "wyswietlacz led/lcd",
+    "czujniki temperatury",
+    "dwukomorowa konstrukcja",
+    "mozliwosc pionowego montazu karty graficznej"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "398 mm"
+  ],
+  "szerokosc": [
+    "285 mm"
+  ],
+  "glebokosc": [
+    "460 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "poc0000343"
+  ],
+  "kod x-kom": [
+    "1573506"
+  ]
+}

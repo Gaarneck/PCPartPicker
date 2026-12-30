@@ -1,0 +1,71 @@
+{
+  "seria karty graficznej": [
+    "nvidia rtx pro"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 4"
+  ],
+  "uklad graficzny": [
+    "rtx pro 4500"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "32 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr7"
+  ],
+  "szyna pamieci": [
+    "256 bit"
+  ],
+  "przepustowosc pamieci": [
+    "800 gb/s"
+  ],
+  "efektywne taktowanie pamieci": [
+    "25000 mhz"
+  ],
+  "taktowanie rdzenia": [
+    "1215 mhz"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "2415 mhz"
+  ],
+  "rdzenie cuda": [
+    "10496"
+  ],
+  "typ chlodzenia": [
+    "pasywne"
+  ],
+  "liczba wentylatorow": [
+    "0"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "zlacze zasilania": [
+    "16 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "450 w"
+  ],
+  "szerokosc": [
+    "112 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kolor": [
+    "zloty"
+  ],
+  "kod producenta": [
+    "900-2g147-0000-000"
+  ],
+  "kod x-kom": [
+    "1602887"
+  ]
+}

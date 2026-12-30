@@ -1,0 +1,47 @@
+{
+  "seria": [
+    "ripjaws"
+  ],
+  "rodzaj pamieci": [
+    "ddr5 sodimm"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "szybkosc transferu": [
+    "5600 mt/s"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 40"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "obslugiwane profile oc": [
+    "intel xmp"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "f5-5600s4040a16gx1-rs"
+  ],
+  "kod x-kom": [
+    "1539664"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "moc maksymalna": [
+    "650 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "cpu / pci-e (8) pin - 1 szt.",
+    "sata / molex (6) pin - 3 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "eps12v 4+4 (8) - 2 szt.",
+    "pci-e 2.0 6+2 (8) pin - 2 szt.",
+    "pci-e 5.1 12v-2x6 (16) pin - 1 szt.",
+    "molex 4-pin - 3 szt.",
+    "sata - 6 szt."
+  ],
+  "certyfikat": [
+    "80 plus bronze"
+  ],
+  "zabezpieczenia": [
+    "automatyczna kontrola obrotow wentylatora (afc)",
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "pol modularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "kabel zasilajacy",
+    "elementy montazowe"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "140 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bpx-650-c"
+  ],
+  "kod x-kom": [
+    "1484010"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "obsluga ray tracingu": [
+    "nie"
+  ],
+  "uklad graficzny": [
+    "geforce gt 710"
+  ],
+  "pamiec": [
+    "2 gb"
+  ],
+  "rodzaj pamieci": [
+    "ddr3"
+  ],
+  "szyna pamieci": [
+    "64 bit"
+  ],
+  "efektywne taktowanie pamieci": [
+    "1600 mhz"
+  ],
+  "taktowanie rdzenia": [
+    "954 mhz"
+  ],
+  "typ chlodzenia": [
+    "pasywne"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi - 1 szt.",
+    "dvi - 1 szt.",
+    "vga (d-sub) - 1 szt."
+  ],
+  "obslugiwane biblioteki": [
+    "opengl 4.4"
+  ],
+  "zlacze zasilania": [
+    "brak"
+  ],
+  "rekomendowana moc zasilacza": [
+    "300 w"
+  ],
+  "pobor mocy": [
+    "19 w"
+  ],
+  "dlugosc": [
+    "146 mm"
+  ],
+  "szerokosc": [
+    "69 mm"
+  ],
+  "wysokosc": [
+    "19 mm"
+  ],
+  "dolaczone akcesoria": [
+    "niskoprofilowa oslona tylnych portow (sledz low-profile)"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "gt 710 2gd3h lp"
+  ],
+  "kod x-kom": [
+    "285436"
+  ]
+}

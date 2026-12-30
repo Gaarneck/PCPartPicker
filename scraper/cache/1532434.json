@@ -1,0 +1,90 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1366",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "2011",
+    "am3",
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium + miedz"
+  ],
+  "cieplowody": [
+    "6 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "600 - 2000 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "fluid dynamic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "32 db"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4 pin pwm + 3 pin argb"
+  ],
+  "napiecie zasilajace": [
+    "12 v",
+    "5 v"
+  ],
+  "prad zasilajacy": [
+    "0,2 a"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "zywotnosc mtbf": [
+    "60000 h"
+  ],
+  "tdp": [
+    "230 w"
+  ],
+  "wysokosc": [
+    "164 mm"
+  ],
+  "szerokosc": [
+    "132 mm"
+  ],
+  "glebokosc": [
+    "153 mm"
+  ],
+  "waga": [
+    "900 g"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd",
+    "instrukcja instalacji",
+    "dwa wentylatory",
+    "srubki montazowe"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    " x-ac-therproduob6"
+  ],
+  "kod x-kom": [
+    "1532434"
+  ]
+}

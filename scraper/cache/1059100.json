@@ -1,0 +1,50 @@
+{
+  "pojemnosc": [
+    "4000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "256 mb"
+  ],
+  "predkosc obrotowa": [
+    "5400 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "202 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "technologia zapisu cmr",
+    "zgodnosc z systemami nas",
+    "seagate rescue services (uslugi odzyskiwania danych)",
+    "zwiekszona odpornosc na drgania"
+  ],
+  "wysokosc": [
+    "20,2 mm"
+  ],
+  "szerokosc": [
+    "101,85 mm"
+  ],
+  "glebokosc": [
+    "146,99 mm"
+  ],
+  "waga": [
+    "490 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "st4000vn006"
+  ],
+  "kod x-kom": [
+    "1059100"
+  ]
+}

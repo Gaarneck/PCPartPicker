@@ -1,0 +1,117 @@
+{
+  "budowa sekcji zasilania": [
+    "8"
+  ],
+  "chlodzenie sekcji zasilania radiatorem": [
+    "tak (czesciowo chlodzona sekcja zasilania aluminiowym radiatorem)"
+  ],
+  "kompatybilnosc z dyskami ssd m.2 z radiatorem": [
+    "tak - brak kolizji"
+  ],
+  "rodzaj chlodzenia chipsetu plyty glownej": [
+    "pasywny"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "gniazdo procesora": [
+    "socket am4"
+  ],
+  "chipset": [
+    "amd b550"
+  ],
+  "architektura procesora": [
+    "zen 3 (4 generacja)",
+    "zen 2 (3 generacja)"
+  ],
+  "typ obslugiwanej pamieci": [
+    "ddr4-3200 mhz",
+    "ddr4-2933 mhz",
+    "ddr4-2666 mhz",
+    "ddr4-2600 mhz",
+    "ddr4-2133 mhz"
+  ],
+  "typ obslugiwanej pamieci oc": [
+    "ddr4-4533 mhz",
+    "ddr4-4466 mhz",
+    "ddr4-4400 mhz",
+    "ddr4-4333 mhz",
+    "ddr4-4266 mhz",
+    "ddr4-4200 mhz",
+    "ddr4-4133 mhz",
+    "ddr4-4000 mhz",
+    "ddr4-3866 mhz",
+    "ddr4-3800 mhz",
+    "ddr4-3733 mhz",
+    "ddr4-3600 mhz",
+    "ddr4-3466 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "4 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "128 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 6 szt.",
+    "m.2 - 2 szt.",
+    "m.2 (wi-fi) - 1 szt.",
+    "pcie 4.0 x16 - 1 szt.",
+    "pcie 3.0 x16 - 1 szt.",
+    "pcie 3.0 x1 - 2 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 2.0 - 2 szt.",
+    "zlacze com - 1 szt.",
+    "front panel audio"
+  ],
+  "zewnetrzne zlacza": [
+    "hdmi - 1 szt.",
+    "rj45 (lan) - 1 szt.",
+    "usb 3.2 gen. 1 - 6 szt.",
+    "ps/2 klawiatura/mysz - 1 szt.",
+    "audio jack - 3 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 10"
+  ],
+  "obsluga wielu kart graficznych": [
+    "amd crossfirex"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "tak"
+  ],
+  "uklad audio": [
+    "realtek alc1200"
+  ],
+  "lacznosc bezprzewodowa": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "wake-on-lan",
+    "brak kompatybilnosci z amd ryzen 5 3400g i amd ryzen 3 3200g",
+    "kompatybilnosc z procesorami amd zen 2"
+  ],
+  "format": [
+    "atx"
+  ],
+  "szerokosc": [
+    "244 mm"
+  ],
+  "wysokosc": [
+    "305 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod x-kom": [
+    "569381"
+  ]
+}

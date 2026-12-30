@@ -1,0 +1,101 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx",
+    "mini-dtx",
+    "eatx",
+    "dtx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "4 x 2,5\"",
+    "4 x 3,5\"/2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "8"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "450 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "190 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "6"
+  ],
+  "opcje montazu wentylatorow": [
+    "2x 200 mm (przod)",
+    "1x 120/140 mm (tyl)",
+    "3x 120/140 mm (gora)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 140 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 420 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "3"
+  ],
+  "zainstalowane wentylatory": [
+    "2x 200 mm (przod)",
+    "1x 140 mm (tyl)"
+  ],
+  "przyciski i regulatory": [
+    "kontroler wentylatorow",
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 2 szt.",
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 1 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "material": [
+    "drewno",
+    "stal",
+    "szklo"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "560 mm"
+  ],
+  "szerokosc": [
+    "245 mm"
+  ],
+  "glebokosc": [
+    "593 mm"
+  ],
+  "waga": [
+    "15,8 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "90dc00j0-b09030"
+  ],
+  "kod x-kom": [
+    "1604039"
+  ]
+}

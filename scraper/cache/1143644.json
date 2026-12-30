@@ -1,0 +1,39 @@
+{
+  "moc maksymalna": [
+    "1000 w"
+  ],
+  "standard": [
+    "atx"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 5.0 12+4 (16) pin - 1 szt",
+    "pci-e 2.0 6+2 (8) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 4 szt.",
+    "molex 4-pin - 8 szt.",
+    "sata - 8 szt.",
+    "usb-c - 1 szt."
+  ],
+  "sprawnosc": [
+    "92% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "certyfikat": [
+    "80 plus platinum"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "cp-9020259-eu"
+  ],
+  "kod x-kom": [
+    "1143644"
+  ]
+}

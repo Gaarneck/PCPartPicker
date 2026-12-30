@@ -1,0 +1,102 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "m-atx",
+    "mini-itx",
+    "eatx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "3 x 2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "425 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "178 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "11"
+  ],
+  "opcje montazu wentylatorow": [
+    "3x 120/140 mm (przod)",
+    "1x 120 mm (tyl)",
+    "3x 120/140 mm (gora)",
+    "2x 120 mm (dol)",
+    "2x 120 mm (lewy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 240 mm (przod) - chlodnica",
+    "1 x 280 mm (przod) - chlodnica",
+    "1 x 360 mm (przod) - chlodnica",
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "4"
+  ],
+  "zainstalowane wentylatory": [
+    "3x 140 mm (przod) - podswietlenie rgb",
+    "1x 140 mm (tyl) - podswietlenie rgb"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 1 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "material": [
+    "stal spcc"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "montaz zasilacza na dole obudowy"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych",
+    "kontroler rgb"
+  ],
+  "wysokosc": [
+    "450 mm"
+  ],
+  "szerokosc": [
+    "238 mm"
+  ],
+  "glebokosc": [
+    "440 mm"
+  ],
+  "waga": [
+    "8 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "gs-03b-op"
+  ],
+  "kod x-kom": [
+    "1322571"
+  ]
+}

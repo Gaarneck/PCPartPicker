@@ -1,0 +1,74 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851"
+  ],
+  "rozmiar radiatora": [
+    "282 x 120 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "600 - 2400 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "hydraulic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "38 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "72 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "3-pin",
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "maksymalna wysokosc pamieci ram": [
+    "bez ograniczen"
+  ],
+  "wysokosc": [
+    "27 mm"
+  ],
+  "szerokosc": [
+    "120 mm"
+  ],
+  "glebokosc": [
+    "282 mm"
+  ],
+  "waga": [
+    "1410 g"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "r-lp240-bkmsnc-g-1"
+  ],
+  "kod x-kom": [
+    "1339363"
+  ]
+}

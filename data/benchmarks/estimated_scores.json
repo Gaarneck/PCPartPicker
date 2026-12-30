@@ -1,0 +1,12 @@
+[
+  {
+    "chip": "AMD Ryzen 5 7400",
+    "score": 188,
+    "reason": "Ryzen 5 7500F (199.6) has the same cores and cache; boost clock 4.7 instead of 5.0 GHz"
+  },
+  {
+    "chip": "Intel Pentium G7400",
+    "score": 46,
+    "reason": "Core i3-12100F (106.8) has the same architecture; half of the cores, 3.7 instead of 4.3 GHz"
+  }
+]

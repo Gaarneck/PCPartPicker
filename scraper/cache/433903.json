@@ -1,0 +1,91 @@
+{
+  "typ obudowy": [
+    "mini tower"
+  ],
+  "panel boczny": [
+    "metal"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "microatx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "1 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na zewnetrzne dyski/napedy": [
+    "1 x 3,5''",
+    "2 x 5,25''"
+  ],
+  "miejsca na karty rozszerzen": [
+    "4"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "340 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "140 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "2"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 80/90/120 mm (przod)",
+    "1x 80/90/120 mm (tyl)"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 2 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt.",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "material": [
+    "stal secc 0,5 mm",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "otwor wspomagajacy montaz chlodzenia na procesor",
+    "beznarzedziowy montaz napedow",
+    "beznarzedziowy montaz dyskow",
+    "zainstalowany zasilacz"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "352 mm"
+  ],
+  "szerokosc": [
+    "180 mm"
+  ],
+  "glebokosc": [
+    "425 mm"
+  ],
+  "waga": [
+    "5,5 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "ct-01b-350gpb"
+  ],
+  "kod x-kom": [
+    "433903"
+  ]
+}

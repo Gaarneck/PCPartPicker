@@ -1,0 +1,71 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "394 x 120 x 40 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "400 - 2400 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "magnetic dome bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "36 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "69,9 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "360 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "icue link"
+  ],
+  "podswietlenie": [
+    "rgb"
+  ],
+  "dodatkowe informacje": [
+    "ekran ips"
+  ],
+  "wysokosc": [
+    "40 mm"
+  ],
+  "szerokosc": [
+    "120 mm"
+  ],
+  "glebokosc": [
+    "394 mm"
+  ],
+  "waga": [
+    "2,14 kg"
+  ],
+  "dolaczone akcesoria": [
+    "trzy wentylatory"
+  ],
+  "gwarancja": [
+    "72 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "cw-9061058-ww"
+  ],
+  "kod x-kom": [
+    "1603104"
+  ]
+}

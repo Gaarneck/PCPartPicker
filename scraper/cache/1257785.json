@@ -1,0 +1,59 @@
+{
+  "moc maksymalna": [
+    "1000 w"
+  ],
+  "standard": [
+    "sfx",
+    "atx 3.1"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 20+4 (24) pin - 1 szt.",
+    "cpu / pci-e (8) pin - 6 szt.",
+    "sata / molex (6) pin - 3 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 4 szt.",
+    "pci-e 5.1 12v-2x6 (16) pin - 1 szt.",
+    "molex 4-pin - 3 szt.",
+    "sata - 8 szt."
+  ],
+  "certyfikat": [
+    "80 plus platinum"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "92 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "63,5 mm"
+  ],
+  "szerokosc": [
+    "125 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "gwarancja": [
+    "84 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "cp-9020257-eu"
+  ],
+  "kod x-kom": [
+    "1257785"
+  ]
+}

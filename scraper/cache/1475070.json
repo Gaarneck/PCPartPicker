@@ -1,0 +1,108 @@
+{
+  "typ obudowy": [
+    "full tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "podswietlane wentylatory"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "itx",
+    "eatx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "4 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "8"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "440 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "180 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "13"
+  ],
+  "opcje montazu wentylatorow": [
+    "2x 120/140 mm (tunel zasilacza)",
+    "2x 140 mm (tyl)",
+    "3x 120 mm (tyl)",
+    "3x 120/140 mm (dol)",
+    "3x 140 mm (lewy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 140 mm (tyl) - chlodnica",
+    "2 x 240 mm (tyl) - chlodnica",
+    "1 x 280 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 120 mm (dol) - chlodnica",
+    "1 x 240 mm (dol) - chlodnica",
+    "1 x 280 mm (dol) - chlodnica",
+    "1 x 360 mm (dol) - chlodnica",
+    "1 x 420 mm (dol) - chlodnica",
+    "1 x 120 mm (lewy bok) - chlodnica",
+    "1 x 240 mm (lewy bok) - chlodnica",
+    "1 x 280 mm (lewy bok) - chlodnica",
+    "1 x 360 mm (lewy bok) - chlodnica",
+    "1 x 420 mm (lewy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "5"
+  ],
+  "zainstalowane wentylatory": [
+    "3x 140 mm (przod) - podswietlenie argb",
+    "2x 140 mm (tyl) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt"
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "beznarzedziowy montaz dyskow"
+  ],
+  "wysokosc": [
+    "548 mm"
+  ],
+  "szerokosc": [
+    "245 mm"
+  ],
+  "glebokosc": [
+    "491 mm"
+  ],
+  "waga": [
+    "11,9 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "at-space-xl-5f-argb-20"
+  ],
+  "kod x-kom": [
+    "1475070"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "budowa sekcji zasilania": [
+    "10+3"
+  ],
+  "chlodzenie sekcji zasilania radiatorem": [
+    "tak (w pelni chlodzona sekcja zasilania aluminiowym radiatorem)"
+  ],
+  "kompatybilnosc z dyskami ssd m.2 z radiatorem": [
+    "nie"
+  ],
+  "rodzaj chlodzenia chipsetu plyty glownej": [
+    "pasywny"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "gniazdo procesora": [
+    "socket am4"
+  ],
+  "chipset": [
+    "amd b550"
+  ],
+  "architektura procesora": [
+    "zen 3 (4 generacja)",
+    "zen 2 (3 generacja)"
+  ],
+  "typ obslugiwanej pamieci": [
+    "ddr4-3200 mhz",
+    "ddr4-2933 mhz",
+    "ddr4-2666 mhz",
+    "ddr4-2400 mhz",
+    "ddr4-2133 mhz"
+  ],
+  "typ obslugiwanej pamieci oc": [
+    "ddr4-4733 mhz",
+    "ddr4-4600 mhz",
+    "ddr4-4400 mhz",
+    "ddr4-4266 mhz",
+    "ddr4-4133 mhz",
+    "ddr4-4000 mhz",
+    "ddr4-3866 mhz",
+    "ddr4-3733 mhz",
+    "ddr4-3600 mhz",
+    "ddr4-3466 mhz",
+    "ddr4-3400 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "4 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "128 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 pcie nvme 4.0 x4 - 1 szt.",
+    "m.2 pcie nvme 3.0 x4 - 1 szt.",
+    "pcie 4.0 x16 - 1 szt.",
+    "pcie 3.0 x16 (tryb x2) - 1 szt.",
+    "pcie 3.0 x1 - 3 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 2.0 - 2 szt.",
+    "zlacze argb 3 pin - 2 szt.",
+    "zlacze rgb 4 pin - 2 szt.",
+    "front panel audio",
+    "zlacze wentylatora cpu 4 pin - 1 szt.",
+    "zlacze wentylatora sys/cha - 3 szt.",
+    "zlacze pompy aio - 1 szt.",
+    "zlacze zasilania 8 pin - 1 szt.",
+    "zlacze zasilania 24 pin - 1 szt.",
+    "zlacze modulu tpm - 1 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "dvi-d - 1 szt.",
+    "hdmi - 1 szt.",
+    "rj45 (lan) 1 gbps - 1 szt.",
+    "usb 3.2 gen. 1 - 3 szt.",
+    "usb 3.2 gen. 2 - 1 szt.",
+    "usb 2.0 - 2 szt.",
+    "ps/2 klawiatura/mysz - 1 szt.",
+    "audio jack - 3 szt.",
+    "przycisk q-flash plus - 1 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 10"
+  ],
+  "obsluga wielu kart graficznych": [
+    "nie"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "tak"
+  ],
+  "uklad audio": [
+    "realtek alc887"
+  ],
+  "lacznosc bezprzewodowa": [
+    "nie"
+  ],
+  "format": [
+    "atx"
+  ],
+  "szerokosc": [
+    "244 mm"
+  ],
+  "wysokosc": [
+    "305 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "b550 x gaming"
+  ],
+  "kod x-kom": [
+    "1603130"
+  ]
+}

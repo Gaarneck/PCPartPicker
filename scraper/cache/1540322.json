@@ -1,0 +1,41 @@
+{
+  "seria": [
+    "ddr3 udimm"
+  ],
+  "rodzaj pamieci": [
+    "ddr3"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "2400 mhz (pc3-19200)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 17"
+  ],
+  "napiecie": [
+    "1,2 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "afld416es1p"
+  ],
+  "kod x-kom": [
+    "1540322"
+  ]
+}

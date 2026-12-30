@@ -1,0 +1,32 @@
+[
+  {
+    "chip": "AMD Ryzen 5 5600XT",
+    "score": 75,
+    "reason": "Ryzen 5 5600X (75) is the same chip; boost clock 4.7 instead of 4.6 GHz"
+  },
+  {
+    "chip": "AMD Ryzen 5 7400",
+    "score": 79,
+    "reason": "Ryzen 5 7400F (80) has the same cores; slightly lower clocks"
+  },
+  {
+    "chip": "AMD Ryzen 9 5900XT",
+    "score": 81,
+    "reason": "Ryzen 9 5950X (82) has the same cores and cache; boost clock 4.8 instead of 4.9 GHz"
+  },
+  {
+    "chip": "Intel Core Ultra 7 265F",
+    "score": 84,
+    "reason": "Core Ultra 7 265 (84) is the same chip with integrated graphics"
+  },
+  {
+    "chip": "Intel Core i7-12700KF",
+    "score": 82,
+    "reason": "Core i7-12700K (82) is the same chip with integrated graphics"
+  },
+  {
+    "chip": "Radeon RX 9070 GRE",
+    "score": 71,
+    "reason": "Between Radeon RX 9060 XT (62, 2048 shaders) and RX 9070 (76, 3584 shaders); it has 3072"
+  }
+]

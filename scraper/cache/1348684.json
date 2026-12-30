@@ -1,0 +1,35 @@
+{
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (1x32 gb)"
+  ],
+  "pojemnosc kosci": [
+    "32 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "5600 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 46"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "sp032gbsvu560f02"
+  ],
+  "kod x-kom": [
+    "1348684"
+  ]
+}

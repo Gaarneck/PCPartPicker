@@ -1,0 +1,84 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1366",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "cieplowody": [
+    "4 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "1x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "800 - 1800 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "hydro bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "33.8 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "74,8 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4 pin pwm + 3 pin argb"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.35 a"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "tdp": [
+    "220 w"
+  ],
+  "wysokosc": [
+    "157 mm"
+  ],
+  "szerokosc": [
+    "125 mm"
+  ],
+  "glebokosc": [
+    "95 mm"
+  ],
+  "waga": [
+    "600 g"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy intel & amd",
+    "instrukcja instalacji"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "sigma520 digital wh"
+  ],
+  "kod x-kom": [
+    "1522194"
+  ]
+}

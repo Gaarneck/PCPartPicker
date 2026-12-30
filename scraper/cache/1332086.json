@@ -1,0 +1,52 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "320 x 140 x 30 mm"
+  ],
+  "liczba wentylatorow": [
+    "2x 140 mm"
+  ],
+  "predkosc obrotowa": [
+    "500 - 1650 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "fluid dynamic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "32 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "100,3 cfm"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "dodatkowe informacje": [
+    "kolorowy ekran amoled"
+  ],
+  "waga": [
+    "1,6 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "l-p280n-ds2m-g0k"
+  ],
+  "kod x-kom": [
+    "1332086"
+  ]
+}

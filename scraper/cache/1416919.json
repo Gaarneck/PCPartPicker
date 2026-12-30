@@ -1,0 +1,96 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "m-atx",
+    "mini-itx",
+    "eatx (do 280 mm szerokosci)"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "9 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "460 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "170 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "9"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm (tyl)",
+    "2x 120/140 mm (gora)",
+    "3x 120/140 mm (dol)",
+    "3x 120/140 mm (prawy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 240 mm (dol) - chlodnica",
+    "1 x 280 mm (dol) - chlodnica",
+    "1 x 360 mm (dol) - chlodnica",
+    "1 x 240 mm (prawy bok) - chlodnica",
+    "1 x 280 mm (prawy bok) - chlodnica",
+    "1 x 360 mm (prawy bok) - chlodnica",
+    "1 x 420 mm (prawy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 4 szt.",
+    "usb 3.2 gen. 2x2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt"
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "otwor wspomagajacy montaz chlodzenia na procesor"
+  ],
+  "wysokosc": [
+    "572 mm"
+  ],
+  "szerokosc": [
+    "262 mm"
+  ],
+  "glebokosc": [
+    "540 mm"
+  ],
+  "waga": [
+    "16,2 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "getx-002 // c-l700n-nn0h-g0k"
+  ],
+  "kod x-kom": [
+    "1416919"
+  ]
+}

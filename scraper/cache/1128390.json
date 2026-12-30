@@ -1,0 +1,38 @@
+{
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "4800 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 40"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "gr4800d564l40s/16g"
+  ],
+  "kod x-kom": [
+    "1128390"
+  ]
+}

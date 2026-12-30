@@ -1,0 +1,101 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "m-atx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "6"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "410 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "175 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "9"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120/140 mm (tyl)",
+    "2x 140 mm (gora)",
+    "3x 120 mm (gora)",
+    "2x 140 mm (dol)",
+    "3x 120 mm (dol)",
+    "2x 120 mm (prawy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 240 mm (dol) - chlodnica",
+    "1 x 280 mm (dol) - chlodnica",
+    "1 x 360 mm (dol) - chlodnica",
+    "1 x 240 mm (prawy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "3"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 140 mm (tyl)",
+    "2x 140 mm (dol)"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "material": [
+    "aluminium",
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "filtry antykurzowe"
+  ],
+  "wysokosc": [
+    "390 mm"
+  ],
+  "szerokosc": [
+    "295 mm"
+  ],
+  "glebokosc": [
+    "430 mm"
+  ],
+  "waga": [
+    "6,8 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "gm-30b-m-op"
+  ],
+  "kod x-kom": [
+    "1300527"
+  ]
+}

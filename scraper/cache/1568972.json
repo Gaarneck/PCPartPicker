@@ -1,0 +1,41 @@
+{
+  "seria": [
+    "rival"
+  ],
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "8 gb (1x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "3600 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 18"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "ggdkd4-36vl18s/8g"
+  ],
+  "kod x-kom": [
+    "1568972"
+  ]
+}

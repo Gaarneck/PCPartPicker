@@ -1,0 +1,73 @@
+{
+  "obsluga ray tracingu": [
+    "nie"
+  ],
+  "uklad graficzny": [
+    "geforce gt 1030"
+  ],
+  "rodzaj zlacza": [
+    "pcie 3.0 x16"
+  ],
+  "pamiec": [
+    "2 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr5"
+  ],
+  "szyna pamieci": [
+    "64 bit"
+  ],
+  "efektywne taktowanie pamieci": [
+    "6008 mhz"
+  ],
+  "taktowanie rdzenia": [
+    "1266 mhz (1506 mhz w trybie boost)"
+  ],
+  "rdzenie cuda": [
+    "384"
+  ],
+  "typ chlodzenia": [
+    "pasywne"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi - 1 szt.",
+    "dvi - 1 szt."
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12",
+    "opengl 4.5"
+  ],
+  "zlacze zasilania": [
+    "brak"
+  ],
+  "rekomendowana moc zasilacza": [
+    "300 w"
+  ],
+  "dlugosc": [
+    "173 mm"
+  ],
+  "szerokosc": [
+    "69 mm"
+  ],
+  "wysokosc": [
+    "40 mm"
+  ],
+  "dolaczone akcesoria": [
+    "niskoprofilowa oslona tylnych portow (sledz low-profile)"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "gt1030-sl-2g-brk"
+  ],
+  "kod x-kom": [
+    "370348"
+  ]
+}

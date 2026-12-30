@@ -1,0 +1,59 @@
+{
+  "rodzina procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "seria procesora": [
+    "ryzen(tm) 5 8400f"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket am5"
+  ],
+  "architektura": [
+    "zen 4"
+  ],
+  "taktowanie rdzenia": [
+    "4.2 ghz (4.7 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "6 rdzeni"
+  ],
+  "liczba watkow": [
+    "12 watkow"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "22 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "nie"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-5200"
+  ],
+  "proces litograficzny": [
+    "4 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "65 w"
+  ],
+  "zastosowane technologie": [
+    "amd expo(tm)"
+  ],
+  "dodatkowe informacje": [
+    "wersja oem"
+  ],
+  "chlodzenie w zestawie": [
+    "nie"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "100-000001591"
+  ],
+  "kod x-kom": [
+    "1520434"
+  ]
+}

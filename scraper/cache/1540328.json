@@ -1,0 +1,38 @@
+{
+  "rodzaj pamieci": [
+    "ddr3 sodimm"
+  ],
+  "pojemnosc calkowita": [
+    "8 gb (1x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "1866 mhz (pc3-15000)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 14"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "afsd38ck1l"
+  ],
+  "kod x-kom": [
+    "1540328"
+  ]
+}

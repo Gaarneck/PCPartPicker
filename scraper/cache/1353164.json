@@ -1,0 +1,66 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "83 x 108 x 136 mm"
+  ],
+  "material radiatora": [
+    "aluminium + miedz"
+  ],
+  "cieplowody": [
+    "2 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "1x 100 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "200 - 2300 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "dual ball dynamic bearing"
+  ],
+  "rozmiar wentylatora": [
+    "100 x 100 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0,13 a"
+  ],
+  "dodatkowe informacje": [
+    "przystosowany do pracy 24/7"
+  ],
+  "wysokosc": [
+    "136 mm"
+  ],
+  "szerokosc": [
+    "108 mm"
+  ],
+  "glebokosc": [
+    "83 mm"
+  ],
+  "waga": [
+    "415 g"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "acfre00162a"
+  ],
+  "kod x-kom": [
+    "1353164"
+  ]
+}

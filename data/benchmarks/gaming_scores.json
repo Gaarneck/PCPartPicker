@@ -1,0 +1,452 @@
+[
+  {
+    "chip": "AMD Ryzen 3 3200G",
+    "device": "AMD Ryzen 3 3200G",
+    "score": 30
+  },
+  {
+    "chip": "AMD Ryzen 3 4100",
+    "device": "AMD Ryzen 3 4100",
+    "score": 45
+  },
+  {
+    "chip": "AMD Ryzen 5 5500",
+    "device": "AMD Ryzen 5 5500",
+    "score": 65
+  },
+  {
+    "chip": "AMD Ryzen 5 5500F",
+    "device": "AMD Ryzen 5 5500F",
+    "score": 70
+  },
+  {
+    "chip": "AMD Ryzen 5 5600",
+    "device": "AMD Ryzen 5 5600",
+    "score": 73
+  },
+  {
+    "chip": "AMD Ryzen 5 5600X",
+    "device": "AMD Ryzen 5 5600X",
+    "score": 75
+  },
+  {
+    "chip": "AMD Ryzen 5 7500F",
+    "device": "AMD Ryzen 5 7500F",
+    "score": 82
+  },
+  {
+    "chip": "AMD Ryzen 5 7500X3D",
+    "device": "Ryzen 5 7500X3D",
+    "score": 92
+  },
+  {
+    "chip": "AMD Ryzen 5 7600",
+    "device": "AMD Ryzen 5 7600",
+    "score": 83
+  },
+  {
+    "chip": "AMD Ryzen 5 7600X",
+    "device": "AMD Ryzen 5 7600X",
+    "score": 85
+  },
+  {
+    "chip": "AMD Ryzen 5 8400F",
+    "device": "Ryzen 5 8400F",
+    "score": 68
+  },
+  {
+    "chip": "AMD Ryzen 5 8500G",
+    "device": "Ryzen 5 8500G",
+    "score": 68
+  },
+  {
+    "chip": "AMD Ryzen 5 8600G",
+    "device": "AMD Ryzen 5 8600G",
+    "score": 70
+  },
+  {
+    "chip": "AMD Ryzen 5 9600X",
+    "device": "AMD Ryzen 5 9600X",
+    "score": 88
+  },
+  {
+    "chip": "AMD Ryzen 7 5700X",
+    "device": "AMD Ryzen 7 5700X",
+    "score": 76
+  },
+  {
+    "chip": "AMD Ryzen 7 5800X",
+    "device": "AMD Ryzen 7 5800X",
+    "score": 78
+  },
+  {
+    "chip": "AMD Ryzen 7 5800X3D",
+    "device": "AMD Ryzen 7 5800X3D",
+    "score": 86
+  },
+  {
+    "chip": "AMD Ryzen 7 7700",
+    "device": "AMD Ryzen 7 7700",
+    "score": 87
+  },
+  {
+    "chip": "AMD Ryzen 7 7800X3D",
+    "device": "AMD Ryzen 7 7800X3D",
+    "score": 98
+  },
+  {
+    "chip": "AMD Ryzen 7 8700F",
+    "device": "Ryzen 7 8700F",
+    "score": 76
+  },
+  {
+    "chip": "AMD Ryzen 7 8700G",
+    "device": "AMD Ryzen 7 8700G",
+    "score": 74
+  },
+  {
+    "chip": "AMD Ryzen 7 9700X",
+    "device": "AMD Ryzen 7 9700X",
+    "score": 92
+  },
+  {
+    "chip": "AMD Ryzen 7 9800X3D",
+    "device": "AMD Ryzen 7 9800X3D",
+    "score": 99
+  },
+  {
+    "chip": "AMD Ryzen 7 9850X3D",
+    "device": "Ryzen 7 9850X3D",
+    "score": 99
+  },
+  {
+    "chip": "AMD Ryzen 9 5950X",
+    "device": "AMD Ryzen 9 5950X",
+    "score": 82
+  },
+  {
+    "chip": "AMD Ryzen 9 7900X",
+    "device": "AMD Ryzen 9 7900X",
+    "score": 91
+  },
+  {
+    "chip": "AMD Ryzen 9 9900X",
+    "device": "AMD Ryzen 9 9900X",
+    "score": 95
+  },
+  {
+    "chip": "AMD Ryzen 9 9900X3D",
+    "device": "AMD Ryzen 9 9900X3D",
+    "score": 97
+  },
+  {
+    "chip": "AMD Ryzen 9 9950X",
+    "device": "AMD Ryzen 9 9950X",
+    "score": 97
+  },
+  {
+    "chip": "AMD Ryzen 9 9950X3D",
+    "device": "AMD Ryzen 9 9950X3D",
+    "score": 98
+  },
+  {
+    "chip": "AMD Ryzen 9 9950X3D2",
+    "device": "AMD Ryzen 9 9950X3D2",
+    "score": 99
+  },
+  {
+    "chip": "AMD Ryzen Threadripper 7970X",
+    "device": "AMD Ryzen Threadripper 7970X",
+    "score": 82
+  },
+  {
+    "chip": "AMD Ryzen Threadripper 7980X",
+    "device": "AMD Ryzen Threadripper 7980X",
+    "score": 81
+  },
+  {
+    "chip": "AMD Ryzen Threadripper 9960X",
+    "device": "Ryzen Threadripper 9960X",
+    "score": 84
+  },
+  {
+    "chip": "AMD Ryzen Threadripper 9970X",
+    "device": "Ryzen Threadripper 9970X",
+    "score": 83
+  },
+  {
+    "chip": "AMD Ryzen Threadripper PRO 5965WX",
+    "device": "AMD Ryzen Threadripper PRO 5965WX",
+    "score": 72
+  },
+  {
+    "chip": "AMD Ryzen Threadripper PRO 5995WX",
+    "device": "AMD Ryzen Threadripper PRO 5995WX",
+    "score": 70
+  },
+  {
+    "chip": "AMD Ryzen Threadripper PRO 7965WX",
+    "device": "Ryzen Threadripper PRO 7965WX",
+    "score": 80
+  },
+  {
+    "chip": "AMD Ryzen Threadripper PRO 7975WX",
+    "device": "Ryzen Threadripper PRO 7975WX",
+    "score": 80
+  },
+  {
+    "chip": "AMD Ryzen Threadripper PRO 7985WX",
+    "device": "Ryzen Threadripper PRO 7985WX",
+    "score": 80
+  },
+  {
+    "chip": "AMD Ryzen Threadripper PRO 7995WX",
+    "device": "Ryzen Threadripper PRO 7995WX",
+    "score": 79
+  },
+  {
+    "chip": "AMD Ryzen Threadripper PRO 9965WX",
+    "device": "Ryzen Threadripper PRO 9965WX",
+    "score": 83
+  },
+  {
+    "chip": "AMD Ryzen Threadripper PRO 9975WX",
+    "device": "Ryzen Threadripper PRO 9975WX",
+    "score": 83
+  },
+  {
+    "chip": "AMD Ryzen Threadripper PRO 9995WX",
+    "device": "Ryzen Threadripper PRO 9995WX",
+    "score": 82
+  },
+  {
+    "chip": "GeForce GT 1030",
+    "device": "GT 1030",
+    "score": 8
+  },
+  {
+    "chip": "GeForce GT 710",
+    "device": "GT 710",
+    "score": 3
+  },
+  {
+    "chip": "GeForce RTX 3050",
+    "device": "NVIDIA RTX 3050 6GB",
+    "score": 33
+  },
+  {
+    "chip": "GeForce RTX 3060",
+    "device": "NVIDIA RTX 3060 12GB",
+    "score": 52
+  },
+  {
+    "chip": "GeForce RTX 5060",
+    "device": "NVIDIA RTX 5060",
+    "score": 64
+  },
+  {
+    "chip": "GeForce RTX 5060 Ti",
+    "device": "NVIDIA RTX 5060 Ti",
+    "score": 72
+  },
+  {
+    "chip": "GeForce RTX 5070",
+    "device": "NVIDIA RTX 5070",
+    "score": 82
+  },
+  {
+    "chip": "GeForce RTX 5070 Ti",
+    "device": "NVIDIA RTX 5070 Ti",
+    "score": 87
+  },
+  {
+    "chip": "GeForce RTX 5080",
+    "device": "NVIDIA RTX 5080",
+    "score": 93
+  },
+  {
+    "chip": "GeForce RTX 5090",
+    "device": "NVIDIA RTX 5090",
+    "score": 99
+  },
+  {
+    "chip": "Intel Core Ultra 5 225",
+    "device": "Intel Core Ultra 5 225",
+    "score": 72
+  },
+  {
+    "chip": "Intel Core Ultra 5 225F",
+    "device": "Intel Core Ultra 5 225F",
+    "score": 71
+  },
+  {
+    "chip": "Intel Core Ultra 5 245K",
+    "device": "Intel Core Ultra 5 245K",
+    "score": 84
+  },
+  {
+    "chip": "Intel Core Ultra 5 245KF",
+    "device": "Intel Core Ultra 5 245KF",
+    "score": 84
+  },
+  {
+    "chip": "Intel Core Ultra 5 250K Plus",
+    "device": "Intel Core Ultra 5 250K Plus",
+    "score": 90
+  },
+  {
+    "chip": "Intel Core Ultra 5 250KF Plus",
+    "device": "Intel Core Ultra 5 250KF Plus",
+    "score": 90
+  },
+  {
+    "chip": "Intel Core Ultra 7 265",
+    "device": "Intel Core Ultra 7 265",
+    "score": 84
+  },
+  {
+    "chip": "Intel Core Ultra 7 265KF",
+    "device": "Intel Core Ultra 7 265KF",
+    "score": 88
+  },
+  {
+    "chip": "Intel Core Ultra 7 270K Plus",
+    "device": "Intel Core Ultra 7 270K Plus",
+    "score": 93
+  },
+  {
+    "chip": "Intel Core Ultra 9 285",
+    "device": "Intel Core Ultra 9 285",
+    "score": 88
+  },
+  {
+    "chip": "Intel Core Ultra 9 285K",
+    "device": "Intel Core Ultra 9 285K",
+    "score": 92
+  },
+  {
+    "chip": "Intel Core i3-12100",
+    "device": "Intel Core i3-12100",
+    "score": 62
+  },
+  {
+    "chip": "Intel Core i3-12100F",
+    "device": "Intel Core i3-12100F",
+    "score": 58
+  },
+  {
+    "chip": "Intel Core i3-14100",
+    "device": "Intel Core i3-14100",
+    "score": 60
+  },
+  {
+    "chip": "Intel Core i3-14100F",
+    "device": "Intel Core i3-14100F",
+    "score": 60
+  },
+  {
+    "chip": "Intel Core i5-12400",
+    "device": "Intel Core i5-12400",
+    "score": 70
+  },
+  {
+    "chip": "Intel Core i5-12400F",
+    "device": "Intel Core i5-12400F",
+    "score": 72
+  },
+  {
+    "chip": "Intel Core i5-12600K",
+    "device": "Intel Core i5-12600K",
+    "score": 79
+  },
+  {
+    "chip": "Intel Core i5-14400",
+    "device": "Core i5-14400",
+    "score": 79
+  },
+  {
+    "chip": "Intel Core i5-14400F",
+    "device": "Intel Core i5-14400F",
+    "score": 79
+  },
+  {
+    "chip": "Intel Core i5-14500",
+    "device": "Intel Core i5-14500",
+    "score": 80
+  },
+  {
+    "chip": "Intel Core i5-14600K",
+    "device": "Intel Core i5-14600K",
+    "score": 90
+  },
+  {
+    "chip": "Intel Core i5-14600KF",
+    "device": "Intel Core i5-14600KF",
+    "score": 90
+  },
+  {
+    "chip": "Intel Core i7-12700F",
+    "device": "Intel Core i7-12700F",
+    "score": 80
+  },
+  {
+    "chip": "Intel Core i7-12700K",
+    "device": "Intel Core i7-12700K",
+    "score": 82
+  },
+  {
+    "chip": "Intel Core i7-14700",
+    "device": "Intel Core i7-14700",
+    "score": 90
+  },
+  {
+    "chip": "Intel Core i7-14700F",
+    "device": "Intel Core i7-14700F",
+    "score": 90
+  },
+  {
+    "chip": "Intel Core i7-14700K",
+    "device": "Intel Core i7-14700K",
+    "score": 94
+  },
+  {
+    "chip": "Intel Core i7-14700KF",
+    "device": "Intel Core i7-14700KF",
+    "score": 94
+  },
+  {
+    "chip": "Intel Core i9-14900K",
+    "device": "Intel Core i9-14900K",
+    "score": 96
+  },
+  {
+    "chip": "Intel Core i9-14900KF",
+    "device": "Intel Core i9-14900KF",
+    "score": 96
+  },
+  {
+    "chip": "Intel Pentium G7400",
+    "device": "Intel Pentium Gold G7400",
+    "score": 22
+  },
+  {
+    "chip": "Radeon RX 7600",
+    "device": "AMD RX 7600",
+    "score": 52
+  },
+  {
+    "chip": "Radeon RX 9060 XT",
+    "device": "AMD RX 9060 XT",
+    "score": 62
+  },
+  {
+    "chip": "Radeon RX 9070",
+    "device": "AMD RX 9070",
+    "score": 76
+  },
+  {
+    "chip": "Radeon RX 9070 XT",
+    "device": "AMD RX 9070 XT",
+    "score": 84
+  }
+]

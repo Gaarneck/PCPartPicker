@@ -1,0 +1,77 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "311 x 140 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 140 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "400 - 1800 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "hydraulic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "24 db"
+  ],
+  "rozmiar wentylatora": [
+    "140 x 140 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0,12 a"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "tdp": [
+    "350 w"
+  ],
+  "maksymalna wysokosc pamieci ram": [
+    "bez ograniczen"
+  ],
+  "waga": [
+    "1440 g"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy intel & amd",
+    "instrukcja instalacji"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "wersja": [
+    "hayate 280"
+  ],
+  "kod producenta": [
+    "smxc071"
+  ],
+  "kod x-kom": [
+    "1307402"
+  ]
+}

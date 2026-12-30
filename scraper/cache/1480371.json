@@ -1,0 +1,58 @@
+{
+  "rodzaj pamieci": [
+    "ddr5 rdimm"
+  ],
+  "pojemnosc calkowita": [
+    "64 gb (1x64 gb)"
+  ],
+  "pojemnosc kosci": [
+    "64 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "6400 mhz"
+  ],
+  "szybkosc transferu": [
+    "6400 mt/s"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 52"
+  ],
+  "timingi": [
+    "cl52-52-52"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "wysokosc z chlodzeniem": [
+    "31.25 mm"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "pozlacane styki",
+    "technologia on-die ecc",
+    "zgodnosc ze standardem jedec"
+  ],
+  "kolor": [
+    "zielono - czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ksm64r52bd4-64md"
+  ],
+  "kod x-kom": [
+    "1480371"
+  ]
+}

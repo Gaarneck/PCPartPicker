@@ -1,0 +1,66 @@
+{
+  "moc maksymalna": [
+    "750 w"
+  ],
+  "standard": [
+    "atx"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 20+4 (24) pin - 1 szt.",
+    "cpu / pci-e (8) pin - 3 szt.",
+    "pci-e 5.0 12+4 (16) pin - 1 szt",
+    "sata / molex (6) pin - 3 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 5.0 12+4 (16) pin - 1 szt",
+    "pci-e 8-pin - 4 szt.",
+    "molex 4-pin - 4 szt.",
+    "sata - 8 szt.",
+    "fdd - 1 szt."
+  ],
+  "certyfikat": [
+    "80 plus gold"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dolaczone akcesoria": [
+    "elementy montazowe",
+    "kabel 20+4-pin - 1 szt.",
+    "kabel 12+4-pin pcie 5.0-12vhpwr - 1 szt.",
+    "kabel pci-e 6+2 pin - 2 szt.",
+    "kabel molex - 1 szt.",
+    "kabel sata - 2 szt.",
+    "kabel cpu 4+4 pin - 1 szt.",
+    "fdd adapter - 1 szt."
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "140 mm"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ps-tpd-0750fnfage-h"
+  ],
+  "kod x-kom": [
+    "1244737"
+  ]
+}

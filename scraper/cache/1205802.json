@@ -1,0 +1,64 @@
+{
+  "rodzina procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "seria procesora": [
+    "threadripper pro 7995wx"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket str5"
+  ],
+  "obslugiwany chipset": [
+    "trx50",
+    "wrx90",
+    "pro 695"
+  ],
+  "architektura": [
+    "zen 4"
+  ],
+  "taktowanie rdzenia": [
+    "2.5 ghz (5.1 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "96 rdzeni"
+  ],
+  "liczba watkow": [
+    "192 watki"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "486 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "nie"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-5200"
+  ],
+  "proces litograficzny": [
+    "5 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "350 w"
+  ],
+  "zastosowane technologie": [
+    "amd expo(tm)"
+  ],
+  "dodatkowe informacje": [
+    "wersja box"
+  ],
+  "chlodzenie w zestawie": [
+    "nie"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "100-100000884wof"
+  ],
+  "kod x-kom": [
+    "1205802"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "moc maksymalna": [
+    "650 w"
+  ],
+  "standard": [
+    "sfx"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 1 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 1 szt.",
+    "molex 4-pin - 3 szt.",
+    "sata - 4 szt."
+  ],
+  "sprawnosc": [
+    "90% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "certyfikat": [
+    "80 plus gold"
+  ],
+  "zabezpieczenia": [
+    "automatyczna kontrola obrotow wentylatora (afc)",
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "80 mm"
+  ],
+  "wysokosc": [
+    "64 mm"
+  ],
+  "szerokosc": [
+    "125 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "csn-650c"
+  ],
+  "kod x-kom": [
+    "592522"
+  ]
+}

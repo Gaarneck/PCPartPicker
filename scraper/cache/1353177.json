@@ -1,0 +1,60 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "1x 90 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "200 - 2700 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "dual ball dynamic bearing"
+  ],
+  "zlacze": [
+    "4-pin"
+  ],
+  "prad zasilajacy": [
+    "0,09 a"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "maksymalna wysokosc pamieci ram": [
+    "bez ograniczen"
+  ],
+  "dodatkowe informacje": [
+    "przystosowany do pracy 24/7"
+  ],
+  "wysokosc": [
+    "65 mm"
+  ],
+  "szerokosc": [
+    "121 mm"
+  ],
+  "glebokosc": [
+    "99 mm"
+  ],
+  "waga": [
+    "276 g"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "acalp00036a"
+  ],
+  "kod x-kom": [
+    "1353177"
+  ]
+}

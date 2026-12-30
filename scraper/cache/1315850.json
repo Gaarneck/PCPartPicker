@@ -1,0 +1,53 @@
+{
+  "pojemnosc": [
+    "8000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "256 mb"
+  ],
+  "predkosc obrotowa": [
+    "5640 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "215 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "215 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "zwiekszona odpornosc na drgania"
+  ],
+  "kolor": [
+    "fioletowy"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "102 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "720 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "wd85purz"
+  ],
+  "kod x-kom": [
+    "1315850"
+  ]
+}

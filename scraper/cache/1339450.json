@@ -1,0 +1,74 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1366",
+    "1155",
+    "1150",
+    "1151",
+    "1700",
+    "2011",
+    "2011-3",
+    "2066",
+    "am2",
+    "am2+",
+    "am3",
+    "am3+",
+    "fm1",
+    "fm2",
+    "fm2+",
+    "am4+",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "395 x 120 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "do 2700 obr./min"
+  ],
+  "maksymalny poziom halasu": [
+    "30 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "64 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "3-pin",
+    "4-pin"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.6 a"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy intel & amd"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "dv360s"
+  ],
+  "kod x-kom": [
+    "1339450"
+  ]
+}

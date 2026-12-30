@@ -1,0 +1,76 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "128 x 92 x 155 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "cieplowody": [
+    "4 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "1x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "650 - 2500 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "fluid dynamic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "35.7 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "81,8 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 30 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "wysokosc": [
+    "160 mm"
+  ],
+  "szerokosc": [
+    "120 mm"
+  ],
+  "glebokosc": [
+    "200 mm"
+  ],
+  "waga": [
+    "857 g"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "sjr400n2bk4deu"
+  ],
+  "kod x-kom": [
+    "1352425"
+  ]
+}

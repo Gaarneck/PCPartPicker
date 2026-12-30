@@ -1,0 +1,53 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "394 x 119,2 x 29,2 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "predkosc obrotowa": [
+    "650 - 3200 obr./min"
+  ],
+  "maksymalny poziom halasu": [
+    "41 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "115,3 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 30 mm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "dolaczone akcesoria": [
+    "kabel zasilajacy sata",
+    "splitter do wentylatorow",
+    "zestaw montazowy",
+    "kabel rozgaleznika pwm 1 do 3"
+  ],
+  "gwarancja": [
+    "72 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "lx800p2wh36deu"
+  ],
+  "kod x-kom": [
+    "1352423"
+  ]
+}

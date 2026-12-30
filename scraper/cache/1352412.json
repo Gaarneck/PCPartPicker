@@ -1,0 +1,49 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "predkosc obrotowa": [
+    "650 - 2500 obr./min"
+  ],
+  "maksymalny poziom halasu": [
+    "35 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "81,8 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 30 mm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy",
+    "kabel rozgaleznika pwm 1 do 2",
+    "splitter argb"
+  ],
+  "gwarancja": [
+    "72 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "le100n2wh24deu"
+  ],
+  "kod x-kom": [
+    "1352412"
+  ]
+}

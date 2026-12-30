@@ -1,0 +1,65 @@
+{
+  "rodzina procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "seria procesora": [
+    "ryzen(tm) 5 5600"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket am4"
+  ],
+  "obslugiwany chipset": [
+    "a520",
+    "b350",
+    "b450",
+    "b550",
+    "x470",
+    "x570",
+    "x370"
+  ],
+  "architektura": [
+    "zen 3"
+  ],
+  "taktowanie rdzenia": [
+    "3.5 ghz (4.4 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "6 rdzeni"
+  ],
+  "liczba watkow": [
+    "12 watkow"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "35 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "nie"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr4-3200 (pc4-25600)"
+  ],
+  "proces litograficzny": [
+    "7 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "65 w"
+  ],
+  "dodatkowe informacje": [
+    "wersja box"
+  ],
+  "chlodzenie w zestawie": [
+    "tak"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "100-100000927box"
+  ],
+  "kod x-kom": [
+    "735703"
+  ]
+}

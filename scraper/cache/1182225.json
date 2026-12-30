@@ -1,0 +1,51 @@
+{
+  "seria": [
+    "irdm black v silver"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (2x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "taktowanie": [
+    "6400 mhz (pc5-51200)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 32"
+  ],
+  "timingi": [
+    "cl32-38-38-78"
+  ],
+  "obslugiwane profile oc": [
+    "amd expo",
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "tak"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ir-6400d564l32s/32gdc"
+  ],
+  "kod x-kom": [
+    "1182225"
+  ]
+}

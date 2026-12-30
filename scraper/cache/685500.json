@@ -1,0 +1,49 @@
+{
+  "pojemnosc": [
+    "10000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "256 mb"
+  ],
+  "predkosc obrotowa": [
+    "7200 obr./min"
+  ],
+  "niezawodnosc mtbf": [
+    "2 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "technologia ncq",
+    "technologia s.m.a.r.t.",
+    "seagate rescue services (uslugi odzyskiwania danych)"
+  ],
+  "kolor": [
+    "srebrny"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "102 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "720 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "st10000ve001"
+  ],
+  "kod x-kom": [
+    "685500"
+  ]
+}

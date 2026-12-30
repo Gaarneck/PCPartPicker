@@ -1,0 +1,58 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "960 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "500 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "450 mb/s"
+  ],
+  "odczyt losowy": [
+    "55,000 iops"
+  ],
+  "zapis losowy": [
+    "80,000 iops"
+  ],
+  "niezawodnosc mtbf": [
+    "2 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "technologia ldpc",
+    "technologia s.m.a.r.t.",
+    "technologia trim"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja obslugi"
+  ],
+  "kolor": [
+    "czarno - zloty"
+  ],
+  "wysokosc": [
+    "7 mm"
+  ],
+  "szerokosc": [
+    "100 mm"
+  ],
+  "glebokosc": [
+    "70 mm"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "s78-440p130-p83"
+  ],
+  "kod x-kom": [
+    "1148049"
+  ]
+}

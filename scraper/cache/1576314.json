@@ -1,0 +1,82 @@
+{
+  "seria karty graficznej": [
+    "nvidia rtx pro"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 4",
+    "nvidia dlss 5"
+  ],
+  "uklad graficzny": [
+    "rtx pro 4500"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "32 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr7"
+  ],
+  "szyna pamieci": [
+    "256 bit"
+  ],
+  "przepustowosc pamieci": [
+    "896 gb/s"
+  ],
+  "rdzenie cuda": [
+    "10496"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "1"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "displayport 2.1b - 4 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12",
+    "opengl 4.6",
+    "opencl 3.0",
+    "vulkan 1.4",
+    "cuda 12.8"
+  ],
+  "zlacze zasilania": [
+    "16 pin - 1 szt."
+  ],
+  "pobor mocy": [
+    "200 w"
+  ],
+  "dlugosc": [
+    "267 mm"
+  ],
+  "szerokosc": [
+    "112 mm"
+  ],
+  "liczba zajmowanych slotow": [
+    "dual slot"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "vcnrtxpro4500-pb"
+  ],
+  "kod x-kom": [
+    "1576314"
+  ]
+}

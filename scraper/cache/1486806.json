@@ -1,0 +1,65 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "279,5 x 120 x 30 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "600 - 2200 obr./min"
+  ],
+  "maksymalny poziom halasu": [
+    "36.5 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "70,1 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm",
+    "+ 3 pin argb",
+    "9-pin usb 2.0 (lcd)"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "dodatkowe informacje": [
+    "kolorowy ekran lcd",
+    "wentylator zintegrowany z pompa"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy intel & amd",
+    "instrukcja instalacji"
+  ],
+  "gwarancja": [
+    "72 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "90rc00k1-m0uay0"
+  ],
+  "kod x-kom": [
+    "1486806"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "rodzina procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "seria procesora": [
+    "threadripper 7980x"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket str5"
+  ],
+  "obslugiwany chipset": [
+    "trx50"
+  ],
+  "architektura": [
+    "zen 4"
+  ],
+  "taktowanie rdzenia": [
+    "3.2 ghz (5.1 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "64 rdzenie"
+  ],
+  "liczba watkow": [
+    "128 watkow"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "324 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "nie"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-5200"
+  ],
+  "proces litograficzny": [
+    "5 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "350 w"
+  ],
+  "zastosowane technologie": [
+    "amd expo(tm)"
+  ],
+  "dodatkowe informacje": [
+    "wersja box"
+  ],
+  "chlodzenie w zestawie": [
+    "nie"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "100-100001350wof"
+  ],
+  "kod x-kom": [
+    "1205824"
+  ]
+}

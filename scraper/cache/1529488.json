@@ -1,0 +1,50 @@
+{
+  "seria": [
+    "trident z5 rgb"
+  ],
+  "rodzaj pamieci": [
+    "ddr5"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (2x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "2"
+  ],
+  "szybkosc transferu": [
+    "7200 mt/s"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 34"
+  ],
+  "timingi": [
+    "cl34-45-45-115"
+  ],
+  "napiecie": [
+    "1,4 v"
+  ],
+  "obslugiwane profile oc": [
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "podswietlenie pamieci": [
+    "tak"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozytownia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "f5-7200j3445g16gx2-tz5rk"
+  ],
+  "kod x-kom": [
+    "1529488"
+  ]
+}

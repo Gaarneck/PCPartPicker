@@ -1,0 +1,101 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "2011",
+    "2011-3",
+    "2066",
+    "am2",
+    "am2+",
+    "am3",
+    "am3+",
+    "fm1",
+    "fm2",
+    "fm2+",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "165 x 150 x 52 mm"
+  ],
+  "material radiatora": [
+    "aluminium + miedz"
+  ],
+  "cieplowody": [
+    "6 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "1x 140 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm",
+    "pwm + lnc (low-noise cable)"
+  ],
+  "predkosc obrotowa": [
+    "300 - 1500 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "self-stabilising oil-pressure bearing (sso)"
+  ],
+  "maksymalny poziom halasu": [
+    "24.6 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "83,63 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "140 x 140 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "zywotnosc mtbf": [
+    "150000 h"
+  ],
+  "tdp": [
+    "140 w"
+  ],
+  "maksymalna wysokosc pamieci ram": [
+    "bez ograniczen"
+  ],
+  "dodatkowe informacje": [
+    "automatyczna regulacja predkosci wentylatorow"
+  ],
+  "wysokosc": [
+    "165 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "78 mm"
+  ],
+  "waga": [
+    "935 g"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd",
+    "wentylator",
+    "srubki montazowe"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "nh-u14s"
+  ],
+  "kod x-kom": [
+    "401592"
+  ]
+}

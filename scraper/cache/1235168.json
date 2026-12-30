@@ -1,0 +1,70 @@
+{
+  "moc maksymalna": [
+    "1200 w"
+  ],
+  "standard": [
+    "sfx-l"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 20+4 (24) pin - 1 szt.",
+    "cpu / pci-e (8) pin - 4 szt.",
+    "pci-e 5.0 12+4 (16) pin - 1 szt",
+    "sata - 3 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "eps12v 4+4 (8) - 2 szt.",
+    "pci-e 6-pin - 4 szt.",
+    "molex 4-pin - 3 szt.",
+    "sata - 8 szt."
+  ],
+  "sprawnosc": [
+    "89% ~ 91% pod typowym obciazeniem"
+  ],
+  "certyfikat": [
+    "80 plus platinum"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "mtbf> 100 000 godzin"
+  ],
+  "dolaczone akcesoria": [
+    "elementy montazowe"
+  ],
+  "wysokosc": [
+    "63,5 mm"
+  ],
+  "szerokosc": [
+    "125 mm"
+  ],
+  "glebokosc": [
+    "130 mm"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "sst-ex1200r-pl"
+  ],
+  "kod x-kom": [
+    "1235168"
+  ]
+}

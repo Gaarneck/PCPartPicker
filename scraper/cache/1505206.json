@@ -1,0 +1,71 @@
+{
+  "rodzina procesorow": [
+    "intel core ultra 5"
+  ],
+  "seria procesora": [
+    "ultra 5 250k plus"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket 1851"
+  ],
+  "obslugiwany chipset": [
+    "z890",
+    "b860",
+    "h810"
+  ],
+  "architektura": [
+    "arrow lake"
+  ],
+  "taktowanie rdzenia": [
+    "4.2 ghz (5.3 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "18 rdzeni"
+  ],
+  "typy rdzeni": [
+    "6 rdzeni performance",
+    "12 rdzeni efficient"
+  ],
+  "liczba watkow": [
+    "18 watkow"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "30 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "tak"
+  ],
+  "model ukladu graficznego": [
+    "intel graphics"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-7200"
+  ],
+  "proces litograficzny": [
+    "3 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "125 w"
+  ],
+  "maksymalna moc turbo (mtp)": [
+    "159 w"
+  ],
+  "dodatkowe informacje": [
+    "wersja box"
+  ],
+  "chlodzenie w zestawie": [
+    "nie"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bx80768250k"
+  ],
+  "kod x-kom": [
+    "1505206"
+  ]
+}

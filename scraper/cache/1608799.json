@@ -1,0 +1,56 @@
+{
+  "pojemnosc": [
+    "8000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "256 mb"
+  ],
+  "predkosc obrotowa": [
+    "7200 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "235 mb/s"
+  ],
+  "rodzaj kosci pamieci": [
+    "cmr"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "technologia zapisu cmr",
+    "technologia nasware",
+    "limit obciazenia: 550 tb/rok",
+    "zgodnosc z systemami nas do 8 dyskow"
+  ],
+  "kolor": [
+    "czerwony"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,6 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "715 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "wd8006ffbx"
+  ],
+  "kod x-kom": [
+    "1608799"
+  ]
+}

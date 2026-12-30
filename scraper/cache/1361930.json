@@ -1,0 +1,81 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "277 x 120 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "predkosc obrotowa": [
+    "do 2100 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "rifle bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "35.2 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "59,6 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0,13 a",
+    "0.45 a"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "zywotnosc mtbf": [
+    "80000 h"
+  ],
+  "wysokosc": [
+    "277 mm"
+  ],
+  "szerokosc": [
+    "120 mm"
+  ],
+  "glebokosc": [
+    "52 mm"
+  ],
+  "waga": [
+    "1020 g"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel",
+    "zestaw montazowy amd"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bw027eu"
+  ],
+  "kod x-kom": [
+    "1361930"
+  ]
+}

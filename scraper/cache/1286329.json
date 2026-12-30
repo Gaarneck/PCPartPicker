@@ -1,0 +1,53 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "500 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "6600 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "3500 mb/s"
+  ],
+  "odczyt losowy": [
+    "520,000 iops"
+  ],
+  "zapis losowy": [
+    "890,000 iops"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "wspolczynnik tbw": [
+    "110 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ct500p310ssd8"
+  ],
+  "kod x-kom": [
+    "1286329"
+  ]
+}

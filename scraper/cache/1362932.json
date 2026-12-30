@@ -1,0 +1,64 @@
+{
+  "przeznaczenie produktu": [
+    "pc",
+    "ultrabooki"
+  ],
+  "pojemnosc": [
+    "512 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "3400 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "2000 mb/s"
+  ],
+  "odczyt losowy": [
+    "440,000 iops"
+  ],
+  "zapis losowy": [
+    "550,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "wspolczynnik tbw": [
+    "180 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "odpornosc na wibracje i upadki",
+    "odpornosc na wstrzasy"
+  ],
+  "kolor": [
+    "niebieski"
+  ],
+  "wysokosc": [
+    "3,8 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ssdpr-px600l-512-80"
+  ],
+  "kod x-kom": [
+    "1362932"
+  ]
+}

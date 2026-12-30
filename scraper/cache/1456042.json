@@ -1,0 +1,99 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "podswietlane wentylatory"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx",
+    "eatx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7",
+    "+4 pionowo"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "425 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "170 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "10"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm (tyl)",
+    "3x 120 mm lub 2x 140 mm (gora)",
+    "1x 120/140 mm (dol)",
+    "2x 120 mm (tunel zasilacza)",
+    "3x 120 mm lub 2x 140 mm (lewy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 240 mm (lewy bok) - chlodnica",
+    "1 x 280 mm (lewy bok) - chlodnica",
+    "1 x 360 mm (lewy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "3"
+  ],
+  "zainstalowane wentylatory": [
+    "3x 120 mm (prawy bok) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "montaz zasilacza na dole obudowy"
+  ],
+  "wysokosc": [
+    "506 mm"
+  ],
+  "szerokosc": [
+    "240 mm"
+  ],
+  "glebokosc": [
+    "460 mm"
+  ],
+  "waga": [
+    "10,9 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "cc-9011325-ww"
+  ],
+  "kod x-kom": [
+    "1456042"
+  ]
+}

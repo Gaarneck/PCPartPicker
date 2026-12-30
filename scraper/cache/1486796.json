@@ -1,0 +1,59 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "400 x 122 x 24 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "predkosc obrotowa": [
+    "200 - 2600 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "fluid dynamic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "33 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "90,1 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "124 x 120 x 28 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm",
+    "9-pin usb 2.0 (lcd)"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "dodatkowe informacje": [
+    "zamkniety uklad chlodzenia wodnego",
+    "kolorowy ekran lcd"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ghs2lcd36tw"
+  ],
+  "kod x-kom": [
+    "1486796"
+  ]
+}

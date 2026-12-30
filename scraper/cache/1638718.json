@@ -1,0 +1,100 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 30"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 3"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 3050"
+  ],
+  "rodzaj zlacza": [
+    "pcie 4.0 x16 (tryb x8)"
+  ],
+  "pamiec": [
+    "8 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr6"
+  ],
+  "szyna pamieci": [
+    "128 bit"
+  ],
+  "przepustowosc pamieci": [
+    "224 gb/s"
+  ],
+  "rzeczywiste taktowanie pamieci": [
+    "1750 mhz"
+  ],
+  "efektywne taktowanie pamieci": [
+    "14000 mhz"
+  ],
+  "taktowanie rdzenia": [
+    "1792 mhz"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "1792 mhz"
+  ],
+  "rdzenie cuda": [
+    "2560"
+  ],
+  "procesory strumieniowe": [
+    "2560"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "2"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1 - 2 szt.",
+    "displayport 1.4a - 2 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12 ultimate",
+    "opengl 4.6"
+  ],
+  "zlacze zasilania": [
+    "8 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "450 w"
+  ],
+  "dlugosc": [
+    "198 mm"
+  ],
+  "szerokosc": [
+    "120,6 mm"
+  ],
+  "wysokosc": [
+    "39 mm"
+  ],
+  "format pcb": [
+    "atx"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja szybkiego startu"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kolor": [
+    "czarno - szary"
+  ],
+  "kod producenta": [
+    "gv-n3050wf2ocv2-8gd"
+  ],
+  "kod x-kom": [
+    "1638718"
+  ]
+}

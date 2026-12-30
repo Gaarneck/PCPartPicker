@@ -1,0 +1,59 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "256 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 3.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "3200 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "1300 mb/s"
+  ],
+  "odczyt losowy": [
+    "80,000 iops"
+  ],
+  "zapis losowy": [
+    "250,000 iops"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia s.m.a.r.t."
+  ],
+  "kolor": [
+    "czarno - szary"
+  ],
+  "wysokosc": [
+    "3,8 mm"
+  ],
+  "szerokosc": [
+    "80 mm"
+  ],
+  "glebokosc": [
+    "22 mm"
+  ],
+  "waga": [
+    "7 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ssdpr-px500-256-80-g3"
+  ],
+  "kod x-kom": [
+    "1325039"
+  ]
+}

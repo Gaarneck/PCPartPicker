@@ -1,0 +1,77 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "cieplowody": [
+    "7 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "2x 135 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "do 2000 obr./min"
+  ],
+  "maksymalny poziom halasu": [
+    "35.4 db"
+  ],
+  "rozmiar wentylatora": [
+    "135 x 135 x 25 mm"
+  ],
+  "zlacze": [
+    "4 pin pwm + 3 pin argb"
+  ],
+  "prad zasilajacy": [
+    "0,40 a"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "zywotnosc mtbf": [
+    "300000 h"
+  ],
+  "tdp": [
+    "280 w"
+  ],
+  "wysokosc": [
+    "168 mm"
+  ],
+  "szerokosc": [
+    "136 mm"
+  ],
+  "glebokosc": [
+    "145 mm"
+  ],
+  "waga": [
+    "1,33 kg"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd",
+    "instrukcja instalacji",
+    "srubki montazowe"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bk037"
+  ],
+  "kod x-kom": [
+    "1191851"
+  ]
+}

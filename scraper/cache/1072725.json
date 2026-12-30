@@ -1,0 +1,76 @@
+{
+  "rodzina procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "seria procesora": [
+    "ryzen(tm) 5 7600x"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket am5"
+  ],
+  "obslugiwany chipset": [
+    "x670",
+    "x670e",
+    "b650e",
+    "b650",
+    "a620",
+    "x870",
+    "x870e",
+    "b840",
+    "b850"
+  ],
+  "architektura": [
+    "zen 4"
+  ],
+  "taktowanie rdzenia": [
+    "4.7 ghz (5.3 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "6 rdzeni"
+  ],
+  "liczba watkow": [
+    "12 watkow"
+  ],
+  "odblokowany mnoznik": [
+    "tak"
+  ],
+  "pamiec podreczna": [
+    "38 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "tak"
+  ],
+  "model ukladu graficznego": [
+    "radeon(tm) graphics"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-5200",
+    "ddr5-3600"
+  ],
+  "proces litograficzny": [
+    "5 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "105 w"
+  ],
+  "zastosowane technologie": [
+    "amd expo(tm)",
+    "amd precision boost 2"
+  ],
+  "dodatkowe informacje": [
+    "obsluga pamieci ecc",
+    "wersja box"
+  ],
+  "chlodzenie w zestawie": [
+    "nie"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "100-100000593wof"
+  ],
+  "kod x-kom": [
+    "1072725"
+  ]
+}

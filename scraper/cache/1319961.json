@@ -1,0 +1,69 @@
+{
+  "moc maksymalna": [
+    "1000 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 20+4 (24) pin - 1 szt.",
+    "eps12v / atx (10) pin - 1 szt",
+    "12vhpwr - 1 szt.",
+    "cpu / pci-e (8) pin - 5 szt.",
+    "sata / molex (5) pin - 3 szt."
+  ],
+  "certyfikat": [
+    "cybenetics platinum",
+    "80 plus gold"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)",
+    "przed pradami udarowymi (sip)"
+  ],
+  "uklad pfc (korekcja wspolczynnika mocy)": [
+    "aktywny"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "mtbf> 100 000 godzin"
+  ],
+  "dolaczone akcesoria": [
+    "kabel 20+4-pin - 1 szt.",
+    "kabel 12+4-pin pcie 5.0-12vhpwr - 1 szt.",
+    "kabel cpu 4+4 pin - 2 szt.",
+    "kabel molex - 1 szt.",
+    "kabel pci-e 6+2 pin - 3 szt.",
+    "kabel sata - 2 szt."
+  ],
+  "wysokosc": [
+    "87 mm"
+  ],
+  "szerokosc": [
+    "140 mm"
+  ],
+  "glebokosc": [
+    "150 mm"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ey7a011"
+  ],
+  "kod x-kom": [
+    "1319961"
+  ]
+}

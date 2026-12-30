@@ -1,0 +1,106 @@
+{
+  "budowa sekcji zasilania": [
+    "10+3"
+  ],
+  "chlodzenie sekcji zasilania radiatorem": [
+    "tak (w pelni chlodzona sekcja zasilania aluminiowym radiatorem)"
+  ],
+  "kompatybilnosc z dyskami ssd m.2 z radiatorem": [
+    "tak - brak kolizji"
+  ],
+  "rodzaj chlodzenia chipsetu plyty glownej": [
+    "pasywny"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "gniazdo procesora": [
+    "socket am4"
+  ],
+  "chipset": [
+    "amd b550"
+  ],
+  "architektura procesora": [
+    "zen 3 (4 generacja)",
+    "zen 2 (3 generacja)",
+    "zen+ (2 generacja)",
+    "zen (1 generacja)"
+  ],
+  "typ obslugiwanej pamieci": [
+    "ddr4-3200 mhz",
+    "ddr4-2933 mhz",
+    "ddr4-2666 mhz",
+    "ddr4-2400 mhz",
+    "ddr4-2133 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "4 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "128 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 pcie nvme 4.0 x4 - 1 szt.",
+    "m.2 pcie nvme 3.0 x4 - 1 szt.",
+    "pcie 4.0 x16 - 1 szt.",
+    "pcie 3.0 x16 (tryb x1) - 4 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 2.0 - 2 szt.",
+    "zlacze rgb 4 pin - 3 szt.",
+    "front panel audio",
+    "zlacze wentylatora cpu 4 pin - 2 szt.",
+    "zlacze wentylatora sys/cha - 3 szt.",
+    "zlacze zasilania 8 pin - 1 szt.",
+    "zlacze zasilania 24 pin - 1 szt.",
+    "zlacze modulu tpm - 1 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "hdmi - 1 szt.",
+    "rj45 (lan) 1 gbps - 1 szt.",
+    "usb type-c - 1 szt.",
+    "usb 3.2 gen. 1 type-c - 1 szt.",
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2 - 1 szt.",
+    "usb 2.0 - 4 szt.",
+    "audio jack - 3 szt.",
+    "zlacze anteny wi-fi - 2 szt.",
+    "przycisk q-flash plus - 1 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 10"
+  ],
+  "obsluga wielu kart graficznych": [
+    "nie"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "tak"
+  ],
+  "uklad audio": [
+    "realtek hd audio"
+  ],
+  "lacznosc bezprzewodowa": [
+    "wi-fi 6 (802.11 a/b/g/n/ac/ax)",
+    "bluetooth 5.3"
+  ],
+  "format": [
+    "atx"
+  ],
+  "szerokosc": [
+    "305 mm"
+  ],
+  "wysokosc": [
+    "244 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod x-kom": [
+    "1363725"
+  ]
+}

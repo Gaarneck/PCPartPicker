@@ -1,0 +1,90 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 50"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 4",
+    "nvidia dlss 5"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 5080"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "16 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr7"
+  ],
+  "szyna pamieci": [
+    "256 bit"
+  ],
+  "taktowanie rdzenia": [
+    "2640 mhz"
+  ],
+  "rdzenie cuda": [
+    "10752"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "3"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1b - 1 szt.",
+    "displayport 2.1a - 3 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12 ultimate",
+    "opengl 4.6"
+  ],
+  "zlacze zasilania": [
+    "16 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "850 w"
+  ],
+  "pobor mocy": [
+    "360 w"
+  ],
+  "dlugosc": [
+    "303 mm"
+  ],
+  "szerokosc": [
+    "121 mm"
+  ],
+  "wysokosc": [
+    "49 mm"
+  ],
+  "format pcb": [
+    "atx"
+  ],
+  "dolaczone akcesoria": [
+    "wspornik",
+    "adapter 3x pcie 8-pin do pcie 5.0 12-pin"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarno - srebrny"
+  ],
+  "kod producenta": [
+    "rtx 5080 16g ventus 3x oc black"
+  ],
+  "kod x-kom": [
+    "1602069"
+  ]
+}

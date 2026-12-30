@@ -1,0 +1,41 @@
+{
+  "rodzaj pamieci": [
+    "ddr4 sodimm"
+  ],
+  "pojemnosc calkowita": [
+    "8 gb (1x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "2400 mhz (pc4-19200)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 17"
+  ],
+  "napiecie": [
+    "1,2 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "zielony"
+  ],
+  "kod producenta": [
+    "gr2400s464l17s/8g"
+  ],
+  "kod x-kom": [
+    "410049"
+  ]
+}

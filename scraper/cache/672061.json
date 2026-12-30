@@ -1,0 +1,92 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "2011",
+    "2011-3",
+    "2066",
+    "am3",
+    "am3+",
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium + miedz"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "800 - 1500 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "ebr bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "27 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "49 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 26 mm"
+  ],
+  "zlacze": [
+    "4 pin pwm + 3 pin rgb"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.2 a"
+  ],
+  "podswietlenie": [
+    "rgb"
+  ],
+  "zywotnosc mtbf": [
+    "50000 h"
+  ],
+  "tdp": [
+    "180 w"
+  ],
+  "dodatkowe informacje": [
+    "podswietlany wentylator"
+  ],
+  "wysokosc": [
+    "165 mm"
+  ],
+  "szerokosc": [
+    "140 mm"
+  ],
+  "glebokosc": [
+    "100 mm"
+  ],
+  "waga": [
+    "880 g"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd",
+    "instrukcja instalacji",
+    "dwa wentylatory",
+    "srubki montazowe"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "cnps16x white"
+  ],
+  "kod x-kom": [
+    "672061"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "drgb"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx",
+    "eatx (do 280 mm szerokosci)"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "3 x 2,5\"",
+    "2 x 3,5\"/2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "8"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "380 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "170 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "7"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm (tyl)",
+    "3x 120 mm (gora)",
+    "3x 120 mm (dol)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 360 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 2 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt",
+    "zasilajace - 1 szt."
+  ],
+  "material": [
+    "abs",
+    "aluminium",
+    "stal",
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "otwor wspomagajacy montaz chlodzenia na procesor",
+    "montaz zasilacza na dole obudowy",
+    "panel przedni ze szkla hartowanego",
+    "obsluga plyt z odwroconymi zlaczami"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "588 mm"
+  ],
+  "szerokosc": [
+    "228 mm"
+  ],
+  "glebokosc": [
+    "454 mm"
+  ],
+  "waga": [
+    "14,2 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "geph-194 // ph-es524xtg_dbk01"
+  ],
+  "kod x-kom": [
+    "1349817"
+  ]
+}

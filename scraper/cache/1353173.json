@@ -1,0 +1,82 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "4189",
+    "4677",
+    "4710",
+    "tr4",
+    "strx4",
+    "swrx8",
+    "str5",
+    "sp3",
+    "sp6"
+  ],
+  "rozmiar radiatora": [
+    "124 x 156 x 145 mm"
+  ],
+  "material radiatora": [
+    "aluminium + miedz"
+  ],
+  "cieplowody": [
+    "8 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "400 - 2300 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "dual ball dynamic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "40 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "71,9 cfm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0,12 a"
+  ],
+  "tdp": [
+    "350 w"
+  ],
+  "maksymalna wysokosc pamieci ram": [
+    "53 mm"
+  ],
+  "wysokosc": [
+    "145 mm"
+  ],
+  "szerokosc": [
+    "124 mm"
+  ],
+  "glebokosc": [
+    "155 mm"
+  ],
+  "waga": [
+    "1275 g"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "acfre00133b"
+  ],
+  "kod x-kom": [
+    "1353173"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "123 x 100 x 40 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "cieplowody": [
+    "3 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "1x 92 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "500 - 1800 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "hydraulic bearing"
+  ],
+  "rozmiar wentylatora": [
+    "92 x 92 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "zywotnosc mtbf": [
+    "50000 h"
+  ],
+  "tdp": [
+    "150 w"
+  ],
+  "maksymalna wysokosc pamieci ram": [
+    "bez ograniczen"
+  ],
+  "wysokosc": [
+    "123 mm"
+  ],
+  "szerokosc": [
+    "100 mm"
+  ],
+  "glebokosc": [
+    "65 mm"
+  ],
+  "waga": [
+    "346 g"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "instrukcja instalacji",
+    "zestaw montazowy"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "smx-cpubre-100"
+  ],
+  "kod x-kom": [
+    "700655"
+  ]
+}

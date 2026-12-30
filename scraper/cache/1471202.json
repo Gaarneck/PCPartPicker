@@ -1,0 +1,86 @@
+{
+  "typ obudowy": [
+    "mini tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "podswietlane wentylatory"
+  ],
+  "standard plyty glownej": [
+    "microatx",
+    "itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "1 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "5"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "425 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "170 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "9"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm (tyl)",
+    "3x 120 mm lub 2x 140 mm (gora)",
+    "3x 120 mm (dol)",
+    "2x 120 mm (lewy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 240 mm (lewy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "6"
+  ],
+  "przyciski i regulatory": [
+    "kontroler led",
+    "kontroler wentylatorow",
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 2 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "hd audio (ctia - spk/mic)"
+  ],
+  "material": [
+    "stal spcc"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "414 mm"
+  ],
+  "szerokosc": [
+    "218 mm"
+  ],
+  "glebokosc": [
+    "434 mm"
+  ],
+  "waga": [
+    "5,1 kg"
+  ],
+  "gwarancja": [
+    "12 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "c218m black"
+  ],
+  "kod x-kom": [
+    "1471202"
+  ]
+}

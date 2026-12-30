@@ -1,0 +1,88 @@
+{
+  "seria karty graficznej": [
+    "geforce gt z serii 7"
+  ],
+  "obsluga ray tracingu": [
+    "nie"
+  ],
+  "technika upscalingu": [
+    "brak"
+  ],
+  "uklad graficzny": [
+    "geforce gt 710"
+  ],
+  "rodzaj zlacza": [
+    "pcie 2.0 x16"
+  ],
+  "pamiec": [
+    "2 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr5"
+  ],
+  "szyna pamieci": [
+    "64 bit"
+  ],
+  "przepustowosc pamieci": [
+    "40 gb/s"
+  ],
+  "efektywne taktowanie pamieci": [
+    "5000 mhz"
+  ],
+  "taktowanie rdzenia": [
+    "954 mhz"
+  ],
+  "rdzenie cuda": [
+    "192"
+  ],
+  "typ chlodzenia": [
+    "pasywne"
+  ],
+  "liczba wentylatorow": [
+    "0"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 1.4b - 1 szt.",
+    "dvi-d - 1 szt.",
+    "vga (d-sub) - 1 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "3"
+  ],
+  "obslugiwane biblioteki": [
+    "opengl 4.5"
+  ],
+  "zlacze zasilania": [
+    "brak"
+  ],
+  "rekomendowana moc zasilacza": [
+    "300 w"
+  ],
+  "dlugosc": [
+    "170 mm"
+  ],
+  "szerokosc": [
+    "69 mm"
+  ],
+  "wysokosc": [
+    "39 mm"
+  ],
+  "liczba zajmowanych slotow": [
+    "2 slot"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "gt710-sl-2gd5-brk-evo"
+  ],
+  "kod x-kom": [
+    "1473140"
+  ]
+}

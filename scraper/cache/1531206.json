@@ -1,0 +1,62 @@
+{
+  "przeznaczenie produktu": [
+    "gaming",
+    "pc",
+    "ultrabooki"
+  ],
+  "pojemnosc": [
+    "512 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 3.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "3000 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "1400 mb/s"
+  ],
+  "rodzaj kosci pamieci": [
+    "qlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 600 000 godz"
+  ],
+  "wspolczynnik tbw": [
+    "300 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "3d nand",
+    "odpornosc na wstrzasy"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "3,5 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "waga": [
+    "6 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "agi512gimai298-cb"
+  ],
+  "kod x-kom": [
+    "1531206"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "obslugiwane rodziny procesorow": [
+    "intel core ultra"
+  ],
+  "gniazdo procesora": [
+    "socket 1851"
+  ],
+  "chipset": [
+    "intel h810"
+  ],
+  "typ obslugiwanej pamieci": [
+    "ddr5-4800 mhz"
+  ],
+  "typ obslugiwanej pamieci oc": [
+    "ddr5-6400 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "2 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "128 gb"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 pcie nvme 4.0 x4 - 1 szt.",
+    "pcie 5.0 x16 - 1 szt.",
+    "pcie 4.0 x1 - 2 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 2.0 - 4 szt.",
+    "zlacze argb 3 pin - 3 szt.",
+    "zlacze rgb 4 pin - 1 szt.",
+    "front panel audio",
+    "zlacze wentylatora cpu 4 pin - 1 szt.",
+    "zlacze wentylatora sys/cha - 2 szt.",
+    "zlacze zasilania 8 pin - 1 szt.",
+    "zlacze zasilania 24 pin - 1 szt.",
+    "zlacze modulu tpm - 1 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "hdmi - 1 szt.",
+    "displayport - 1 szt.",
+    "rj45 (lan) 2.5 gbps - 1 szt.",
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 2.0 - 2 szt.",
+    "audio jack - 3 szt."
+  ],
+  "uklad audio": [
+    "realtek alc897"
+  ],
+  "format": [
+    "matx"
+  ],
+  "szerokosc": [
+    "220 mm"
+  ],
+  "wysokosc": [
+    "243 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "pro h810m-b"
+  ],
+  "kod x-kom": [
+    "1363696"
+  ]
+}

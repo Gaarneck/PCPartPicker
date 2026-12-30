@@ -1,0 +1,50 @@
+{
+  "seria": [
+    "beast"
+  ],
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "128 gb (4x32 gb)"
+  ],
+  "pojemnosc kosci": [
+    "32 gb"
+  ],
+  "liczba modulow": [
+    "4"
+  ],
+  "taktowanie": [
+    "3600 mhz (pc4-28800)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 18"
+  ],
+  "timingi": [
+    "cl18-22-22"
+  ],
+  "napiecie": [
+    "1,35 v"
+  ],
+  "obslugiwane profile oc": [
+    "intel xmp"
+  ],
+  "chlodzenie": [
+    "radiator"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "kf436c18bbk4/128"
+  ],
+  "kod x-kom": [
+    "667531"
+  ]
+}

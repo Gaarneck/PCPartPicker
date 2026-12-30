@@ -1,0 +1,117 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "metal"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "6 x 2,5\" (konwertowalne z 3 zatok 3,5\")",
+    "3 x 3,5\""
+  ],
+  "miejsca na zewnetrzne dyski/napedy": [
+    "2 x 5,25''"
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "280 mm",
+    "425 mm (bez klatek hdd)"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "165 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "6"
+  ],
+  "opcje montazu wentylatorow": [
+    "2x 120/140 mm (przod)",
+    "1x 120 mm (tyl)",
+    "3x 120 mm lub 2x 140 mm (gora)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (przod) - chlodnica",
+    "1 x 140 mm (przod) - chlodnica",
+    "1 x 240 mm (przod) - chlodnica",
+    "1 x 280 mm (przod) - chlodnica",
+    "1 x 360 mm (przod) - chlodnica",
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "2"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 140 mm (przod)",
+    "1x 120 mm (tyl)"
+  ],
+  "przyciski i regulatory": [
+    "kontroler wentylatorow",
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt.",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "material": [
+    "stal",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "czarno - srebrny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "otwor wspomagajacy montaz chlodzenia na procesor",
+    "montaz zasilacza na dole obudowy",
+    "filtry antykurzowe",
+    "wyjmowana klatka hdd",
+    "maty wyciszajace",
+    "zdejmowany gorny panel",
+    "zdejmowany przedni panel",
+    "regulacja wentylatorow na zewnatrz obudowy",
+    "kontroler / hub wentylatorow",
+    "mozliwosc montazu chlodzenia wodnego"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "470 mm"
+  ],
+  "szerokosc": [
+    "220 mm"
+  ],
+  "glebokosc": [
+    "492 mm"
+  ],
+  "waga": [
+    "7,5 kg"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "bg022"
+  ],
+  "kod x-kom": [
+    "343848"
+  ]
+}

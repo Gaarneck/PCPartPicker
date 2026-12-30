@@ -1,0 +1,92 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "podswietlane wentylatory"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "1 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7",
+    "+2 pionowo"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "400 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "180 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "7"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm (tyl)",
+    "3x 120 mm (tunel zasilacza)",
+    "3x 120 mm (lewy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (tyl) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "2"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 120 mm (tyl) - podswietlenie argb",
+    "1x 120 mm (dol) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "kontroler argb"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "hd audio (ctia - spk/mic)"
+  ],
+  "material": [
+    "szklo hartowane",
+    "stal spcc"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "montaz zasilacza na dole obudowy",
+    "filtr antykurzowy"
+  ],
+  "dolaczone akcesoria": [
+    "filtr przeciwpylowy"
+  ],
+  "wysokosc": [
+    "440 mm"
+  ],
+  "szerokosc": [
+    "232 mm"
+  ],
+  "glebokosc": [
+    "480 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "x-cs-trifecta-b"
+  ],
+  "kod x-kom": [
+    "1503610"
+  ]
+}

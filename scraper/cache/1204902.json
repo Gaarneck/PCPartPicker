@@ -1,0 +1,117 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "m-atx",
+    "itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "4 x 3,5\"/2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "410 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "180 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "10"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120/140 mm (tyl)",
+    "3x 120 mm lub 2x 140 mm (gora)",
+    "2x 120 mm (dol)",
+    "1x 120 mm, bez klatki hdd (dol)",
+    "3x 120 mm (prawy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 140 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 120 mm (prawy bok) - chlodnica",
+    "1 x 240 mm (prawy bok) - chlodnica",
+    "1 x 360 mm (prawy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "4"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 120 mm (tyl) - podswietlenie argb",
+    "3x 120 mm (prawy bok)"
+  ],
+  "przyciski i regulatory": [
+    "kontroler led",
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt"
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "otwor wspomagajacy montaz chlodzenia na procesor",
+    "montaz zasilacza na dole obudowy",
+    "filtry antykurzowe",
+    "wyjmowana klatka hdd",
+    "panel przedni ze szkla hartowanego",
+    "zdejmowany gorny panel",
+    "zdejmowany przedni panel",
+    "kompatybilnosc z systemem oswietlenia asus aura",
+    "kompatybilnosc z systemem oswietlenia msi",
+    "kompatybilnosc z systemem oswietlenia gigabyte",
+    "kompatybilnosc z systemem oswietlenia asrock polychrome",
+    "latwosc demontazu",
+    "adresowalne swiatla rgb",
+    "gumowe stopki",
+    "filtr antykurzowy",
+    "obudowa modularna"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "500 mm"
+  ],
+  "szerokosc": [
+    "236 mm"
+  ],
+  "glebokosc": [
+    "444 mm"
+  ],
+  "waga": [
+    "9 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "smxc040"
+  ],
+  "kod x-kom": [
+    "1204902"
+  ]
+}

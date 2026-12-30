@@ -1,0 +1,17 @@
+{# Small pieces used by several pages. #}
+
+{# An icon from static/icons.svg. `name` is a category or a step of a build. #}
+{% macro icon(name) -%}
+{% set names = {"Storage": "SSD", "Cooler": "AirCooler", "Included": "AirCooler"} -%}
+<svg class="icon" aria-hidden="true"><use href="{{ url_for('static', filename='icons.svg') }}#{{ names.get(name, name) }}"></use></svg>
+{%- endmacro %}
+
+{% macro tier_badge(tier) -%}
+{% if tier %}<span class="badge badge-{{ tier }}">{{ tier }}</span>{% endif %}
+{%- endmacro %}
+
+{# One fan of the drawing. It turns while its part is highlighted and during a search. #}
+{% macro fan(x, y, r) -%}
+<g transform="translate({{ x }} {{ y }})"><circle r="{{ r }}"/><g class="fan"><circle r="{{ r * 0.2 }}"/>
+{%- for angle in (0, 120, 240) %}<path transform="rotate({{ angle }})" d="M0 {{ -r * 0.2 }}Q{{ r * 0.7 }} {{ -r * 0.35 }} {{ r * 0.45 }} {{ -r * 0.75 }}"/>{% endfor %}</g></g>
+{%- endmacro %}

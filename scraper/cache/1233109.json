@@ -1,0 +1,99 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "standard plyty glownej": [
+    "atx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "1 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "330 mm",
+    "360 mm (bez wentylatora)"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "175 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "8"
+  ],
+  "opcje montazu wentylatorow": [
+    "3x 120 mm lub 3x 140 mm (przod)",
+    "1x 120 mm lub 1x 140 mm (tyl)",
+    "2x 120 mm lub 2x 140 mm (gora)",
+    "2x 120 mm (dol)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 240 mm (przod) - chlodnica",
+    "1 x 280 mm (przod) - chlodnica",
+    "1 x 360 mm (przod) - chlodnica",
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "4"
+  ],
+  "zainstalowane wentylatory": [
+    "3x 140 mm (przod) - podswietlenie argb",
+    "1x 140 mm (tyl) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "kontroler led",
+    "power"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 1 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 2 szt."
+  ],
+  "material": [
+    "szklo"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "montaz zasilacza na dole obudowy",
+    "filtry antykurzowe"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja montazu",
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "456 mm"
+  ],
+  "szerokosc": [
+    "230 mm"
+  ],
+  "glebokosc": [
+    "418 mm"
+  ],
+  "waga": [
+    "5 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "at-breeze-mg-argb-20-000000-0002"
+  ],
+  "kod x-kom": [
+    "1233109"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "budowa sekcji zasilania": [
+    "12+1+1"
+  ],
+  "chlodzenie sekcji zasilania radiatorem": [
+    "tak (w pelni chlodzona sekcja zasilania aluminiowym radiatorem)"
+  ],
+  "kompatybilnosc z dyskami ssd m.2 z radiatorem": [
+    "tak - brak kolizji"
+  ],
+  "rodzaj chlodzenia chipsetu plyty glownej": [
+    "pasywny"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "intel core i9",
+    "intel core i7",
+    "intel core i5",
+    "intel core i3",
+    "intel celeron",
+    "intel pentium"
+  ],
+  "gniazdo procesora": [
+    "socket 1700"
+  ],
+  "chipset": [
+    "intel z790"
+  ],
+  "architektura procesora": [
+    "raptor lake refresh (14 generacja)",
+    "raptor lake (13 generacja)",
+    "alder lake-s (12 generacja)"
+  ],
+  "typ obslugiwanej pamieci": [
+    "ddr5-5600 mhz",
+    "ddr5-5400 mhz",
+    "ddr5-5200 mhz",
+    "ddr5-4800 mhz",
+    "ddr5-4400 mhz"
+  ],
+  "typ obslugiwanej pamieci oc": [
+    "ddr5-7600 mhz",
+    "ddr5-7400 mhz",
+    "ddr5-7200 mhz",
+    "ddr5-7000 mhz",
+    "ddr5-6800 mhz",
+    "ddr5-6600 mhz",
+    "ddr5-6400 mhz",
+    "ddr5-6200 mhz",
+    "ddr5-6000 mhz",
+    "ddr5-5800 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "4 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "192 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 pcie nvme 4.0 x4 - 2 szt.",
+    "m.2 pcie nvme 4.0 x4 / sata - 1 szt.",
+    "pcie 5.0 x16 - 1 szt.",
+    "pcie 4.0 x16 (tryb x4) - 1 szt.",
+    "pcie 3.0 x16 (tryb x1) - 1 szt.",
+    "pcie 3.0 x1 - 2 szt.",
+    "usb 3.2 gen. 1 typu-c - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 2.0 - 2 szt.",
+    "zlacze argb 3 pin - 2 szt.",
+    "front panel audio",
+    "zlacze wyjscia s/pdif - 1 szt.",
+    "zlacze wentylatora cpu 4 pin - 2 szt.",
+    "zlacze wentylatora sys/cha - 4 szt.",
+    "zlacze zasilania 8 pin - 2 szt.",
+    "zlacze zasilania 24 pin - 1 szt.",
+    "zlacze modulu tpm - 1 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "hdmi - 1 szt.",
+    "displayport - 1 szt.",
+    "rj45 (lan) 2.5 gbps - 1 szt.",
+    "usb 3.2 gen. 2 type-c - 1 szt.",
+    "usb 3.2 gen. 1 - 4 szt.",
+    "usb 3.2 gen. 2 - 1 szt.",
+    "usb 2.0 - 2 szt.",
+    "ps/2 klawiatura/mysz - 1 szt.",
+    "audio jack - 3 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 5",
+    "raid 10"
+  ],
+  "obsluga wielu kart graficznych": [
+    "nie"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "tak"
+  ],
+  "uklad audio": [
+    "realtek hd audio"
+  ],
+  "lacznosc bezprzewodowa": [
+    "nie"
+  ],
+  "format": [
+    "atx"
+  ],
+  "szerokosc": [
+    "244 mm"
+  ],
+  "wysokosc": [
+    "305 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod x-kom": [
+    "1243721"
+  ]
+}

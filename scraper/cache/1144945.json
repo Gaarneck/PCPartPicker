@@ -1,0 +1,38 @@
+{
+  "rodzaj pamieci": [
+    "ddr3"
+  ],
+  "pojemnosc calkowita": [
+    "8 gb (1x8 gb)"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "1600 mhz (pc3-12800)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 11"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "zielony"
+  ],
+  "gwarancja": [
+    "120 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "dim8gbn12800/3-sb"
+  ],
+  "kod x-kom": [
+    "1144945"
+  ]
+}

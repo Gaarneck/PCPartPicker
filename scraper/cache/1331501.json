@@ -1,0 +1,65 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "125 x 110 x 162 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "cieplowody": [
+    "6 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "rodzaj lozyska": [
+    "fluid dynamic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "25.6 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "88,9 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 28 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm",
+    "9-pin usb 2.0 (rgb)"
+  ],
+  "napiecie zasilajace": [
+    "5 v"
+  ],
+  "prad zasilajacy": [
+    "0.35 a"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy intel & amd"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "peerless assassin 120 digital black"
+  ],
+  "kod x-kom": [
+    "1331501"
+  ]
+}

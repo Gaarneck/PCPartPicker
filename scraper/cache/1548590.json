@@ -1,0 +1,74 @@
+{
+  "przeznaczenie produktu": [
+    "pc",
+    "ultrabooki",
+    "konsole mobilne"
+  ],
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "7150 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "6450 mb/s"
+  ],
+  "odczyt losowy": [
+    "700,000 iops"
+  ],
+  "zapis losowy": [
+    "1,100,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "qlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "wspolczynnik tbw": [
+    "400 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia s.m.a.r.t.",
+    "technologia trim",
+    "256-bitowe szyfrowanie danych aes",
+    "temperatura pracy 0degc - 70degc",
+    "technologia host memory buffer",
+    "oprogramowanie zarzadzajace samsung magician",
+    "kontroler samsung piccolo-q controller",
+    "odpornosc na wstrzasy"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "2,38 mm"
+  ],
+  "szerokosc": [
+    "22,15 mm"
+  ],
+  "glebokosc": [
+    "80,15 mm"
+  ],
+  "waga": [
+    "6 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "mz-v9v1t0bw"
+  ],
+  "kod x-kom": [
+    "1548590"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1366",
+    "1200",
+    "1700",
+    "1851",
+    "am2",
+    "am3",
+    "fm1",
+    "fm2",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "274 x 120 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "600 - 1800 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "sleeve bearing (slizgowe)",
+    "ceramic bearing and shaft"
+  ],
+  "maksymalny poziom halasu": [
+    "36.9 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "58 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "zywotnosc mtbf": [
+    "40000 h"
+  ],
+  "tdp": [
+    "260 w"
+  ],
+  "wysokosc": [
+    "53 mm"
+  ],
+  "szerokosc": [
+    "240 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "infinitev240-black"
+  ],
+  "kod x-kom": [
+    "1486829"
+  ]
+}

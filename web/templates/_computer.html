@@ -1,0 +1,36 @@
+{# Drawing of a computer. static/app.js highlights the group whose data-part is being edited. #}
+{% from "_macros.html" import fan %}
+<svg class="computer" viewBox="0 0 320 304" role="img" aria-label="Drawing of a computer with its parts">
+  <g data-part="Case">
+    <rect x="20" y="10" width="280" height="278" rx="14"/>
+    <path d="M46 288v8h26v-8M248 288v8h26v-8M240 10v278"/>
+    {{ fan(270, 60, 19) }}{{ fan(270, 110, 19) }}{{ fan(270, 160, 19) }}
+  </g>
+  <g data-part="Motherboard">
+    <rect x="42" y="72" width="180" height="142" rx="6"/>
+    <path d="M42 84h16v46H42M70 84h22M70 90h16M70 144h18M196 156h16"/>
+  </g>
+  <g data-part="Cooler">
+    <path d="M112 58c0 20 4 18 4 36M136 58c0 20-4 18-4 36"/>
+    <rect x="46" y="24" width="172" height="34" rx="5"/>
+    {{ fan(82, 41, 13) }}{{ fan(132, 41, 13) }}{{ fan(182, 41, 13) }}
+  </g>
+  <g data-part="CPU">
+    <rect x="104" y="94" width="40" height="40" rx="4"/><rect x="114" y="104" width="20" height="20" rx="2"/>
+  </g>
+  <g data-part="RAM">
+    {% for x in (164, 176, 188, 200) %}<rect x="{{ x }}" y="84" width="7" height="58" rx="1.5"/>{% endfor %}
+  </g>
+  <g data-part="Storage">
+    <rect x="102" y="144" width="56" height="12" rx="2"/><path d="M112 150h10M130 150h10"/>
+  </g>
+  <g data-part="GPU">
+    <rect x="42" y="168" width="188" height="36" rx="6"/>
+    {{ fan(78, 186, 13) }}{{ fan(136, 186, 13) }}{{ fan(194, 186, 13) }}
+  </g>
+  <g data-part="PSU">
+    <path class="wire" d="M142 242c34 0 14-26 48-26v-12"/>
+    <rect x="42" y="228" width="100" height="46" rx="5"/>{{ fan(72, 251, 15) }}
+    <path d="M102 240v22M110 240v22M118 240v22M126 240v22"/>
+  </g>
+</svg>

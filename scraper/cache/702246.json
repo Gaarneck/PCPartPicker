@@ -1,0 +1,68 @@
+{
+  "rodzina procesorow": [
+    "intel pentium"
+  ],
+  "seria procesora": [
+    "g7400"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket 1700"
+  ],
+  "obslugiwany chipset": [
+    "b660",
+    "h610",
+    "h670",
+    "z690"
+  ],
+  "rekomendowany chipset": [
+    "b660"
+  ],
+  "architektura": [
+    "alder lake (12 generacja)"
+  ],
+  "taktowanie rdzenia": [
+    "3.7 ghz"
+  ],
+  "liczba rdzeni fizycznych": [
+    "2 rdzenie"
+  ],
+  "typy rdzeni": [
+    "2 rdzenie performance"
+  ],
+  "liczba watkow": [
+    "4 watki"
+  ],
+  "odblokowany mnoznik": [
+    "nie"
+  ],
+  "pamiec podreczna": [
+    "6 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "tak"
+  ],
+  "model ukladu graficznego": [
+    "intel uhd graphics 710"
+  ],
+  "proces litograficzny": [
+    "10 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "46 w"
+  ],
+  "dodatkowe informacje": [
+    "wersja box"
+  ],
+  "chlodzenie w zestawie": [
+    "tak"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bx80715g7400"
+  ],
+  "kod x-kom": [
+    "702246"
+  ]
+}

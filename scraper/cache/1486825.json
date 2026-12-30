@@ -1,0 +1,49 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "1x 130 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "do 2100 obr./min"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "43 cfm"
+  ],
+  "zlacze": [
+    "3-pin"
+  ],
+  "podswietlenie": [
+    "rgb"
+  ],
+  "wysokosc": [
+    "85 mm"
+  ],
+  "szerokosc": [
+    "130 mm"
+  ],
+  "glebokosc": [
+    "130 mm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "rm-c03"
+  ],
+  "kod x-kom": [
+    "1486825"
+  ]
+}

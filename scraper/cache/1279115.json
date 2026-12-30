@@ -1,0 +1,84 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "2011",
+    "2066",
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium + miedz"
+  ],
+  "cieplowody": [
+    "4 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "1x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "500 - 1800 obr./min"
+  ],
+  "maksymalny poziom halasu": [
+    "26.8 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "65 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm",
+    "+ 3 pin argb"
+  ],
+  "napiecie zasilajace": [
+    "12 v",
+    "5 v"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "zywotnosc mtbf": [
+    "40000 h"
+  ],
+  "tdp": [
+    "210 w"
+  ],
+  "dodatkowe informacje": [
+    "brak mozliwosci sterowania podswietleniem",
+    "miedziana podstawa"
+  ],
+  "wysokosc": [
+    "160 mm"
+  ],
+  "szerokosc": [
+    "124 mm"
+  ],
+  "glebokosc": [
+    "93 mm"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy intel & amd"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "cl-p119-al12sw-a"
+  ],
+  "kod x-kom": [
+    "1279115"
+  ]
+}

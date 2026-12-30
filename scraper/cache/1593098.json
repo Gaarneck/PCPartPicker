@@ -1,0 +1,77 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "399,5 x 120 x 30 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "0 - 1800 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "self-stabilising oil-pressure bearing (sso)",
+    "ceramic bearing and shaft"
+  ],
+  "maksymalny poziom halasu": [
+    "22.5 db"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.15 a"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "wysokosc": [
+    "55 mm"
+  ],
+  "szerokosc": [
+    "120 mm"
+  ],
+  "glebokosc": [
+    "55 mm"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd",
+    "plyn chlodzacy",
+    "pompa",
+    "srubki montazowe",
+    "waz",
+    "trzy wentylatory",
+    "system mocowania secufirm2+(tm)",
+    "kabel rozdzielajacy wentylatory 1 do 3"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "nl-lc1-36"
+  ],
+  "kod x-kom": [
+    "1593098"
+  ]
+}

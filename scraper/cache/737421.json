@@ -1,0 +1,50 @@
+{
+  "seria": [
+    "impact"
+  ],
+  "rodzaj pamieci": [
+    "ddr5 sodimm"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (1x32 gb)"
+  ],
+  "pojemnosc kosci": [
+    "32 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "4800 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 38"
+  ],
+  "timingi": [
+    "cl38-38-38"
+  ],
+  "napiecie": [
+    "1,1 v"
+  ],
+  "obslugiwane profile oc": [
+    "intel xmp"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "kf548s38ib-32"
+  ],
+  "kod x-kom": [
+    "737421"
+  ]
+}

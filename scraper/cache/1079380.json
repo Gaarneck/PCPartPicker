@@ -1,0 +1,49 @@
+{
+  "pojemnosc": [
+    "16000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "256 mb"
+  ],
+  "predkosc obrotowa": [
+    "7200 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "270 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "2 500 000 godz"
+  ],
+  "dodatkowe informacje": [
+    "technologia zapisu cmr",
+    "zgodnosc z systemami nas",
+    "seagate rescue services (uslugi odzyskiwania danych)"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "101,85 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "670 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "st16000nt001"
+  ],
+  "kod x-kom": [
+    "1079380"
+  ]
+}

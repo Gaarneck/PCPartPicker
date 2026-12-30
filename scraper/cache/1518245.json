@@ -1,0 +1,74 @@
+{
+  "przeznaczenie produktu": [
+    "gaming",
+    "pc",
+    "playstation 5",
+    "konsole mobilne"
+  ],
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "7400 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "6400 mb/s"
+  ],
+  "odczyt losowy": [
+    "1,000,000 iops"
+  ],
+  "zapis losowy": [
+    "1,000,000 iops"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "wspolczynnik tbw": [
+    "600 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "temperatura pracy 0degc - 70degc",
+    "temperatura przechowywania -40degc - 85degc",
+    "technologia host memory buffer",
+    "technologia single-level cell",
+    "dolaczony adapter zapewniajacy kompatybilnosc z gniazdami m.2 2280",
+    "odpornosc na wstrzasy"
+  ],
+  "dolaczone akcesoria": [
+    "adapter z m.2 2230 na m.2 2280"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "2,45 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "30 mm",
+    "80 mm (adapter)"
+  ],
+  "waga": [
+    "9,5 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "lnmplyx001t-rnnng"
+  ],
+  "kod x-kom": [
+    "1518245"
+  ]
+}

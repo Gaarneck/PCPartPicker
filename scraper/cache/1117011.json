@@ -1,0 +1,66 @@
+{
+  "rodzina procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "seria procesora": [
+    "ryzen(tm) 7 7800x3d"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket am5"
+  ],
+  "obslugiwany chipset": [
+    "x670",
+    "x670e",
+    "b650e",
+    "b650"
+  ],
+  "architektura": [
+    "zen 4"
+  ],
+  "taktowanie rdzenia": [
+    "4.2 ghz (5.0 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "8 rdzeni"
+  ],
+  "liczba watkow": [
+    "16 watkow"
+  ],
+  "pamiec podreczna": [
+    "104 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "tak"
+  ],
+  "model ukladu graficznego": [
+    "radeon(tm) graphics"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-5200"
+  ],
+  "proces litograficzny": [
+    "5 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "120 w"
+  ],
+  "zastosowane technologie": [
+    "amd 3d v-cache(tm)",
+    "amd expo(tm)"
+  ],
+  "dodatkowe informacje": [
+    "wersja box"
+  ],
+  "chlodzenie w zestawie": [
+    "nie"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "100-100000910wof"
+  ],
+  "kod x-kom": [
+    "1117011"
+  ]
+}

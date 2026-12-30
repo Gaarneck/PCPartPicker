@@ -1,0 +1,101 @@
+{
+  "typ obudowy": [
+    "mini tower"
+  ],
+  "panel boczny": [
+    "z oknem"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "microatx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "3 x 2,5\"",
+    "3 x 3,5\"/2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "5"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "350 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "185 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "10"
+  ],
+  "opcje montazu wentylatorow": [
+    "2x 120/140 mm lub 1x 200 mm (przod)",
+    "1x 120/140 mm (tyl)",
+    "4x 120 mm lub 2x 140 mm (gora)",
+    "2x 120/140 mm (prawy bok)",
+    "2x 120/140 mm (lewy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 240 mm (przod) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 240 mm (lewy bok) - chlodnica",
+    "1 x 240 mm (prawy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "1"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 200 mm (przod)"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt.",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "material": [
+    "stal",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "montaz zasilacza na dole obudowy",
+    "zdejmowany gorny panel",
+    "zdejmowany przedni panel",
+    "mozliwosc montazu chlodzenia wodnego"
+  ],
+  "dolaczone akcesoria": [
+    "komplet srubek i elementow montazowych"
+  ],
+  "wysokosc": [
+    "336 mm"
+  ],
+  "szerokosc": [
+    "320 mm"
+  ],
+  "glebokosc": [
+    "424 mm"
+  ],
+  "waga": [
+    "6,5 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ca-1d5-00s1wn-00"
+  ],
+  "kod x-kom": [
+    "569205"
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "budowa sekcji zasilania": [
+    "14+2+1"
+  ],
+  "chlodzenie sekcji zasilania radiatorem": [
+    "tak (w pelni chlodzona sekcja zasilania aluminiowym radiatorem)",
+    "tak (czesciowo chlodzona sekcja zasilania aluminiowym radiatorem)"
+  ],
+  "kompatybilnosc z dyskami ssd m.2 z radiatorem": [
+    "tak - brak kolizji"
+  ],
+  "rodzaj chlodzenia chipsetu plyty glownej": [
+    "pasywny"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "gniazdo procesora": [
+    "socket am5"
+  ],
+  "chipset": [
+    "x870e"
+  ],
+  "architektura procesora": [
+    "zen 5 (6 generacja)"
+  ],
+  "typ obslugiwanej pamieci": [
+    "ddr5-9200 mhz",
+    "ddr5-9066 mhz",
+    "ddr5-8800 mhz",
+    "ddr5-8666 mhz",
+    "ddr5-8600 mhz",
+    "ddr5-7600 mhz",
+    "ddr5-7400 mhz",
+    "ddr5-7200 mhz",
+    "ddr5-7000 mhz",
+    "ddr5-6800 mhz",
+    "ddr5-6600 mhz",
+    "ddr5-6400 mhz",
+    "ddr5-6200 mhz",
+    "ddr5-6000 mhz",
+    "ddr5-5800 mhz",
+    "ddr5-5600 mhz",
+    "ddr5-5400 mhz",
+    "ddr5-5200 mhz",
+    "ddr5-5000 mhz",
+    "ddr5-4800 mhz",
+    "ddr5-4400 mhz",
+    "ddr5-4000 mhz"
+  ],
+  "typ obslugiwanej pamieci oc": [
+    "ddr5-8200 mhz",
+    "ddr5-5600 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "4 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "256 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 - 3 szt.",
+    "pcie 5.0 x16 - 1 szt.",
+    "pcie 4.0 x16 - 2 szt.",
+    "pcie 4.0 x1 - 1 szt.",
+    "usb 3.2 gen. 2x2 typu-c - 1 szt.",
+    "usb 3.2 gen. 1 - 4 szt.",
+    "usb 2.0 - 6 szt.",
+    "zlacze argb 3 pin - 3 szt.",
+    "zlacze rgb 4 pin - 1 szt.",
+    "front panel audio",
+    "zlacze wentylatora cpu 4 pin - 1 szt.",
+    "zlacze wentylatora sys/cha - 6 szt.",
+    "zlacze pompy aio - 1 szt.",
+    "zlacze zasilania 8 pin - 3 szt.",
+    "zlacze zasilania 24 pin - 1 szt.",
+    "zlacze modulu tpm - 1 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "hdmi - 1 szt.",
+    "rj45 (lan) - 1 szt.",
+    "usb 3.2 gen. 2x2 type-c - 1 szt.",
+    "usb 4 type-c - 1 szt.",
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb 3.2 gen. 2 - 2 szt.",
+    "usb 2.0 - 4 szt.",
+    "audio jack - 3 szt.",
+    "zlacze anteny wi-fi - 2 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 5",
+    "raid 10"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "tak"
+  ],
+  "uklad audio": [
+    "realtek alc897"
+  ],
+  "lacznosc bezprzewodowa": [
+    "wi-fi 7 (802.11 be)"
+  ],
+  "format": [
+    "atx"
+  ],
+  "szerokosc": [
+    "243 mm"
+  ],
+  "wysokosc": [
+    "305 mm"
+  ],
+  "dolaczone akcesoria": [
+    "elementy montazowe"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod x-kom": [
+    "1344269"
+  ]
+}

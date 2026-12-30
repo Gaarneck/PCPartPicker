@@ -1,0 +1,35 @@
+{
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "8 gb (1x8 gb)"
+  ],
+  "pojemnosc kosci": [
+    "8 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "3200 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 22"
+  ],
+  "napiecie": [
+    "1,2 v"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "gwarancja": [
+    "dozywotnia (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "sp008gblfu320x02"
+  ],
+  "kod x-kom": [
+    "1348671"
+  ]
+}

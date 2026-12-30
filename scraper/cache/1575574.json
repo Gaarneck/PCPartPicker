@@ -1,0 +1,48 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "250 gb"
+  ],
+  "format": [
+    "2.5\""
+  ],
+  "interfejs": [
+    "2,5\" sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "545 mb/s"
+  ],
+  "dodatkowe informacje": [
+    "temperatura pracy 0degc - 70degc",
+    "3d nand",
+    "oprogramowanie zarzadzajace sandisk dashboard",
+    "pamiec podreczna slc",
+    "odpornosc na wstrzasy"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "6,86 mm"
+  ],
+  "szerokosc": [
+    "69,85 mm"
+  ],
+  "glebokosc": [
+    "100,3 mm"
+  ],
+  "waga": [
+    "32,7 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "sdss31250gbb-000g0"
+  ],
+  "kod x-kom": [
+    "1575574"
+  ]
+}

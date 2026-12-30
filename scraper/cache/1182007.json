@@ -1,0 +1,36 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "am4",
+    "am5"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "rodzaj lozyska": [
+    "sealed precision fdb"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ga2p36w"
+  ],
+  "kod x-kom": [
+    "1182007"
+  ]
+}

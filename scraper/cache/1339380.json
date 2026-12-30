@@ -1,0 +1,88 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "120 x 60 x 152 mm"
+  ],
+  "material radiatora": [
+    "aluminium + miedz"
+  ],
+  "cieplowody": [
+    "4 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "1x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "500 - 1750 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "fluid dynamic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "25 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "61 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4 pin pwm + 3 pin argb",
+    "9-pin usb 2.0 (rgb)"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.25 a"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "maksymalna wysokosc pamieci ram": [
+    "bez ograniczen"
+  ],
+  "dodatkowe informacje": [
+    "wyswietlacz lcd"
+  ],
+  "wysokosc": [
+    "159 mm"
+  ],
+  "szerokosc": [
+    "97 mm"
+  ],
+  "glebokosc": [
+    "126 mm"
+  ],
+  "waga": [
+    "862 g"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy intel & amd"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "r-ak400-whapmn-g"
+  ],
+  "kod x-kom": [
+    "1339380"
+  ]
+}

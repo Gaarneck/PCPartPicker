@@ -1,0 +1,65 @@
+{
+  "rodzina procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "seria procesora": [
+    "threadripper pro 5995wx"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket swrx8"
+  ],
+  "architektura": [
+    "zen 3"
+  ],
+  "taktowanie rdzenia": [
+    "2.7 ghz (4.5 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "64 rdzenie"
+  ],
+  "liczba watkow": [
+    "128 watkow"
+  ],
+  "odblokowany mnoznik": [
+    "nie"
+  ],
+  "pamiec podreczna": [
+    "288 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "nie"
+  ],
+  "model ukladu graficznego": [
+    "brak"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr4-3200 (pc4-25600)",
+    "ddr4-2933 (pc4-23466)",
+    "ddr4-2667 (pc4-21333)",
+    "ddr4-2666 (pc4-21333)",
+    "ddr4-2400 (pc4-19200)",
+    "ddr4-2133 (pc4-17000)",
+    "ddr4-1866 (pc4-14900)"
+  ],
+  "proces litograficzny": [
+    "7 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "280 w"
+  ],
+  "dodatkowe informacje": [
+    "wersja box"
+  ],
+  "chlodzenie w zestawie": [
+    "nie"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "100-100000444wof"
+  ],
+  "kod x-kom": [
+    "1065198"
+  ]
+}

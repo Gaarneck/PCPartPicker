@@ -1,0 +1,89 @@
+{
+  "obslugiwane rodziny procesorow": [
+    "amd ryzen(tm)"
+  ],
+  "gniazdo procesora": [
+    "socket am4"
+  ],
+  "chipset": [
+    "amd a520"
+  ],
+  "architektura procesora": [
+    "zen 3 (4 generacja)",
+    "zen 2 (3 generacja)"
+  ],
+  "typ obslugiwanej pamieci": [
+    "ddr4-3200 mhz",
+    "ddr4-2933 mhz",
+    "ddr4-2400 mhz",
+    "ddr4-2133 mhz"
+  ],
+  "typ obslugiwanej pamieci oc": [
+    "ddr4-5200 mhz",
+    "ddr4-5100 mhz",
+    "ddr4-5000 mhz",
+    "ddr4-4866 mhz",
+    "ddr4-4600 mhz",
+    "ddr4-4400 mhz",
+    "ddr4-4000 mhz",
+    "ddr4-3600 mhz",
+    "ddr4-3333 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "2 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "64 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 - 1 szt.",
+    "pcie 3.0 x16 - 1 szt.",
+    "pcie 3.0 x1 - 1 szt.",
+    "usb 3.2 gen. 2 - 1 szt.",
+    "usb 2.0 - 1 szt.",
+    "front panel audio"
+  ],
+  "zewnetrzne zlacza": [
+    "dvi-d - 1 szt.",
+    "hdmi - 2 szt.",
+    "displayport - 1 szt.",
+    "rj45 (lan) - 1 szt.",
+    "usb 3.2 gen. 2 - 4 szt.",
+    "usb 2.0 - 2 szt.",
+    "audio jack - 3 szt.",
+    "przycisk q-flash plus - 1 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1",
+    "raid 10"
+  ],
+  "obsluga wielu kart graficznych": [
+    "nie"
+  ],
+  "uklad audio": [
+    "realtek alc887"
+  ],
+  "lacznosc bezprzewodowa": [
+    "nie"
+  ],
+  "format": [
+    "mitx"
+  ],
+  "szerokosc": [
+    "170 mm"
+  ],
+  "wysokosc": [
+    "170 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod x-kom": [
+    "609273"
+  ]
+}

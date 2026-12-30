@@ -1,0 +1,101 @@
+{
+  "chlodzenie sekcji zasilania radiatorem": [
+    "nie"
+  ],
+  "kompatybilnosc z dyskami ssd m.2 z radiatorem": [
+    "tak - brak kolizji"
+  ],
+  "rodzaj chlodzenia chipsetu plyty glownej": [
+    "pasywny"
+  ],
+  "obslugiwane rodziny procesorow": [
+    "intel core i9",
+    "intel core i7",
+    "intel core i5",
+    "intel core i3",
+    "intel celeron",
+    "intel pentium"
+  ],
+  "gniazdo procesora": [
+    "socket 1700"
+  ],
+  "chipset": [
+    "intel h610"
+  ],
+  "architektura procesora": [
+    "raptor lake refresh (14 generacja)",
+    "raptor lake (13 generacja)",
+    "alder lake-s (12 generacja)"
+  ],
+  "typ obslugiwanej pamieci": [
+    "ddr5-5600 mhz",
+    "ddr5-5200 mhz",
+    "ddr5-4800 mhz",
+    "ddr5-4400 mhz"
+  ],
+  "liczba bankow pamieci": [
+    "2 x dimm"
+  ],
+  "maksymalna wielkosc pamieci ram": [
+    "128 gb"
+  ],
+  "architektura pamieci": [
+    "dual-channel"
+  ],
+  "wewnetrzne zlacza": [
+    "sata iii (6 gb/s) - 4 szt.",
+    "m.2 - 1 szt.",
+    "pcie 4.0 x16 - 1 szt.",
+    "pcie 4.0 x1 - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 2.0 - 2 szt.",
+    "zlacze rgb 4 pin - 1 szt.",
+    "front panel audio",
+    "zlacze wentylatora cpu 4 pin - 1 szt.",
+    "zlacze wentylatora sys/cha - 2 szt.",
+    "zlacze zasilania 8 pin - 1 szt.",
+    "zlacze zasilania 24 pin - 1 szt.",
+    "zlacze modulu tpm - 1 szt."
+  ],
+  "zewnetrzne zlacza": [
+    "vga (d-sub) - 1 szt.",
+    "hdmi - 1 szt.",
+    "displayport - 2 szt.",
+    "rj45 (lan) - 1 szt.",
+    "usb 3.2 gen. 1 - 1 szt.",
+    "usb 2.0 - 4 szt.",
+    "ps/2 klawiatura/mysz - 1 szt.",
+    "audio jack - 3 szt."
+  ],
+  "obsluga raid": [
+    "raid 0",
+    "raid 1"
+  ],
+  "obsluga ukladow graficznych w procesorach": [
+    "tak"
+  ],
+  "uklad audio": [
+    "realtek hd audio"
+  ],
+  "lacznosc bezprzewodowa": [
+    "nie"
+  ],
+  "format": [
+    "matx"
+  ],
+  "szerokosc": [
+    "223 mm"
+  ],
+  "wysokosc": [
+    "196 mm"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod x-kom": [
+    "1276121"
+  ]
+}

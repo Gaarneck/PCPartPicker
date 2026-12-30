@@ -1,0 +1,47 @@
+{
+  "seria": [
+    "signature"
+  ],
+  "rodzaj pamieci": [
+    "ddr4 sodimm"
+  ],
+  "pojemnosc calkowita": [
+    "16 gb (1x16 gb)"
+  ],
+  "pojemnosc kosci": [
+    "16 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "3200 mhz (pc4-25600)"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 22"
+  ],
+  "timingi": [
+    "cl22-22-22-52"
+  ],
+  "napiecie": [
+    "1,2 v"
+  ],
+  "chlodzenie": [
+    "brak"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "podswietlenie pamieci": [
+    "nie"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "psd416g32002s"
+  ],
+  "kod x-kom": [
+    "692878"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "seria karty graficznej": [
+    "radeon(tm) rx 7000"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "amd fsr 3"
+  ],
+  "uklad graficzny": [
+    "radeon(tm) rx 7600"
+  ],
+  "rodzaj zlacza": [
+    "pcie 4.0 x16"
+  ],
+  "pamiec": [
+    "8 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr6"
+  ],
+  "szyna pamieci": [
+    "128 bit"
+  ],
+  "przepustowosc pamieci": [
+    "18 gb/s"
+  ],
+  "taktowanie rdzenia": [
+    "2300 mhz"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "2715 mhz"
+  ],
+  "procesory strumieniowe": [
+    "2048"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "2"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1 - 1 szt.",
+    "displayport 1.4a - 3 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12",
+    "vulkan 1.3"
+  ],
+  "zlacze zasilania": [
+    "8 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "550 w"
+  ],
+  "dlugosc": [
+    "229 mm"
+  ],
+  "szerokosc": [
+    "123 mm"
+  ],
+  "wysokosc": [
+    "49 mm"
+  ],
+  "liczba zajmowanych slotow": [
+    "2.5 slot"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "dual-rx7600-o8g-evo"
+  ],
+  "kod x-kom": [
+    "1299244"
+  ]
+}

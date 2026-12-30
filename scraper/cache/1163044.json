@@ -1,0 +1,49 @@
+{
+  "pojemnosc": [
+    "2000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "256 mb"
+  ],
+  "predkosc obrotowa": [
+    "5400 obr./min"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "180 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "technologia zapisu cmr",
+    "zgodnosc z systemami nas",
+    "seagate rescue services (uslugi odzyskiwania danych)"
+  ],
+  "wysokosc": [
+    "20,2 mm"
+  ],
+  "szerokosc": [
+    "102 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "415 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "st2000vn003"
+  ],
+  "kod x-kom": [
+    "1163044"
+  ]
+}

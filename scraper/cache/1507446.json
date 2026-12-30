@@ -1,0 +1,89 @@
+{
+  "typ obudowy": [
+    "full tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "420 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "8"
+  ],
+  "opcje montazu wentylatorow": [
+    "2x 120 mm (tyl)",
+    "3x 120 mm (dol)",
+    "3x 120 mm (lewy bok)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (dol) - chlodnica",
+    "1 x 240 mm (dol) - chlodnica",
+    "1 x 360 mm (dol) - chlodnica",
+    "1 x 120 mm (lewy bok) - chlodnica",
+    "1 x 240 mm (lewy bok) - chlodnica",
+    "1 x 360 mm (lewy bok) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "0"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "hub argb"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 2 szt.",
+    "usb typu-c - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt."
+  ],
+  "material": [
+    "szklo hartowane",
+    "stal spcc"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "dwukomorowa konstrukcja"
+  ],
+  "wysokosc": [
+    "477 mm"
+  ],
+  "szerokosc": [
+    "289,5 mm"
+  ],
+  "glebokosc": [
+    "451 mm"
+  ],
+  "waga": [
+    "11,2 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "a70 black"
+  ],
+  "kod x-kom": [
+    "1507446"
+  ]
+}

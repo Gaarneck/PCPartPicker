@@ -1,0 +1,60 @@
+{
+  "pojemnosc": [
+    "2000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "5000 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "4200 mb/s"
+  ],
+  "odczyt losowy": [
+    "680,000 iops"
+  ],
+  "zapis losowy": [
+    "880,000 iops"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia e2e",
+    "technologia ldpc",
+    "technologia s.m.a.r.t.",
+    "technologia trim",
+    "sprzetowe szyfrowanie"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja obslugi"
+  ],
+  "kolor": [
+    "czarno - zolty"
+  ],
+  "wysokosc": [
+    "2,15 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "s78-440q550-p83"
+  ],
+  "kod x-kom": [
+    "1117191"
+  ]
+}

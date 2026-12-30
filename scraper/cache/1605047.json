@@ -1,0 +1,47 @@
+{
+  "pojemnosc": [
+    "4000 gb"
+  ],
+  "format": [
+    "3.5 \""
+  ],
+  "interfejs": [
+    "sata iii (6.0 gb/s) - 1 szt."
+  ],
+  "pamiec podreczna cache": [
+    "128 mb"
+  ],
+  "predkosc obrotowa": [
+    "5640 obr./min"
+  ],
+  "niezawodnosc mtbf": [
+    "1 000 000 godz."
+  ],
+  "dodatkowe informacje": [
+    "zwiekszona odpornosc na drgania"
+  ],
+  "kolor": [
+    "fioletowy"
+  ],
+  "wysokosc": [
+    "26,1 mm"
+  ],
+  "szerokosc": [
+    "102 mm"
+  ],
+  "glebokosc": [
+    "147 mm"
+  ],
+  "waga": [
+    "570 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "wd44purz"
+  ],
+  "kod x-kom": [
+    "1605047"
+  ]
+}

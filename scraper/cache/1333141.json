@@ -1,0 +1,58 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "predkosc obrotowa": [
+    "do 2400 obr./min"
+  ],
+  "maksymalny poziom halasu": [
+    "30 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "75 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "wysokosc": [
+    "159 mm"
+  ],
+  "szerokosc": [
+    "127 mm"
+  ],
+  "glebokosc": [
+    "114 mm"
+  ],
+  "waga": [
+    "1,3 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "map-t6pn-225pk-r1"
+  ],
+  "kod x-kom": [
+    "1333141"
+  ]
+}

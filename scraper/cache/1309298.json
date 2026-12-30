@@ -1,0 +1,71 @@
+{
+  "przeznaczenie produktu": [
+    "gaming",
+    "pc",
+    "playstation 5"
+  ],
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "3400 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "2400 mb/s"
+  ],
+  "odczyt losowy": [
+    "500,000 iops"
+  ],
+  "zapis losowy": [
+    "550,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "wspolczynnik tbw": [
+    "350 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia e2e",
+    "technologia ldpc",
+    "technologia s.m.a.r.t.",
+    "technologia trim",
+    "256-bitowe szyfrowanie danych aes"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja obslugi"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "2,15 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "s78-440l0m0-p83"
+  ],
+  "kod x-kom": [
+    "1309298"
+  ]
+}

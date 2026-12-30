@@ -1,0 +1,71 @@
+{
+  "moc maksymalna": [
+    "1000 w"
+  ],
+  "standard": [
+    "atx 3.1"
+  ],
+  "zlacza modularne w zasilaczu": [
+    "eps12v / atx 18+10 (28) pin - 1 szt.",
+    "cpu / pci-e (8) pin - 4 szt.",
+    "pci-e 5.1 12v-2x6 (16) pin - 1 szt",
+    "sata / molex (6) pin - 2 szt."
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4+4 (8) pin - 2 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "pci-e 2.0 6+2 (8) pin - 2 szt.",
+    "pci-e 5.1 12v-2x6 (16) pin - 1 szt.",
+    "molex 4-pin - 2 szt.",
+    "sata - 6 szt."
+  ],
+  "sprawnosc": [
+    "90-94% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "certyfikat": [
+    "cybenetics platinum"
+  ],
+  "zabezpieczenia": [
+    "przed zbyt wysokim pradem (ocp)",
+    "termiczne (otp)",
+    "przeciwprzeciazeniowe (opp)",
+    "przeciwzwarciowe (scp)",
+    "przeciwprzepieciowe (ovp)",
+    "przed zbyt niskim napieciem (uvp)"
+  ],
+  "typ okablowania": [
+    "modularny"
+  ],
+  "srednica wentylatora": [
+    "120 mm"
+  ],
+  "kolor": [
+    "bialy"
+  ],
+  "dodatkowe informacje": [
+    "tryb zerorpm"
+  ],
+  "dolaczone akcesoria": [
+    "kabel zasilajacy",
+    "elementy montazowe",
+    "adapter pcie 12v-2x6 do 2x pci-e 6+2 (8) pin"
+  ],
+  "wysokosc": [
+    "86 mm"
+  ],
+  "szerokosc": [
+    "150 mm"
+  ],
+  "glebokosc": [
+    "140 mm"
+  ],
+  "gwarancja": [
+    "84 miesiace (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "cp-9020339-eu"
+  ],
+  "kod x-kom": [
+    "1580907"
+  ]
+}

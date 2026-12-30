@@ -1,0 +1,80 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200"
+  ],
+  "rozmiar radiatora": [
+    "95 x 95 x 15 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "1x 95 mm"
+  ],
+  "predkosc obrotowa": [
+    "800 - 2800 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "ebr bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "37.7 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "36 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "95 x 95 x 16,8 mm"
+  ],
+  "zlacze": [
+    "3-pin"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.2 a"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "zywotnosc mtbf": [
+    "25000 h"
+  ],
+  "maksymalna wysokosc pamieci ram": [
+    "bez ograniczen"
+  ],
+  "wysokosc": [
+    "31,8 mm"
+  ],
+  "szerokosc": [
+    "95 mm"
+  ],
+  "glebokosc": [
+    "95 mm"
+  ],
+  "waga": [
+    "184 g"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "instrukcja instalacji",
+    "srubki montazowe"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ak-cc6308ep01"
+  ],
+  "kod x-kom": [
+    "600135"
+  ]
+}

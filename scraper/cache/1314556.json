@@ -1,0 +1,50 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "500 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "5000 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "4100 mb/s"
+  ],
+  "wspolczynnik tbw": [
+    "100 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "kolor": [
+    "zielony"
+  ],
+  "wysokosc": [
+    "2,3 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "waga": [
+    "5,4 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "wds500g4g0e"
+  ],
+  "kod x-kom": [
+    "1314556"
+  ]
+}

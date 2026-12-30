@@ -1,0 +1,70 @@
+{
+  "przeznaczenie produktu": [
+    "gaming",
+    "pc",
+    "konsole"
+  ],
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "7250 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "6900 mb/s"
+  ],
+  "odczyt losowy": [
+    "1,000,000 iops"
+  ],
+  "zapis losowy": [
+    "1,400,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 750 000 godz."
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia apst",
+    "technologia ecc",
+    "technologia ldpc",
+    "technologia s.m.a.r.t.",
+    "technologia trim",
+    "kompatybilnosc z windows i mac os",
+    "obsluga directstorage"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "2,38 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "waga": [
+    "5,8 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "sdsp71100tan-000e0"
+  ],
+  "kod x-kom": [
+    "1488689"
+  ]
+}

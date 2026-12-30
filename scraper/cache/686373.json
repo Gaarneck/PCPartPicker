@@ -1,0 +1,27 @@
+{
+  "moc maksymalna": [
+    "150 w"
+  ],
+  "wtyczki kabli zasilajacych": [
+    "cpu 4-pin - 1 szt.",
+    "eps12v 20+4 (24) pin - 1 szt.",
+    "molex 4-pin - 1 szt.",
+    "sata - 1 szt.",
+    "dc jack - 1 szt."
+  ],
+  "sprawnosc": [
+    "92% przy 230v oraz 20-100% obciazeniu."
+  ],
+  "kolor": [
+    "bialo - niebieski"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "dc12v/dc-atx-pico-150w"
+  ],
+  "kod x-kom": [
+    "686373"
+  ]
+}

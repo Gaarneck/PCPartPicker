@@ -1,0 +1,56 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "m.2 sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "560 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "520 mb/s"
+  ],
+  "odczyt losowy": [
+    "90,000 iops"
+  ],
+  "zapis losowy": [
+    "82,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 750 000 godz."
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "wysokosc": [
+    "2,8 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "waga": [
+    "5 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "wds100t3b0b"
+  ],
+  "kod x-kom": [
+    "1054331"
+  ]
+}

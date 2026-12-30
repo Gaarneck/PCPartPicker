@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon %}
+{% block content %}
+<h1>{{ titles.get(label, "All parts") }}</h1>
+
+<form class="search">
+  {% if label %}<input type="hidden" name="category" value="{{ label }}">{% endif %}
+  <input type="search" name="search" value="{{ search }}" placeholder="Search by name" aria-label="Search by name">
+  <button>Search</button>
+</form>
+
+<p class="muted">{{ total }} found</p>
+
+{% if components %}
+<table class="card list">
+  <thead><tr><th>Name</th><th>Rating</th><th class="number">Price</th></tr></thead>
+  <tbody>
+  {% for item in components %}
+  <tr>
+    <td><a class="with-icon" href="{{ url_for('component', component_id=item.id) }}">{{ icon(item.label) }}{{ item.name }}</a></td>
+    <td class="muted">{% if item.user_rating %}<span class="star">★</span> {{ item.user_rating }} ({{ item.review_count }}){% endif %}</td>
+    <td class="number">{{ "%.2f"|format(item.price_pln) }} PLN</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p>Nothing has this name. Try fewer words.</p>
+{% endif %}
+
+<p class="pages">
+  {% if page > 1 %}<a class="button secondary" href="{{ url_for('index', category=label, search=search, page=page - 1) }}">Previous</a>{% endif %}
+  <span class="muted">Page {{ page }}</span>
+  {% if has_next %}<a class="button secondary" href="{{ url_for('index', category=label, search=search, page=page + 1) }}">Next</a>{% endif %}
+</p>
+{% endblock %}

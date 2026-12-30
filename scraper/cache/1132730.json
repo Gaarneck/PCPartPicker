@@ -1,0 +1,85 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "92 x 92 x 30 mm"
+  ],
+  "material radiatora": [
+    "aluminium + miedz"
+  ],
+  "cieplowody": [
+    "3 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "1x 92 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "do 2500 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "rifle bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "30.6 db"
+  ],
+  "rozmiar wentylatora": [
+    "92 x 92 x 15 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.35 a"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "zywotnosc mtbf": [
+    "80000 h"
+  ],
+  "tdp": [
+    "100 w"
+  ],
+  "wysokosc": [
+    "45 mm"
+  ],
+  "szerokosc": [
+    "92 mm"
+  ],
+  "glebokosc": [
+    "92 mm"
+  ],
+  "waga": [
+    "358 g"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd",
+    "instrukcja instalacji"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bk034"
+  ],
+  "kod x-kom": [
+    "1132730"
+  ]
+}

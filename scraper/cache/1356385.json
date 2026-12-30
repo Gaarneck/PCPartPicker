@@ -1,0 +1,96 @@
+{
+  "seria karty graficznej": [
+    "radeon(tm) rx 9000"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "amd fsr 4"
+  ],
+  "uklad graficzny": [
+    "radeon(tm) rx 9060 xt"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "16 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr6"
+  ],
+  "szyna pamieci": [
+    "128 bit"
+  ],
+  "przepustowosc pamieci": [
+    "320 gb/s"
+  ],
+  "rzeczywiste taktowanie pamieci": [
+    "2000 mhz"
+  ],
+  "taktowanie rdzenia": [
+    "2620 mhz"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "3230 mhz",
+    "3250 mhz oc mode"
+  ],
+  "procesory strumieniowe": [
+    "2048"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "2"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1b - 1 szt.",
+    "displayport 2.1a - 2 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "3"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12 ultimate",
+    "opengl 4.6"
+  ],
+  "zlacze zasilania": [
+    "8 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "550 w"
+  ],
+  "dlugosc": [
+    "202 mm"
+  ],
+  "szerokosc": [
+    "120 mm"
+  ],
+  "wysokosc": [
+    "49 mm"
+  ],
+  "liczba zajmowanych slotow": [
+    "2.5 slot"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja obslugi",
+    "karta kolekcjonerska"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "dual-rx9060xt-16g"
+  ],
+  "kod x-kom": [
+    "1356385"
+  ]
+}

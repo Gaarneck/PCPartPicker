@@ -1,0 +1,99 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 50"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 4"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 5090"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "32 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr7"
+  ],
+  "szyna pamieci": [
+    "512 bit"
+  ],
+  "przepustowosc pamieci": [
+    "1792 gb/s"
+  ],
+  "rzeczywiste taktowanie pamieci": [
+    "1750 mhz"
+  ],
+  "efektywne taktowanie pamieci": [
+    "28000 mhz"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "2482 mhz"
+  ],
+  "rdzenie cuda": [
+    "21760"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "3"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "rodzaje wyjsc": [
+    "usb-c - 1 szt.",
+    "hdmi 2.1b - 1 szt.",
+    "displayport 2.1b - 2 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12 ultimate",
+    "opengl 4.6"
+  ],
+  "zlacze zasilania": [
+    "16 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "1000 w"
+  ],
+  "pobor mocy": [
+    "575 w"
+  ],
+  "dlugosc": [
+    "304 mm"
+  ],
+  "szerokosc": [
+    "50 mm"
+  ],
+  "wysokosc": [
+    "140 mm"
+  ],
+  "liczba zajmowanych slotow": [
+    "2.5 slot"
+  ],
+  "dolaczone akcesoria": [
+    "uchwyt",
+    "adapter"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarno-zloty"
+  ],
+  "kod producenta": [
+    "proart-rtx5090-o32g"
+  ],
+  "kod x-kom": [
+    "1621041"
+  ]
+}

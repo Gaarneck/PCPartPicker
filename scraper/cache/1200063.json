@@ -1,0 +1,111 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane"
+  ],
+  "podswietlenie": [
+    "podswietlane wentylatory"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "2 x 3,5\"/2,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "400 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "185 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "7"
+  ],
+  "opcje montazu wentylatorow": [
+    "2x 140 mm (przod)",
+    "3x 120 mm (przod)",
+    "1x 120 mm (tyl)",
+    "1x 140 mm (tyl)",
+    "2x 140 mm (gora)",
+    "3x 120 mm (gora)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 120 mm (przod) - chlodnica",
+    "1 x 240 mm (przod) - chlodnica",
+    "1 x 280 mm (przod) - chlodnica",
+    "1 x 360 mm (przod) - chlodnica",
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 140 mm (tyl) - chlodnica",
+    "1 x 120 mm (gora) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "4"
+  ],
+  "zainstalowane wentylatory": [
+    "3x 120 mm (przod) - podswietlenie argb",
+    "1x 120 mm (tyl) - podswietlenie argb"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 2 szt.",
+    "usb typu-c - 1 szt.",
+    "wyjscie sluchawkowe/glosnikowe - 1 szt.",
+    "wejscie mikrofonowe - 1 szt."
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "system aranzowania kabli",
+    "wyjmowana klatka hdd",
+    "zdejmowany przedni panel",
+    "mozliwosc montazu chlodzenia wodnego",
+    "kompatybilnosc z systemem oswietlenia asus aura",
+    "kompatybilnosc z systemem oswietlenia msi",
+    "kompatybilnosc z systemem oswietlenia gigabyte",
+    "kompatybilnosc z systemem oswietlenia asrock polychrome",
+    "optymalny przeplyw powietrza",
+    "gumowe stopki"
+  ],
+  "wysokosc": [
+    "458 mm"
+  ],
+  "szerokosc": [
+    "230 mm"
+  ],
+  "glebokosc": [
+    "475 mm"
+  ],
+  "waga": [
+    "7,4 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "smxc039"
+  ],
+  "kod x-kom": [
+    "1200063"
+  ]
+}

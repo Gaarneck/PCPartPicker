@@ -1,0 +1,80 @@
+{
+  "typ obudowy": [
+    "serwerowa"
+  ],
+  "panel boczny": [
+    "metal"
+  ],
+  "podswietlenie": [
+    "bez podswietlenia"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "m-atx",
+    "mini-itx"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "6 x 3,5\""
+  ],
+  "miejsca na zewnetrzne dyski/napedy": [
+    "1 x 3,5''",
+    "2 x 5,25''"
+  ],
+  "miejsca na karty rozszerzen": [
+    "7"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "131 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "3"
+  ],
+  "opcje montazu wentylatorow": [
+    "1x 120 mm (przod)",
+    "2x 80 mm (tyl)"
+  ],
+  "liczba zainstalowanych wentylatorow": [
+    "3"
+  ],
+  "zainstalowane wentylatory": [
+    "1x 120 mm (przod)",
+    "2x 80 mm (tyl)"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 2.0 - 2 szt."
+  ],
+  "material": [
+    "stal"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "dodatkowe informacje": [
+    "filtry antykurzowe",
+    "zamykany na klucz panel przedni"
+  ],
+  "wysokosc": [
+    "177 mm"
+  ],
+  "szerokosc": [
+    "430 mm"
+  ],
+  "glebokosc": [
+    "450 mm"
+  ],
+  "waga": [
+    "11,5 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "sc01-4504-10b"
+  ],
+  "kod x-kom": [
+    "695714"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "rodzaj chlodzenia": [
+    "aktywne"
+  ],
+  "kompatybilnosc": [
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "am4",
+    "am5"
+  ],
+  "material radiatora": [
+    "aluminium + miedz niklowana"
+  ],
+  "cieplowody": [
+    "6 x 6 mm"
+  ],
+  "liczba wentylatorow": [
+    "1x 135 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "0 - 1800 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "fluid dynamic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "31.1 db"
+  ],
+  "rozmiar wentylatora": [
+    "135 x 135 x 22 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "tdp": [
+    "220 w"
+  ],
+  "maksymalna wysokosc pamieci ram": [
+    "bez ograniczen"
+  ],
+  "wysokosc": [
+    "165 mm"
+  ],
+  "glebokosc": [
+    "206 mm"
+  ],
+  "waga": [
+    "11,7 kg"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "zestaw montazowy intel & amd",
+    "instrukcja instalacji",
+    "wentylator",
+    "srubki montazowe"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "wersja": [
+    "standard"
+  ],
+  "kod producenta": [
+    "bk046"
+  ],
+  "kod x-kom": [
+    "1528865"
+  ]
+}

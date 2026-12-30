@@ -1,0 +1,99 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 50"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 4",
+    "nvidia dlss 5"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 5080"
+  ],
+  "rodzaj zlacza": [
+    "pcie 5.0 x16"
+  ],
+  "pamiec": [
+    "16 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr7"
+  ],
+  "szyna pamieci": [
+    "256 bit"
+  ],
+  "przepustowosc pamieci": [
+    "960 gb/s"
+  ],
+  "taktowanie rdzenia": [
+    "2295 mhz"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "2617 mhz"
+  ],
+  "rdzenie cuda": [
+    "10752"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "3"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1b - 1 szt.",
+    "displayport 2.1a - 3 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12 ultimate",
+    "opengl 4.6",
+    "vulkan 1.4"
+  ],
+  "zlacze zasilania": [
+    "16 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "850 w"
+  ],
+  "pobor mocy": [
+    "360 w"
+  ],
+  "dlugosc": [
+    "332 mm"
+  ],
+  "szerokosc": [
+    "133 mm"
+  ],
+  "wysokosc": [
+    "60 mm"
+  ],
+  "format pcb": [
+    "atx"
+  ],
+  "liczba zajmowanych slotow": [
+    "3 slot"
+  ],
+  "dolaczone akcesoria": [
+    "kabel zasilajacy"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "ne75080019t2-gb2031c"
+  ],
+  "kod x-kom": [
+    "1333900"
+  ]
+}

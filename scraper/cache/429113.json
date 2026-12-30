@@ -1,0 +1,63 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "256 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "m.2 sata"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "550 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "450 mb/s"
+  ],
+  "odczyt losowy": [
+    "50,000 iops"
+  ],
+  "zapis losowy": [
+    "60,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia ncq",
+    "technologia trim"
+  ],
+  "kolor": [
+    "czarno - zielony"
+  ],
+  "wysokosc": [
+    "3,5 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "waga": [
+    "8 g"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kod producenta": [
+    "sp256gbss3a55m28"
+  ],
+  "kod x-kom": [
+    "429113"
+  ]
+}

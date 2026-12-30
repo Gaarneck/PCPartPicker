@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon %}
+{% block title %}{{ component.name }}{% endblock %}
+{% block content %}
+<section class="product">
+  <div class="product-icon">{{ icon(label) }}</div>
+  <div>
+    <h1>{{ component.name }}</h1>
+    <p>
+      <span class="price">{{ "%.2f"|format(component.price_pln) }} PLN</span>
+      {% if component.user_rating %}<span class="muted"><span class="star">★</span> {{ component.user_rating }}/5 from {{ component.review_count }} reviews</span>{% endif %}
+    </p>
+    {% if not component.available %}<p class="notice">No longer available in the shop.</p>{% endif %}
+    <p class="actions">
+      <a class="button" href="{{ url_for('build', **{'own_' ~ step: component.id}) }}">I have this part, find a build for it</a>
+      <a class="button secondary" href="{{ component.url }}">Open in x-kom</a>
+    </p>
+  </div>
+</section>
+
+{% if chip %}
+<h2>Speed of the {{ chip.name }}</h2>
+<div class="card scores">
+  <div>
+    <h3>Gaming {% if chip.gaming_score %}<span>{{ "%g"|format(chip.gaming_score) }}/100</span>{% endif %}</h3>
+    {% if chip.gaming_score %}
+    <div class="meter"><span style="width: {{ chip.gaming_score }}%"></span></div>
+    <p class="muted">{% if chip.gaming_score_estimated %}Our estimate. {{ chip.gaming_estimate_reason }}.{% else %}From <a href="https://bottleneckpc.com/data">BottleneckPC</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.{% endif %}</p>
+    {% else %}<p class="muted">Unknown</p>{% endif %}
+  </div>
+  <div>
+    <h3>Multi-core work {% if chip.blender_score %}<span>{{ chip.blender_score }}</span>{% endif %}</h3>
+    <p class="muted">{% if not chip.blender_score %}Unknown{% elif chip.blender_score_estimated %}Our estimate. {{ chip.blender_estimate_reason }}.{% else %}Rendering speed in Blender, from {{ chip.blender_benchmark_count }} benchmarks. Higher is better.{% endif %}</p>
+  </div>
+</div>
+{% endif %}
+
+<h2>Compatible parts</h2>
+{% if compatible %}
+<div class="grid">
+  {% for group in compatible %}
+  <section class="card">
+    <h3 class="with-icon">{{ icon(group.label) }}{{ titles[group.label] }}</h3>
+    <p class="muted">{{ group.total }} found ({{ group.reason }}).{% if group.total > group.components|length %} The cheapest:{% endif %}</p>
+    <ul class="plain">
+      {% for item in group.components %}
+      <li><a href="{{ url_for('component', component_id=item.id) }}">{{ item.name }}</a> <span class="number">{{ "%.2f"|format(item.price_pln) }} PLN</span></li>
+      {% else %}
+      <li>No match, or the data needed to compare is missing.</li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>
+{% else %}
+<p class="muted">No rules for this category yet.</p>
+{% endif %}
+
+<h2>Properties</h2>
+<table class="card properties">
+  {% for name, value in component|dictsort if name not in ("id", "url", "name", "available", "last_seen_at") %}
+  <tr><th>{{ name|replace("_", " ") }}</th><td>{{ value|join(", ") if value is sequence and value is not string else value }}</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

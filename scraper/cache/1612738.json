@@ -1,0 +1,100 @@
+{
+  "typ obudowy": [
+    "middle tower"
+  ],
+  "panel boczny": [
+    "szklo hartowane",
+    "metal"
+  ],
+  "standard plyty glownej": [
+    "atx",
+    "microatx",
+    "mini-itx",
+    "eatx (do 305 mm szerokosci)"
+  ],
+  "standard zasilacza": [
+    "atx"
+  ],
+  "miejsca na wewnetrzne dyski/napedy": [
+    "6 x 2,5\"",
+    "2 x 3,5\""
+  ],
+  "miejsca na karty rozszerzen": [
+    "8",
+    "+3 pionowo"
+  ],
+  "maksymalna dlugosc karty graficznej": [
+    "450 mm"
+  ],
+  "maksymalna wysokosc chlodzenia cpu": [
+    "175 mm"
+  ],
+  "maksymalna liczba wentylatorow": [
+    "14"
+  ],
+  "opcje montazu wentylatorow": [
+    "3x 140 mm (przod)",
+    "2x 200 mm (przod)",
+    "3x 120 mm (przod)",
+    "1x 120 mm (tyl)",
+    "1x 140 mm (tyl)",
+    "3x 120 mm (gora)",
+    "3x 140 mm (gora)",
+    "4x 120 mm (dol)"
+  ],
+  "opcje montazu chlodzenia wodnego": [
+    "1 x 420/360/280/240 mm (przod) - chlodnica",
+    "1 x 120 mm (tyl) - chlodnica",
+    "1 x 140 mm (tyl) - chlodnica",
+    "1 x 240 mm (gora) - chlodnica",
+    "1 x 280 mm (gora) - chlodnica",
+    "1 x 360 mm (gora) - chlodnica",
+    "1 x 420 mm (gora) - chlodnica",
+    "1 x 240 mm (prawy bok) - chlodnica",
+    "1 x 280 mm (prawy bok) - chlodnica",
+    "1 x 360 mm (prawy bok) - chlodnica",
+    "1 x 420 mm (prawy bok) - chlodnica"
+  ],
+  "zainstalowane wentylatory": [
+    "3x 140 mm (przod)",
+    "1x 140 mm (tyl)"
+  ],
+  "przyciski i regulatory": [
+    "power",
+    "reset"
+  ],
+  "wyprowadzone zlacza": [
+    "usb 3.2 gen. 1 - 4 szt.",
+    "usb 3.2 gen. 2 typu-c - 1 szt.",
+    "wyjscie sluchawkowe/wejscie mikrofonowe (combo) - 1 szt"
+  ],
+  "material": [
+    "stal",
+    "szklo hartowane",
+    "tworzywo sztuczne"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "542 mm"
+  ],
+  "szerokosc": [
+    "250 mm"
+  ],
+  "glebokosc": [
+    "556 mm"
+  ],
+  "waga": [
+    "15 kg"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "cc-9011307-ww"
+  ],
+  "kod x-kom": [
+    "1612738"
+  ]
+}

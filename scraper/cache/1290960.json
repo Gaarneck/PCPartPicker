@@ -1,0 +1,67 @@
+{
+  "przeznaczenie produktu": [
+    "pc"
+  ],
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 5.0 x2"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "7150 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "6300 mb/s"
+  ],
+  "odczyt losowy": [
+    "850,000 iops"
+  ],
+  "zapis losowy": [
+    "1,350,000 iops"
+  ],
+  "rodzaj kosci pamieci": [
+    "tlc"
+  ],
+  "niezawodnosc mtbf": [
+    "1 500 000 godz"
+  ],
+  "wspolczynnik tbw": [
+    "600 tb"
+  ],
+  "radiator": [
+    "nie"
+  ],
+  "dodatkowe informacje": [
+    "technologia s.m.a.r.t.",
+    "technologia trim",
+    "256-bitowe szyfrowanie danych aes"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "2,38 mm"
+  ],
+  "szerokosc": [
+    "22,2 mm"
+  ],
+  "glebokosc": [
+    "80,2 mm"
+  ],
+  "waga": [
+    "9 g"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "mz-v9s1t0bw"
+  ],
+  "kod x-kom": [
+    "1290960"
+  ]
+}

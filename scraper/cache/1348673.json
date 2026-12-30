@@ -1,0 +1,32 @@
+{
+  "rodzaj pamieci": [
+    "ddr4"
+  ],
+  "pojemnosc calkowita": [
+    "32 gb (1x32 gb)"
+  ],
+  "pojemnosc kosci": [
+    "32 gb"
+  ],
+  "liczba modulow": [
+    "1"
+  ],
+  "taktowanie": [
+    "3200 mhz"
+  ],
+  "opoznienia (cycle latency)": [
+    "cl 22"
+  ],
+  "napiecie": [
+    "1,2 v"
+  ],
+  "pamiec ecc": [
+    "nie"
+  ],
+  "kod producenta": [
+    "sp032gblfu320x02"
+  ],
+  "kod x-kom": [
+    "1348673"
+  ]
+}

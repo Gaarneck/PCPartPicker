@@ -1,0 +1,70 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "394 x 120 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "3x 120 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "500 - 2000 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "rifle bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "31.1 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "62,6 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "zlacze": [
+    "4 pin pwm + 3 pin argb"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0,15 a"
+  ],
+  "podswietlenie": [
+    "argb"
+  ],
+  "zywotnosc mtbf": [
+    "25000 h"
+  ],
+  "dodatkowe informacje": [
+    "zamkniety uklad chlodzenia wodnego",
+    "miedziany blok wodny"
+  ],
+  "dolaczone akcesoria": [
+    "pasta termoprzewodzaca",
+    "srubki montazowe"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "306-7zwda11-l80"
+  ],
+  "kod x-kom": [
+    "1293886"
+  ]
+}

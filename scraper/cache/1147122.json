@@ -1,0 +1,45 @@
+{
+  "przeznaczenie produktu": [
+    "gaming",
+    "pc"
+  ],
+  "pojemnosc": [
+    "1000 gb"
+  ],
+  "format": [
+    "m.2"
+  ],
+  "interfejs": [
+    "pcie nvme 4.0 x4"
+  ],
+  "predkosc odczytu (maksymalna)": [
+    "5000 mb/s"
+  ],
+  "predkosc zapisu (maksymalna)": [
+    "3200 mb/s"
+  ],
+  "niezawodnosc mtbf": [
+    "2 000 000 godz."
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "wysokosc": [
+    "3,8 mm"
+  ],
+  "szerokosc": [
+    "22 mm"
+  ],
+  "glebokosc": [
+    "80 mm"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "ssdpr-px600-1k0-80"
+  ],
+  "kod x-kom": [
+    "1147122"
+  ]
+}

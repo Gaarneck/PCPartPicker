@@ -1,0 +1,70 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1200",
+    "1700",
+    "am4",
+    "tr4",
+    "strx4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "143 x 315 x 30 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 140 mm"
+  ],
+  "kontrola obrotow": [
+    "pwm"
+  ],
+  "predkosc obrotowa": [
+    "500 - 1500 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "fluid dynamic bearing"
+  ],
+  "maksymalny poziom halasu": [
+    "32.1 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "99,68 cmf"
+  ],
+  "rozmiar wentylatora": [
+    "140 x 140 x 26 mm"
+  ],
+  "zlacze": [
+    "4-pin pwm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0,28 a"
+  ],
+  "podswietlenie": [
+    "brak"
+  ],
+  "zywotnosc mtbf": [
+    "60000 h"
+  ],
+  "dodatkowe informacje": [
+    "kolorowy ekran lcd"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy"
+  ],
+  "gwarancja": [
+    "24 miesiace (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "rl-kn280-b1"
+  ],
+  "kod x-kom": [
+    "1145669"
+  ]
+}

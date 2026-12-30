@@ -1,0 +1,70 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1700",
+    "1851",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "277 x 120 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 120 mm"
+  ],
+  "predkosc obrotowa": [
+    "do 2000 obr./min"
+  ],
+  "rodzaj lozyska": [
+    "sleeve bearing (slizgowe)"
+  ],
+  "maksymalny poziom halasu": [
+    "31.1 db"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "62,6 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "120 x 120 x 25 mm"
+  ],
+  "napiecie zasilajace": [
+    "12 v"
+  ],
+  "prad zasilajacy": [
+    "0.15 a",
+    "0.21 a"
+  ],
+  "podswietlenie": [
+    "rgb"
+  ],
+  "zywotnosc mtbf": [
+    "50000 h"
+  ],
+  "dodatkowe informacje": [
+    "wyswietlacz lcd"
+  ],
+  "wysokosc": [
+    "25 mm",
+    "27,2 mm"
+  ],
+  "glebokosc": [
+    "27,2 mm"
+  ],
+  "dolaczone akcesoria": [
+    "zestaw montazowy intel & amd"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "306-7zwfc21-l80"
+  ],
+  "kod x-kom": [
+    "1614640"
+  ]
+}

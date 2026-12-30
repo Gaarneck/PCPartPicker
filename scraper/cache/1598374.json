@@ -1,0 +1,98 @@
+{
+  "seria karty graficznej": [
+    "geforce rtx z serii 30"
+  ],
+  "obsluga ray tracingu": [
+    "tak"
+  ],
+  "technika upscalingu": [
+    "nvidia dlss 3.5"
+  ],
+  "uklad graficzny": [
+    "geforce rtx 3060"
+  ],
+  "rodzaj zlacza": [
+    "pcie 4.0 x16"
+  ],
+  "pamiec": [
+    "12 gb"
+  ],
+  "rodzaj pamieci": [
+    "gddr6"
+  ],
+  "szyna pamieci": [
+    "192 bit"
+  ],
+  "przepustowosc pamieci": [
+    "360 gb/s"
+  ],
+  "rzeczywiste taktowanie pamieci": [
+    "1875 mhz"
+  ],
+  "taktowanie rdzenia w trybie boost": [
+    "1777 mhz"
+  ],
+  "rdzenie cuda": [
+    "3584"
+  ],
+  "typ chlodzenia": [
+    "aktywne"
+  ],
+  "liczba wentylatorow": [
+    "2"
+  ],
+  "podswietlenie": [
+    "nie"
+  ],
+  "rodzaje wyjsc": [
+    "hdmi 2.1 - 1 szt.",
+    "displayport 1.4a - 3 szt."
+  ],
+  "liczba obslugiwanych monitorow": [
+    "4"
+  ],
+  "obslugiwane biblioteki": [
+    "directx 12 ultimate",
+    "opengl 4.6",
+    "vulkan rt apis"
+  ],
+  "zlacze zasilania": [
+    "8 pin - 1 szt."
+  ],
+  "rekomendowana moc zasilacza": [
+    "600 w"
+  ],
+  "pobor mocy": [
+    "170 w"
+  ],
+  "dlugosc": [
+    "224 mm"
+  ],
+  "szerokosc": [
+    "116 mm"
+  ],
+  "wysokosc": [
+    "39 mm"
+  ],
+  "format pcb": [
+    "atx"
+  ],
+  "liczba zajmowanych slotow": [
+    "dual slot"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja obslugi"
+  ],
+  "gwarancja": [
+    "36 miesiecy (gwarancja sprzedawcy)"
+  ],
+  "kolor": [
+    "czarny"
+  ],
+  "kod producenta": [
+    "zt-a30600e2-10m"
+  ],
+  "kod x-kom": [
+    "1598374"
+  ]
+}

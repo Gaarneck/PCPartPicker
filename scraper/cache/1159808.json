@@ -1,0 +1,54 @@
+{
+  "rodzaj chlodzenia": [
+    "wodne"
+  ],
+  "kompatybilnosc": [
+    "1156",
+    "1155",
+    "1150",
+    "1151",
+    "1200",
+    "1700",
+    "am4",
+    "am5"
+  ],
+  "rozmiar radiatora": [
+    "277 x 140 x 27 mm"
+  ],
+  "material radiatora": [
+    "aluminium"
+  ],
+  "liczba wentylatorow": [
+    "2x 140 mm"
+  ],
+  "predkosc obrotowa": [
+    "400 - 2000 obr./min"
+  ],
+  "maksymalny przeplyw powietrza": [
+    "82,5 cfm"
+  ],
+  "rozmiar wentylatora": [
+    "140 x 140 x 25 mm"
+  ],
+  "podswietlenie": [
+    "rgb"
+  ],
+  "dodatkowe informacje": [
+    "zamkniety uklad chlodzenia wodnego",
+    "podswietlany wentylator",
+    "miedziana podstawa"
+  ],
+  "dolaczone akcesoria": [
+    "instrukcja instalacji",
+    "zestaw montazowy"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "cw-9061002-ww"
+  ],
+  "kod x-kom": [
+    "1159808"
+  ]
+}

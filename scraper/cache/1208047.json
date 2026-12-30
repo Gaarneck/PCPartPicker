@@ -1,0 +1,72 @@
+{
+  "rodzina procesorow": [
+    "intel core i7"
+  ],
+  "seria procesora": [
+    "i7-14700"
+  ],
+  "gniazdo procesora (socket)": [
+    "socket 1700"
+  ],
+  "architektura": [
+    "raptor lake refresh (14 generacja)"
+  ],
+  "taktowanie rdzenia": [
+    "2.1 ghz (5.4 ghz w trybie turbo)"
+  ],
+  "liczba rdzeni fizycznych": [
+    "20 rdzeni"
+  ],
+  "typy rdzeni": [
+    "8 rdzeni performance",
+    "12 rdzeni efficient"
+  ],
+  "liczba watkow": [
+    "28 watkow"
+  ],
+  "odblokowany mnoznik": [
+    "nie"
+  ],
+  "pamiec podreczna": [
+    "33 mb"
+  ],
+  "zintegrowany uklad graficzny": [
+    "tak"
+  ],
+  "model ukladu graficznego": [
+    "intel uhd graphics 770"
+  ],
+  "rodzaj obslugiwanej pamieci": [
+    "ddr5-5600",
+    "ddr4-3200 (pc4-25600)"
+  ],
+  "proces litograficzny": [
+    "10 nm"
+  ],
+  "pobor mocy (tdp)": [
+    "65 w"
+  ],
+  "maksymalna moc turbo (mtp)": [
+    "219 w"
+  ],
+  "zastosowane technologie": [
+    "intel turbo boost max 3.0",
+    "intel(r) vpro(tm)"
+  ],
+  "dodatkowe informacje": [
+    "obsluga pamieci ecc",
+    "wersja box"
+  ],
+  "chlodzenie w zestawie": [
+    "tak"
+  ],
+  "gwarancja": [
+    "60 miesiecy (gwarancja producenta)"
+  ],
+  "kod producenta": [
+    "bx8071514700"
+  ],
+  "kod x-kom": [
+    "1208047"
+  ]
+}
